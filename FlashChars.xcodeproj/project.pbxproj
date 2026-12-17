@@ -13,6 +13,7 @@
 		162D1F5768433BD22B3D3818 /* FlashCharsUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C50401B0780E5CE520D8DDF /* FlashCharsUITests.swift */; };
 		1956015DDAFA8A9BD5EAEF26 /* ZhuyinTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6CAD1AA594FAFD69830630D /* ZhuyinTests.swift */; };
 		1B7BA70BAAD94B089CE73E3E /* Zhuyin.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC030F922802A459C2611B28 /* Zhuyin.swift */; };
+		22F380BB9823A78FE6DB8724 /* PicturesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC472E56D7D12C4C55A1EA81 /* PicturesView.swift */; };
 		29B429CEFE9A7AC16955FFD5 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 4733197613F70AD118A87428 /* PrivacyInfo.xcprivacy */; };
 		2BF81D539434C2617B7C650B /* FlashCharsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 349D0E9356F55197F2B0330B /* FlashCharsApp.swift */; };
 		2E28B859834F5213B2C1A02D /* DecomposeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8FB1C00964A43B4B750BAF0 /* DecomposeView.swift */; };
@@ -22,6 +23,7 @@
 		5AAAC4CF580A9DF6B6B1934E /* ZhuyinKeypad.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99D19F5EC6BE0B071C2F630D /* ZhuyinKeypad.swift */; };
 		5B36E33E164FFCAE932534AB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A775D7605806B2C17F71B985 /* ContentView.swift */; };
 		6DA2B2C9A8AFFC1E9F1F5E95 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7FF242B2B7FE18BF374EF37 /* SettingsView.swift */; };
+		8B84A6C86E10508BC584D07E /* CameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2795C2A4D08CD14A9EB8284E /* CameraView.swift */; };
 		9A65690C03E64170C1620FFB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9E867464D5562905D4C43040 /* Assets.xcassets */; };
 		9E1DE39F18349030EC03B599 /* Radical.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA55E008903DE26B15A1FC6E /* Radical.swift */; };
 		A9915A7C20D74658E9D6F35B /* PracticeSessionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 403D9EB44168B1B5A95A0AA5 /* PracticeSessionTests.swift */; };
@@ -29,6 +31,7 @@
 		C3EE4E43EA59FE446A6086A8 /* PracticeSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2651BDD04915DE26627181 /* PracticeSession.swift */; };
 		C669D1C08E51845F8FA4441C /* radicals.json in Resources */ = {isa = PBXBuildFile; fileRef = 5DE25173BBE93526FD7629AF /* radicals.json */; };
 		D39CDD2F0316F18EEBC6DDAF /* shapes.tsv in Resources */ = {isa = PBXBuildFile; fileRef = C571039FB2BF1A681F5B3632 /* shapes.tsv */; };
+		E155FD4EEEE63C4B5D4E8D6A /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 237399804B767686C3948739 /* AppRouter.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -51,6 +54,8 @@
 /* Begin PBXFileReference section */
 		14C86D50562EE67AE91150F4 /* decomp.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = decomp.txt; sourceTree = "<group>"; };
 		1A2651BDD04915DE26627181 /* PracticeSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeSession.swift; sourceTree = "<group>"; };
+		237399804B767686C3948739 /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		2795C2A4D08CD14A9EB8284E /* CameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraView.swift; sourceTree = "<group>"; };
 		33C4EB25EF3D35FF6CC9B2C3 /* ReviewDemo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewDemo.swift; sourceTree = "<group>"; };
 		349D0E9356F55197F2B0330B /* FlashCharsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlashCharsApp.swift; sourceTree = "<group>"; };
 		403D9EB44168B1B5A95A0AA5 /* PracticeSessionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeSessionTests.swift; sourceTree = "<group>"; };
@@ -73,6 +78,7 @@
 		E6CAD1AA594FAFD69830630D /* ZhuyinTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZhuyinTests.swift; sourceTree = "<group>"; };
 		EC030F922802A459C2611B28 /* Zhuyin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Zhuyin.swift; sourceTree = "<group>"; };
 		F8FB1C00964A43B4B750BAF0 /* DecomposeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DecomposeView.swift; sourceTree = "<group>"; };
+		FC472E56D7D12C4C55A1EA81 /* PicturesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PicturesView.swift; sourceTree = "<group>"; };
 		FFA025225A589FB213BA77F0 /* DecomposerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DecomposerTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -91,8 +97,10 @@
 		63DC7273319E2B3A77FA32A5 /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				2795C2A4D08CD14A9EB8284E /* CameraView.swift */,
 				A775D7605806B2C17F71B985 /* ContentView.swift */,
 				F8FB1C00964A43B4B750BAF0 /* DecomposeView.swift */,
+				FC472E56D7D12C4C55A1EA81 /* PicturesView.swift */,
 				9DBDDE141398F5B369EA3998 /* PracticeView.swift */,
 				B7FF242B2B7FE18BF374EF37 /* SettingsView.swift */,
 				99D19F5EC6BE0B071C2F630D /* ZhuyinKeypad.swift */,
@@ -113,6 +121,7 @@
 		6B801D31940D7DCF19BC0C51 /* FlashChars */ = {
 			isa = PBXGroup;
 			children = (
+				237399804B767686C3948739 /* AppRouter.swift */,
 				9E867464D5562905D4C43040 /* Assets.xcassets */,
 				349D0E9356F55197F2B0330B /* FlashCharsApp.swift */,
 				4733197613F70AD118A87428 /* PrivacyInfo.xcprivacy */,
@@ -305,10 +314,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E155FD4EEEE63C4B5D4E8D6A /* AppRouter.swift in Sources */,
+				8B84A6C86E10508BC584D07E /* CameraView.swift in Sources */,
 				05EA252A1BEC2E22C1573458 /* CharacterDatabase.swift in Sources */,
 				5B36E33E164FFCAE932534AB /* ContentView.swift in Sources */,
 				2E28B859834F5213B2C1A02D /* DecomposeView.swift in Sources */,
 				2BF81D539434C2617B7C650B /* FlashCharsApp.swift in Sources */,
+				22F380BB9823A78FE6DB8724 /* PicturesView.swift in Sources */,
 				C3EE4E43EA59FE446A6086A8 /* PracticeSession.swift in Sources */,
 				B87D2830192727F46E91B0E1 /* PracticeView.swift in Sources */,
 				9E1DE39F18349030EC03B599 /* Radical.swift in Sources */,
@@ -428,6 +440,7 @@
 				INFOPLIST_KEY_CFBundleDisplayName = "Flash Chars";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_NSCameraUsageDescription = "The Camera tab labels what you point it at in Chinese. Video is analysed on your iPhone and never saved or sent anywhere.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -564,6 +577,7 @@
 				INFOPLIST_KEY_CFBundleDisplayName = "Flash Chars";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_NSCameraUsageDescription = "The Camera tab labels what you point it at in Chinese. Video is analysed on your iPhone and never saved or sent anywhere.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";

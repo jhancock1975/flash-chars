@@ -1,13 +1,18 @@
 import SwiftUI
 
 struct ContentView: View {
-    enum Screen: Hashable { case practice, breakDown, settings }
-    @State private var screen = Screen.practice
+    @State private var router = AppRouter()
 
     var body: some View {
-        TabView(selection: $screen) {
+        TabView(selection: $router.screen) {
             Tab("Practice", systemImage: "rectangle.on.rectangle.angled", value: .practice) {
-                PracticeView(isOnScreen: screen == .practice)
+                PracticeView(isOnScreen: router.screen == .practice)
+            }
+            Tab("Pictures", systemImage: "photo.on.rectangle.angled", value: .pictures) {
+                PicturesView(isOnScreen: router.screen == .pictures)
+            }
+            Tab("Camera", systemImage: "camera.viewfinder", value: .camera) {
+                CameraView(isOnScreen: router.screen == .camera)
             }
             Tab("Break Down", systemImage: "square.split.2x2", value: .breakDown) {
                 DecomposeView()
@@ -16,6 +21,7 @@ struct ContentView: View {
                 SettingsView()
             }
         }
+        .environment(router)
     }
 }
 
