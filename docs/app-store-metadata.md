@@ -45,6 +45,7 @@ Education (secondary: Reference)
 2026 John Hancock
 
 ## Price
-US $1.00, one-time (paid app, no in-app purchases). Proceeds $0.85.
+Free. (A $1.00 price was set first, then dropped before submission rather than
+sign the Paid Apps Agreement; the $1.00 point exists if that changes.)
 Available in every territory except mainland China, which needs a security
 assessment and AIGC filing first.
