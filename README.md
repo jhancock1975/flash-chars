@@ -53,6 +53,10 @@ the script. Readings that only belong to a simplified character (厂 ㄔㄤˇ fo
 scripts/fetch-data         # download sources, rebuild, run the converter tests
 ```
 
+## Website
+
+https://flashchars.com: `site/`, deployed with `scripts/deploy-site`.
+
 ## App Store
 
 See [`docs/app-store-submission.md`](docs/app-store-submission.md) and

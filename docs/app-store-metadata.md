@@ -2,7 +2,6 @@
 
 ## Name (max 30)
 Flash Chars: Radicals & Zhuyin
-(fallbacks if taken: "Flash Chars - 部首 Zhuyin", "Radical Flash: 部首")
 
 ## Subtitle (max 30)
 Learn the 214 radicals
@@ -31,16 +30,22 @@ Works fully offline. No account, no ads, no tracking. Open source under the Apac
 chinese,radicals,zhuyin,bopomofo,traditional,hanzi,kanji,flashcards,taiwan,mandarin,部首,注音
 
 ## Support URL
-https://github.com/jhancock1975/flash-chars/issues
+https://flashchars.com/#support
 
 ## Marketing URL
-https://github.com/jhancock1975/flash-chars
+https://flashchars.com/
 
 ## Privacy policy URL
-https://github.com/jhancock1975/flash-chars/blob/main/docs/privacy-policy.md
+https://flashchars.com/privacy.html
 
 ## Category
 Education (secondary: Reference)
 
 ## Copyright
 2026 John Hancock
+
+## Price
+Free. (A $1.00 price was set first, then dropped before submission rather than
+sign the Paid Apps Agreement; the $1.00 point exists if that changes.)
+Available in every territory except mainland China, which needs a security
+assessment and AIGC filing first.
