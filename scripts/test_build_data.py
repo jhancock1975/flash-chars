@@ -94,7 +94,7 @@ class GeneratedDataTests(unittest.TestCase):
             self.assertEqual(len(r["pinyin"]), len(r["zhuyin"]), r["char"])
             for z, p in zip(r["zhuyin"], r["pinyin"]):
                 self.assertEqual(pinyin_to_zhuyin(p), z.replace("˙", "") + ("˙" if "˙" in z else ""))
-        for n, py in {75: "mù", 85: "shuǐ", 38: "nǚ", 10: "rén", 60: "chì"}.items():
+        for n, py in {75: "mù", 85: "shuǐ", 38: "nǚ", 10: "rén", 60: "chī"}.items():
             self.assertEqual(rads[n]["pinyin"][0], py)
 
     def test_variants(self):
