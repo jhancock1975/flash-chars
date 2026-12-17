@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		05EA252A1BEC2E22C1573458 /* CharacterDatabase.swift in Sources */ = {isa = PBXBuildFile; fileRef = C68ECA5A1B48E9630CC992CC /* CharacterDatabase.swift */; };
+		06A2867365618841BAC016D7 /* ReviewDemo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33C4EB25EF3D35FF6CC9B2C3 /* ReviewDemo.swift */; };
 		0D91292DE14EB566E3C087CF /* decomp.txt in Resources */ = {isa = PBXBuildFile; fileRef = 14C86D50562EE67AE91150F4 /* decomp.txt */; };
 		162D1F5768433BD22B3D3818 /* FlashCharsUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C50401B0780E5CE520D8DDF /* FlashCharsUITests.swift */; };
 		1956015DDAFA8A9BD5EAEF26 /* ZhuyinTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6CAD1AA594FAFD69830630D /* ZhuyinTests.swift */; };
@@ -27,6 +28,7 @@
 		B87D2830192727F46E91B0E1 /* PracticeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DBDDE141398F5B369EA3998 /* PracticeView.swift */; };
 		C3EE4E43EA59FE446A6086A8 /* PracticeSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2651BDD04915DE26627181 /* PracticeSession.swift */; };
 		C669D1C08E51845F8FA4441C /* radicals.json in Resources */ = {isa = PBXBuildFile; fileRef = 5DE25173BBE93526FD7629AF /* radicals.json */; };
+		D39CDD2F0316F18EEBC6DDAF /* shapes.tsv in Resources */ = {isa = PBXBuildFile; fileRef = C571039FB2BF1A681F5B3632 /* shapes.tsv */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -49,6 +51,7 @@
 /* Begin PBXFileReference section */
 		14C86D50562EE67AE91150F4 /* decomp.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = decomp.txt; sourceTree = "<group>"; };
 		1A2651BDD04915DE26627181 /* PracticeSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeSession.swift; sourceTree = "<group>"; };
+		33C4EB25EF3D35FF6CC9B2C3 /* ReviewDemo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewDemo.swift; sourceTree = "<group>"; };
 		349D0E9356F55197F2B0330B /* FlashCharsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlashCharsApp.swift; sourceTree = "<group>"; };
 		403D9EB44168B1B5A95A0AA5 /* PracticeSessionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeSessionTests.swift; sourceTree = "<group>"; };
 		4733197613F70AD118A87428 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
@@ -64,6 +67,7 @@
 		A775D7605806B2C17F71B985 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		AA55E008903DE26B15A1FC6E /* Radical.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Radical.swift; sourceTree = "<group>"; };
 		B7FF242B2B7FE18BF374EF37 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		C571039FB2BF1A681F5B3632 /* shapes.tsv */ = {isa = PBXFileReference; path = shapes.tsv; sourceTree = "<group>"; };
 		C68ECA5A1B48E9630CC992CC /* CharacterDatabase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterDatabase.swift; sourceTree = "<group>"; };
 		D1B5474BB1EC03E5B8BD0A4D /* FlashCharsTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = FlashCharsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		E6CAD1AA594FAFD69830630D /* ZhuyinTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZhuyinTests.swift; sourceTree = "<group>"; };
@@ -79,6 +83,7 @@
 				76A25983E7557895D9030516 /* chars.tsv */,
 				14C86D50562EE67AE91150F4 /* decomp.txt */,
 				5DE25173BBE93526FD7629AF /* radicals.json */,
+				C571039FB2BF1A681F5B3632 /* shapes.tsv */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -132,6 +137,7 @@
 			isa = PBXGroup;
 			children = (
 				9C50401B0780E5CE520D8DDF /* FlashCharsUITests.swift */,
+				33C4EB25EF3D35FF6CC9B2C3 /* ReviewDemo.swift */,
 				47C4D9AD64BA294E98C9B73A /* StoreScreenshots.swift */,
 			);
 			path = FlashCharsUITests;
@@ -268,6 +274,7 @@
 				432E91DA868063900FF1485E /* chars.tsv in Resources */,
 				0D91292DE14EB566E3C087CF /* decomp.txt in Resources */,
 				C669D1C08E51845F8FA4441C /* radicals.json in Resources */,
+				D39CDD2F0316F18EEBC6DDAF /* shapes.tsv in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -289,6 +296,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				162D1F5768433BD22B3D3818 /* FlashCharsUITests.swift in Sources */,
+				06A2867365618841BAC016D7 /* ReviewDemo.swift in Sources */,
 				38C3D216CC2DF5020A4F8C61 /* StoreScreenshots.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -360,7 +368,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = 5H22F8M69N;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -422,6 +430,7 @@
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -430,7 +439,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = "John-Hancock.flashchars";
 				PRODUCT_NAME = FlashChars;
 				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = 1;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
@@ -468,7 +477,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = 5H22F8M69N;
 				ENABLE_NS_ASSERTIONS = NO;
@@ -557,6 +566,7 @@
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -565,7 +575,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = "John-Hancock.flashchars";
 				PRODUCT_NAME = FlashChars;
 				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = 1;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};

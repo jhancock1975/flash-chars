@@ -1,0 +1,22 @@
+#!/bin/bash
+# Record the App Review demo (FlashCharsUITests/ReviewDemo) on a paired iPhone.
+# Usage: DEVICE=<udid> scripts/review-recording [out.mp4]
+# The phone must be unlocked. The first UI test run on a phone asks for its passcode
+# ("Enable UI Automation"); trim that off the front of the video before sending it.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+: "${DEVICE:?set DEVICE to the UDID of the phone (xcrun devicectl list devices)}"
+OUT=${1:-build/review-demo.mp4}
+DD=build/dd-device
+mkdir -p "$(dirname "$OUT")"
+xcodebuild build-for-testing -project FlashChars.xcodeproj -scheme FlashChars \
+    -destination "id=$DEVICE" -allowProvisioningUpdates -derivedDataPath "$DD" -quiet
+xcrun devicectl device capture screenrecording --device "$DEVICE" --destination "$OUT" \
+    --duration 120 &
+REC=$!
+sleep 5
+TEST_RUNNER_REVIEW_DEMO=1 xcodebuild test-without-building -project FlashChars.xcodeproj \
+    -scheme FlashChars -destination "id=$DEVICE" -derivedDataPath "$DD" \
+    -only-testing:FlashCharsUITests/ReviewDemo -quiet
+wait "$REC"
+echo "Saved $OUT"
