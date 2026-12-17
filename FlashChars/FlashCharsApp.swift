@@ -2,6 +2,14 @@ import SwiftUI
 
 @main
 struct FlashCharsApp: App {
+    init() {
+        // UI tests pass -uiTestResetSettings YES to start from a fresh install's settings.
+        if UserDefaults.standard.bool(forKey: "uiTestResetSettings"),
+           let id = Bundle.main.bundleIdentifier {
+            UserDefaults.standard.removePersistentDomain(forName: id)
+        }
+    }
+
     var body: some Scene {
         WindowGroup {
             ContentView()

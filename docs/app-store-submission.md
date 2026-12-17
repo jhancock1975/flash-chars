@@ -10,7 +10,8 @@ Project facts:
 - `IPHONEOS_DEPLOYMENT_TARGET = 18.0` (nothing here needs iOS 26 APIs, so the
   installed base is not cut down the way pockterm's 26.5 target cut it)
 - `GENERATE_INFOPLIST_FILE = YES`; Info.plist keys are `INFOPLIST_KEY_*` build settings
-- Device family `1,2` (iPhone + iPad)
+- Device family `1` (iPhone only; iPads run it in compatibility mode, so no
+  iPad screenshots are required)
 - The Xcode project is generated from `project.yml` by `xcodegen generate`.
   The generated `FlashChars.xcodeproj` is committed too, so Xcode alone can open it.
 
@@ -27,6 +28,11 @@ Project facts:
 - [x] **Privacy manifest**: `FlashChars/PrivacyInfo.xcprivacy` declares the
       UserDefaults required-reason API (`CA92.1`, the app's own settings: timer on/off and seconds).
       No tracking, no collected data.
+- [x] **Radical readings checked**: all 214 primary readings match the Ministry
+      of Education 部首字音讀表 (https://dict.mini.moe.edu.tw/SearchIndex/RadicalsTable);
+      the 18 that differ from Unihan are overrides in `scripts/build_data.py`, pinned by tests.
+- [x] **Release build checked**: unsigned Release build for `generic/platform=iOS`
+      has no `/Users/` or other absolute build paths in the binary.
 - [x] **Third-party notices**: `NOTICE` covers the Unihan data (Unicode License v3,
       in `LICENSES/`) and the CJK Decomposition Data (Apache 2.0).
 - [x] **No test scaffolding in Release**: the only test hook is the
@@ -59,8 +65,9 @@ Project facts:
 5. **Pricing**: free, or set a price.
 6. **App Privacy**: Data Not Collected; privacy policy URL above.
 7. Metadata from `docs/app-store-metadata.md`.
-8. Screenshots: 6.9" iPhone (1320×2868) and 13" iPad (2064×2752). Capture on the
-   iPhone 17 Pro Max and an iPad Pro 13" simulator; `xcrun simctl io booted screenshot`.
+8. Screenshots: 6.9" iPhone (1320×2868). Capture on the iPhone 17 Pro Max
+   simulator with `xcrun simctl io booted screenshot`. (No iPad set is needed
+   while the device family is iPhone only.)
 
 ## 4. Build, upload, submit
 

@@ -82,6 +82,23 @@ struct PracticeSessionTests {
         #expect(s.deadline == nil)
     }
 
+    @Test func pausedClockDoesNotRunOut() {
+        let s = session(limit: 10)
+        s.pause(at: t0.addingTimeInterval(4))
+        #expect(!s.tick(t0.addingTimeInterval(500)))
+        #expect(s.remaining(at: t0.addingTimeInterval(500)) == 6)
+        s.resume(at: t0.addingTimeInterval(500))
+        #expect(s.deadline == t0.addingTimeInterval(506))
+        #expect(!s.tick(t0.addingTimeInterval(505)))
+        #expect(s.tick(t0.addingTimeInterval(506)))
+    }
+
+    @Test func pauseWithoutTimerIsHarmless() {
+        let s = session()
+        s.pause(at: t0); s.resume(at: t0)
+        #expect(s.deadline == nil)
+    }
+
     @Test func randomPickAvoidsRepeat() {
         for _ in 0..<50 {
             #expect(PracticeSession.randomPick([木, 水], 木) == 水)

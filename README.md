@@ -1,6 +1,6 @@
 # Flash Chars
 
-An iPhone and iPad app for learning the 214 Kangxi radicals of traditional Chinese characters.
+An iPhone app for learning the 214 Kangxi radicals of traditional Chinese characters.
 
 **Practice.** A random radical appears in its traditional form; enter its reading in
 zhuyin (bopomofo) on the built-in keypad and tap Check. Turn on timed mode (the
@@ -44,8 +44,10 @@ The files in `FlashChars/Resources/` are generated and committed:
 | `decomp.txt` | graphical decomposition of ~85,000 characters and intermediate shapes | [CJK Decomposition Data](https://github.com/amake/cjk-decomp) |
 
 Unihan gives readings in pinyin; `scripts/build_data.py` converts them to zhuyin,
-preferring the Taiwan (zh-Hant) reading, with a short list of overrides where a
-radical's traditional name differs from its everyday reading. To regenerate:
+preferring the Taiwan (zh-Hant) reading. Each radical's first answer is its name in
+the Ministry of Education's 部首字音讀表; the 18 that differ from Unihan are listed in
+the script. Readings that only belong to a simplified character (厂 ㄔㄤˇ for 廠,
+广 ㄍㄨㄤˇ for 廣) are not accepted. To regenerate:
 
 ```bash
 scripts/fetch-data         # download sources, rebuild, run the converter tests

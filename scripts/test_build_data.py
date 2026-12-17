@@ -49,10 +49,27 @@ class GeneratedDataTests(unittest.TestCase):
         rads = json.loads((OUT / "radicals.json").read_text(encoding="utf-8"))
         self.assertEqual([r["number"] for r in rads], list(range(1, 215)))
         by = {r["number"]: r for r in rads}
-        for n, ch, z in [(75, "木", "ㄇㄨˋ"), (168, "長", "ㄔㄤˊ"), (53, "广", "ㄧㄢˇ"),
-                         (27, "厂", "ㄏㄢˇ"), (85, "水", "ㄕㄨㄟˇ"), (9, "人", "ㄖㄣˊ")]:
+        # Ministry of Education 部首字音讀表, where it differs from Unihan's reading.
+        moe = [(10, "儿", "ㄖㄣˊ"), (16, "几", "ㄐㄧ"), (17, "凵", "ㄎㄢˇ"), (27, "厂", "ㄏㄢˇ"),
+               (36, "夕", "ㄒㄧˋ"), (51, "干", "ㄍㄢ"), (53, "广", "ㄧㄢˇ"), (60, "彳", "ㄔ"),
+               (90, "爿", "ㄑㄧㄤˊ"), (104, "疒", "ㄔㄨㄤˊ"), (116, "穴", "ㄒㄩㄝˋ"),
+               (138, "艮", "ㄍㄣˋ"), (142, "虫", "ㄏㄨㄟˇ"), (143, "血", "ㄒㄧㄝˇ"),
+               (168, "長", "ㄔㄤˊ"), (171, "隶", "ㄉㄞˋ"), (174, "靑", "ㄑㄧㄥ"),
+               (193, "鬲", "ㄌㄧˋ"), (205, "黽", "ㄇㄧㄣˇ"),
+               (75, "木", "ㄇㄨˋ"), (85, "水", "ㄕㄨㄟˇ"), (9, "人", "ㄖㄣˊ")]
+        for n, ch, z in moe:
             self.assertEqual(by[n]["char"], ch)
             self.assertEqual(by[n]["zhuyin"][0], z)
+
+    def test_no_simplified_or_obscure_readings_accepted(self):
+        rads = {r["number"]: r for r in json.loads((OUT / "radicals.json").read_text(encoding="utf-8"))}
+        self.assertEqual(rads[1]["zhuyin"], ["ㄧ"])
+        self.assertEqual(rads[9]["zhuyin"], ["ㄖㄣˊ"])
+        self.assertEqual(rads[70]["zhuyin"], ["ㄈㄤ"])
+        self.assertNotIn("ㄔㄤˇ", rads[27]["zhuyin"])
+        self.assertNotIn("ㄍㄨㄤˇ", rads[53]["zhuyin"])
+        self.assertNotIn("ㄦˊ", rads[10]["zhuyin"])
+        self.assertTrue(all(len(r["zhuyin"]) <= 2 for r in rads.values()))
 
 
 if __name__ == "__main__":
