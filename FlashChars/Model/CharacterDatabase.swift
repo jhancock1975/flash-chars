@@ -59,6 +59,9 @@ final class CharacterDatabase: Sendable {
             let f = line.split(separator: "\t", maxSplits: 3, omittingEmptySubsequences: false)
             guard f.count == 4 else { continue }
             let rs = f[2].split(separator: ".")
+            // A compatibility ideograph (U+F900 block) is the same Swift key as its
+            // unified form; its row has no reading and must not replace the real one.
+            if f[1].isEmpty, out[String(f[0])]?.zhuyin.isEmpty == false { continue }
             out[String(f[0])] = CharInfo(
                 zhuyin: f[1].split(separator: " ").map(String.init),
                 radical: rs.first.flatMap { Int($0) },
