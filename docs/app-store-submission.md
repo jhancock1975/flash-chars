@@ -47,8 +47,8 @@ Project facts:
   keypad, and settings. Mention both in the review notes.
 - **5.1.1 Privacy**: answer the App Privacy questionnaire **Data Not Collected**.
   A privacy policy URL is still required for every app:
-  `https://github.com/jhancock1975/flash-chars/blob/main/docs/privacy-policy.md`
-- **Support URL**: `https://github.com/jhancock1975/flash-chars/issues`
+  `https://flashchars.com/privacy.html`
+- **Support URL**: `https://flashchars.com/#support`
 - **Age rating**: no objectionable content; answer "None" throughout → 4+.
 
 ## 3. App Store Connect setup (account holder)
@@ -96,3 +96,15 @@ Each new upload of the same version needs a higher `CURRENT_PROJECT_VERSION`.
 - A mismatch between the privacy questionnaire and the app: the app makes no
   network requests at all, so "Data Not Collected" is accurate. Keep it that way
   or update the answers.
+
+## 6. What was done for 1.0 (2026-12-17)
+
+- Bundle ID `John-Hancock.flashchars` and the "Flash Chars App Store" profile created with the API key.
+- App record 6848726398 created in App Store Connect: "Flash Chars: Radicals & Zhuyin", SKU `flashchars`.
+- Build 1.0 (1) uploaded with `xcrun altool`; metadata, the age rating (all "none", 4+), categories,
+  screenshots (`scripts/store-screenshots`), review notes and contact set through the API.
+- Price US $1.00; available everywhere but mainland China.
+- App Privacy: Data Not Collected (published in the web UI).
+- Privacy policy and support at https://flashchars.com (`site/`, `scripts/deploy-site`).
+- **Waiting on the account holder:** sign the Paid Apps Agreement and add banking and tax details
+  (App Store Connect → Business). Then press Submit for Review on the 1.0 draft submission.

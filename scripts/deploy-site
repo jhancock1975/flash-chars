@@ -1,0 +1,26 @@
+#!/bin/bash
+# Upload site/ to flashchars.com (S3 behind CloudFront, same setup as pockterm.com).
+#
+#   scripts/deploy-site
+#
+# Infrastructure (all in us-east-1, created 2026-12-17):
+#   bucket        flashchars-site-071350569379 (private; CloudFront reads it via OAC)
+#   distribution  E15EFHAD6D879J  (flashchars.com, www.flashchars.com)
+#   certificate   ACM, DNS-validated in the flashchars.com Route 53 zone
+set -euo pipefail
+cd "$(dirname "$0")/../site"
+B=s3://flashchars-site-071350569379
+for f in *.html; do
+    aws s3 cp "$f" "$B/$f" --content-type "text/html; charset=utf-8" \
+        --cache-control "public, max-age=300" --only-show-errors
+done
+aws s3 cp style.css "$B/style.css" --content-type "text/css; charset=utf-8" \
+    --cache-control "public, max-age=300" --only-show-errors
+for f in *.png; do
+    aws s3 cp "$f" "$B/$f" --content-type image/png --cache-control "public, max-age=86400" --only-show-errors
+done
+aws cloudfront create-invalidation --distribution-id E15EFHAD6D879J --paths "/*" \
+    --query Invalidation.Id --output text
+for u in https://flashchars.com/ https://flashchars.com/privacy.html; do
+    printf "%s " "$u"; curl --connect-timeout 2 --max-time 5 -s -o /dev/null -w "%{http_code}\n" "$u"
+done
