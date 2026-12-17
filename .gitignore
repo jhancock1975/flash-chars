@@ -27,3 +27,4 @@ data-src/
 *.p12
 *.mobileprovision
 *.local.md
+.claude/worktrees/

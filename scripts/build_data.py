@@ -124,6 +124,81 @@ def pinyin_to_zhuyin(syllable):
 
 
 # ---------------------------------------------------------------------------
+# zhuyin -> pinyin (the inverse of the above; output is tone-marked pinyin)
+# ---------------------------------------------------------------------------
+_MARKED = {
+    1: "\u0304", 2: "\u0301", 3: "\u030c", 4: "\u0300",
+}
+_ZHUYIN_TONES = {"ˊ": 2, "ˇ": 3, "ˋ": 4, "˙": 5}
+_BARE_FINALS = ("a", "o", "e", "ê", "ai", "ei", "ao", "ou", "an", "en", "ang", "eng", "er")
+
+
+def _syllable_table():
+    """Toneless zhuyin -> toneless pinyin, built by running the forward converter."""
+    table = {}
+
+    def add(py):
+        z = pinyin_to_zhuyin(py)
+        if z:
+            table.setdefault(z.rstrip("˙"), py)
+
+    for py in Y_W:
+        add(py)
+    for py in _BARE_FINALS:
+        add(py)
+    for ini in INITIALS:
+        for fin in FINALS:
+            if ini in ("j", "q", "x") and fin.startswith("ü"):
+                add(ini + "u" + fin[1:])       # written ju, que, xuan, jun
+                continue
+            add(ini + fin)
+        if ini in ("zh", "ch", "sh", "r", "z", "c", "s"):
+            add(ini + "i")
+    for py in SPECIAL:
+        add(py)
+    return table
+
+
+_SYLLABLES = _syllable_table()
+
+
+def mark_tone(base, tone):
+    """Put the tone mark on a toneless pinyin syllable: a/e, then the o of ou, else the last vowel."""
+    if tone == 5:
+        return base
+    mark = _MARKED[tone]
+    vowels = [i for i, c in enumerate(base) if c in "aeiouüê"]
+    if not vowels:
+        # syllabic nasals (n, ng, m): mark the first letter
+        return unicodedata.normalize("NFC", base[0] + mark + base[1:])
+    at = None
+    for v in "ae":
+        if v in base:
+            at = base.index(v)
+            break
+    if at is None and "ou" in base:
+        at = base.index("o")
+    if at is None:
+        at = vowels[-1]
+    return unicodedata.normalize("NFC", base[:at + 1] + mark + base[at + 1:])
+
+
+def zhuyin_to_pinyin(zhuyin):
+    """Convert one zhuyin syllable to tone-marked pinyin; None if it has no spelling."""
+    tone = 1
+    body = ""
+    for ch in zhuyin.replace("·", "˙"):
+        if ch in _ZHUYIN_TONES:
+            tone = _ZHUYIN_TONES[ch]
+        elif ch != "ˉ" and not ch.isspace():
+            body += ch
+    base = _SYLLABLES.get(body)
+    if base is None:
+        return None
+    return mark_tone(base, tone)
+
+
+# ---------------------------------------------------------------------------
 # Unihan
 # ---------------------------------------------------------------------------
 def load_unihan(data_dir, fields):
@@ -199,6 +274,16 @@ SIMPLIFIED_ONLY = {10: ["ㄦˊ"], 16: ["ㄐㄧˇ"], 27: ["ㄔㄤˇ"], 51: ["ㄍ�
 RADICAL_MEANING = {
     10: "legs; walking man", 16: "small table", 27: "cliff",
     51: "shield; to oppose", 53: "shelter, house on a cliff",
+}
+
+
+# Forms a learner may write for a radical, by hand or as a component: what the
+# handwriting check accepts besides the radical itself.
+RADICAL_VARIANTS = {
+    "水": ["氵"], "人": ["亻"], "心": ["忄"], "手": ["扌"], "火": ["灬"], "犬": ["犭"],
+    "艸": ["艹"], "辵": ["辶"], "邑": ["阝"], "阜": ["阝"], "刀": ["刂"], "示": ["礻"],
+    "衣": ["衤"], "玉": ["王"], "肉": ["月"], "网": ["罒"], "老": ["耂"], "攴": ["攵"],
+    "糸": ["糹"], "言": ["訁"], "金": ["釒"], "食": ["飠"],
 }
 
 
@@ -406,8 +491,15 @@ def main():
             gloss = entry.get("kDefinition", "")
             gloss = re.sub(r";?\s*(Kangxi )?rad(ical|\.)\s*\d+\s*", "", gloss).strip(" ;,")
             gloss = RADICAL_MEANING.get(n, gloss)
-            radicals.append({"number": n, "char": ch, "zhuyin": answers, "meaning": gloss})
+            pinyin = [zhuyin_to_pinyin(z) for z in answers]
+            if None in pinyin:
+                sys.exit(f"no pinyin for radical {n} {ch}: {answers}")
+            row = {"number": n, "char": ch, "zhuyin": answers, "pinyin": pinyin, "meaning": gloss}
+            if ch in RADICAL_VARIANTS:
+                row["variants"] = RADICAL_VARIANTS[ch]
+            radicals.append(row)
     assert len(radicals) == 214, len(radicals)
+    assert {r["char"] for r in radicals} >= set(RADICAL_VARIANTS), "variant for an unknown radical"
     (OUT / "radicals.json").write_text(
         json.dumps(radicals, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 

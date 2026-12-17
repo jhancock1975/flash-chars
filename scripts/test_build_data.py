@@ -9,7 +9,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_data import OUT, describe, pinyin_to_zhuyin, stroke_name  # noqa: E402
+from build_data import OUT, describe, pinyin_to_zhuyin, stroke_name, zhuyin_to_pinyin  # noqa: E402
 
 CASES = {
     # tones
@@ -38,6 +38,23 @@ class ConverterTests(unittest.TestCase):
         for py, zy in CASES.items():
             with self.subTest(py=py):
                 self.assertEqual(pinyin_to_zhuyin(py), zy)
+
+    def test_round_trip(self):
+        for py, zy in CASES.items():
+            with self.subTest(py=py):
+                back = zhuyin_to_pinyin(zy)
+                self.assertEqual(pinyin_to_zhuyin(back), zy)
+
+    def test_pinyin_spelling(self):
+        # The converter picks the spelling; the round trip above only checks it means the same.
+        for zy, py in {"ㄇㄨˋ": "mù", "ㄕㄨㄟˇ": "shuǐ", "ㄋㄩˇ": "nǚ", "ㄖㄣˊ": "rén",
+                       "ㄔ": "chī", "ㄐㄩㄝˊ": "jué", "ㄧㄡˋ": "yòu", "ㄋㄧㄡˊ": "niú",
+                       "ㄍㄨㄟˇ": "guǐ", "ㄌㄩㄝˋ": "lüè", "ㄨㄥ": "wēng", "ㄉㄨㄥ": "dōng",
+                       "ㄇㄚ˙": "ma", "ㄦˊ": "ér", "ㄕˋ": "shì"}.items():
+            with self.subTest(zy=zy):
+                self.assertEqual(zhuyin_to_pinyin(zy), py)
+        self.assertEqual(zhuyin_to_pinyin("˙ㄇㄚ"), "ma")
+        self.assertIsNone(zhuyin_to_pinyin("ㄅㄅ"))
 
     def test_garbage(self):
         self.assertIsNone(pinyin_to_zhuyin("xyz"))
@@ -70,6 +87,22 @@ class GeneratedDataTests(unittest.TestCase):
         self.assertNotIn("ㄍㄨㄤˇ", rads[53]["zhuyin"])
         self.assertNotIn("ㄦˊ", rads[10]["zhuyin"])
         self.assertTrue(all(len(r["zhuyin"]) <= 2 for r in rads.values()))
+
+    def test_pinyin_is_parallel_to_zhuyin(self):
+        rads = {r["number"]: r for r in json.loads((OUT / "radicals.json").read_text(encoding="utf-8"))}
+        for r in rads.values():
+            self.assertEqual(len(r["pinyin"]), len(r["zhuyin"]), r["char"])
+            for z, p in zip(r["zhuyin"], r["pinyin"]):
+                self.assertEqual(pinyin_to_zhuyin(p), z.replace("˙", "") + ("˙" if "˙" in z else ""))
+        for n, py in {75: "mù", 85: "shuǐ", 38: "nǚ", 10: "rén", 60: "chī"}.items():
+            self.assertEqual(rads[n]["pinyin"][0], py)
+
+    def test_variants(self):
+        rads = {r["char"]: r for r in json.loads((OUT / "radicals.json").read_text(encoding="utf-8"))}
+        self.assertEqual(rads["水"]["variants"], ["氵"])
+        self.assertEqual(rads["邑"]["variants"], ["阝"])
+        self.assertEqual(rads["阜"]["variants"], ["阝"])
+        self.assertNotIn("variants", rads["木"])
 
 
 class ShapeLabelTests(unittest.TestCase):

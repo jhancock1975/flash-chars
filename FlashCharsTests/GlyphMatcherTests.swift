@@ -1,0 +1,118 @@
+import Foundation
+import Testing
+import UIKit
+@testable import FlashChars
+
+struct GlyphMatcherTests {
+    static let matcher = GlyphMatcher(radicals: RadicalStore.all)
+
+    @Test func printsTheFontsAvailable() {
+        let wanted = ["pingfang", "hiragino", "songti", "kai", "heiti"]
+        for f in UIFont.familyNames.sorted() where wanted.contains(where: { f.lowercased().contains($0) }) {
+            print("FONT-FAMILY \(f)")
+        }
+    }
+
+    @Test func templatesCoverEveryRadical() {
+        #expect(Set(Self.matcher.templates.map(\.number)).count == 214)
+        #expect(Self.matcher.templates.count >= 214 + 20)
+    }
+
+    @Test func emptyImageHasNoRanking() {
+        let blank = GlyphMatcher.render("　", fontName: "PingFangTC-Regular")
+        #expect(Self.matcher.rank(blank).isEmpty)
+    }
+
+    @Test func aGlyphInTheTemplateFontIsItsOwnNearestMatch() {
+        // 月 is both radical 74 and a variant of 肉, so two glyphs tie and one is lost.
+        var wrong: [String] = []
+        for r in RadicalStore.all {
+            let ranked = Self.matcher.rank(GlyphMatcher.render(r.char, fontName: "PingFangTC-Regular"))
+            if ranked.first?.number != r.number { wrong.append(r.char) }
+        }
+        #expect(wrong.count <= 1, "\(wrong)")
+    }
+
+    @Test func thinShapesKeepTheirAspect() {
+        let ranked = Self.matcher.rank(GlyphMatcher.render("一", fontName: "HiraginoSans-W4"))
+        #expect(ranked.prefix(3).contains { $0.number == 1 })
+    }
+
+    /// Handwriting stand-in: a different font from the templates, rotated up to 8
+    /// degrees, scaled unevenly, with the stroke width varied. Numbers are printed;
+    /// the floors are deliberately modest.
+    @Test(arguments: ["HiraMinProN-W3", "HiraginoSans-W4"]) func simulatedHandwriting(font: String) {
+        var rng = SplitMix(seed: 7)
+        let radicals = RadicalStore.all
+        var top1 = 0, top3 = 0, falseAccepts = 0, trials = 0
+        var missed: [String] = []
+        var seconds = 0.0
+        for r in radicals {
+            let image = Self.jittered(r.char, fontName: font, rng: &rng)
+            let t0 = Date()
+            let ranked = Self.matcher.rank(image)
+            seconds += Date().timeIntervalSince(t0)
+            let order = ranked.map(\.number)
+            if order.first == r.number { top1 += 1 }
+            if order.prefix(3).contains(r.number) { top3 += 1 } else {
+                missed.append("\(r.char)->\(RadicalStore.radical(number: order[0])?.char ?? "?")")
+            }
+            // A drawing of r offered as a random wrong radical.
+            for _ in 0..<5 {
+                var other = radicals[Int(rng.next() % UInt64(radicals.count))]
+                while other.number == r.number { other = radicals[Int(rng.next() % UInt64(radicals.count))] }
+                trials += 1
+                if order.prefix(3).contains(other.number) { falseAccepts += 1 }
+            }
+        }
+        let n = Double(radicals.count)
+        print("MATCHER \(font): top1 \(Int((Double(top1) / n * 100).rounded()))% (\(top1)/214), "
+              + "top3 \(Int((Double(top3) / n * 100).rounded()))% (\(top3)/214), "
+              + "false-accept \(String(format: "%.1f", Double(falseAccepts) / Double(trials) * 100))% (\(falseAccepts)/\(trials)), "
+              + "rank \(String(format: "%.1f", seconds / n * 1000)) ms each")
+        print("MATCHER-MISSED \(font): \(missed.joined(separator: " "))")
+        #expect(Double(top3) / n > 0.6)
+        #expect(Double(falseAccepts) / Double(trials) < 0.05)
+    }
+
+    static func jittered(_ glyph: String, fontName: String, rng: inout SplitMix) -> CGImage {
+        let side: CGFloat = 300
+        let angle = (rng.unit() * 2 - 1) * 8 * .pi / 180
+        let sx = 0.88 + rng.unit() * 0.24, sy = 0.88 + rng.unit() * 0.24
+        let dx = (rng.unit() - 0.5) * 40, dy = (rng.unit() - 0.5) * 40
+        let width = -(rng.unit() * 3)                // negative: fill and stroke; percent of font size
+        let format = UIGraphicsImageRendererFormat()
+        format.scale = 1
+        format.opaque = true
+        let image = UIGraphicsImageRenderer(size: CGSize(width: side, height: side), format: format).image { ctx in
+            UIColor.white.setFill()
+            ctx.fill(CGRect(x: 0, y: 0, width: side, height: side))
+            let c = ctx.cgContext
+            c.translateBy(x: side / 2 + dx, y: side / 2 + dy)
+            c.rotate(by: angle)
+            c.scaleBy(x: sx, y: sy)
+            let font = UIFont(name: fontName, size: 180)!
+            let s = NSAttributedString(string: glyph, attributes: [
+                .font: font, .foregroundColor: UIColor.black,
+                .strokeColor: UIColor.black, .strokeWidth: width,
+            ])
+            let box = s.size()
+            s.draw(at: CGPoint(x: -box.width / 2, y: -box.height / 2))
+        }
+        return image.cgImage!
+    }
+}
+
+/// A small seeded generator so the measured rates are repeatable.
+struct SplitMix: RandomNumberGenerator {
+    var state: UInt64
+    init(seed: UInt64) { state = seed }
+    mutating func next() -> UInt64 {
+        state &+= 0x9E3779B97F4A7C15
+        var z = state
+        z = (z ^ (z >> 30)) &* 0xBF58476D1CE4E5B9
+        z = (z ^ (z >> 27)) &* 0x94D049BB133111EB
+        return z ^ (z >> 31)
+    }
+    mutating func unit() -> Double { Double(next() >> 11) / Double(1 << 53) }
+}
