@@ -15,6 +15,7 @@
 		29B429CEFE9A7AC16955FFD5 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 4733197613F70AD118A87428 /* PrivacyInfo.xcprivacy */; };
 		2BF81D539434C2617B7C650B /* FlashCharsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 349D0E9356F55197F2B0330B /* FlashCharsApp.swift */; };
 		2E28B859834F5213B2C1A02D /* DecomposeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8FB1C00964A43B4B750BAF0 /* DecomposeView.swift */; };
+		38C3D216CC2DF5020A4F8C61 /* StoreScreenshots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47C4D9AD64BA294E98C9B73A /* StoreScreenshots.swift */; };
 		432E91DA868063900FF1485E /* chars.tsv in Resources */ = {isa = PBXBuildFile; fileRef = 76A25983E7557895D9030516 /* chars.tsv */; };
 		5594A55DA3687F20FBF42F11 /* DecomposerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFA025225A589FB213BA77F0 /* DecomposerTests.swift */; };
 		5AAAC4CF580A9DF6B6B1934E /* ZhuyinKeypad.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99D19F5EC6BE0B071C2F630D /* ZhuyinKeypad.swift */; };
@@ -51,6 +52,7 @@
 		349D0E9356F55197F2B0330B /* FlashCharsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlashCharsApp.swift; sourceTree = "<group>"; };
 		403D9EB44168B1B5A95A0AA5 /* PracticeSessionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeSessionTests.swift; sourceTree = "<group>"; };
 		4733197613F70AD118A87428 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		47C4D9AD64BA294E98C9B73A /* StoreScreenshots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreScreenshots.swift; sourceTree = "<group>"; };
 		5DE25173BBE93526FD7629AF /* radicals.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = radicals.json; sourceTree = "<group>"; };
 		6288A80071F78E1A05D94B75 /* FlashCharsUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = FlashCharsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		76A25983E7557895D9030516 /* chars.tsv */ = {isa = PBXFileReference; path = chars.tsv; sourceTree = "<group>"; };
@@ -130,6 +132,7 @@
 			isa = PBXGroup;
 			children = (
 				9C50401B0780E5CE520D8DDF /* FlashCharsUITests.swift */,
+				47C4D9AD64BA294E98C9B73A /* StoreScreenshots.swift */,
 			);
 			path = FlashCharsUITests;
 			sourceTree = "<group>";
@@ -286,6 +289,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				162D1F5768433BD22B3D3818 /* FlashCharsUITests.swift in Sources */,
+				38C3D216CC2DF5020A4F8C61 /* StoreScreenshots.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
