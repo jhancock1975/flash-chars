@@ -25,4 +25,9 @@ enum Settings {
     static let timerSecondsKey = "timerSeconds"
     static let defaultTimerSeconds = 10
     static let timerRange = 3...120
+
+    // The picture drill keeps its own timer, independent of Practice.
+    static let picturesTimerEnabledKey = "picturesTimerEnabled"
+    static let picturesTimerSecondsKey = "picturesTimerSeconds"
+    static let picturesModeKey = "picturesMode"
 }
