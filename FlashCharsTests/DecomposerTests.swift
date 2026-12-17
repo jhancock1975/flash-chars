@@ -1,0 +1,69 @@
+import Testing
+@testable import FlashChars
+
+struct DecomposerTests {
+    static let db = CharacterDatabase.load()
+
+    @Test func dataLoads() {
+        #expect(Self.db.info.count > 40_000)
+        #expect(Self.db.decomp.count > 80_000)
+    }
+
+    @Test func parsesRecords() {
+        #expect(CharacterDatabase.parseRecord("a(言,吾)") == Decomposition(kind: "a", parts: ["言", "吾"]))
+        #expect(CharacterDatabase.parseRecord("sl/s(99707,龱)") == Decomposition(kind: "sl/s", parts: ["99707", "龱"]))
+        #expect(CharacterDatabase.parseRecord("c()") == Decomposition(kind: "c", parts: []))
+    }
+
+    @Test func 語IsSpeechPlus吾() {
+        let n = Decomposer.breakdown("語", in: Self.db)
+        #expect(n.children?.map(\.glyph) == ["言", "吾"])
+        #expect(n.layout == "side by side")
+        #expect(n.children?[0].isIndexRadical == true)
+        #expect(n.children?[0].radical?.number == 149)
+        #expect(n.info?.zhuyin.first == "ㄩˇ")
+    }
+
+    @Test func radicalsAreLeavesBelowTheRoot() {
+        let 林 = Decomposer.breakdown("林", in: Self.db)
+        #expect(林.children?.map(\.glyph) == ["木", "木"])
+        #expect(林.children?.allSatisfy { $0.children == nil } == true)
+        // At the root, a radical itself still shows its parts.
+        #expect(Decomposer.breakdown("木", in: Self.db).children != nil)
+    }
+
+    @Test func repeatsAreExpanded() {
+        #expect(Decomposer.expandRepeats(Decomposition(kind: "ra", parts: ["木"])) == ["木", "木"])
+        #expect(Decomposer.expandRepeats(Decomposition(kind: "r3tr", parts: ["木"])) == ["木", "木", "木"])
+        #expect(Decomposer.expandRepeats(Decomposition(kind: "refh", parts: ["木"])) == ["木"])
+        #expect(Decomposer.breakdown("森", in: Self.db).children?.compactMap(\.glyph).filter { $0 == "木" }.count == 3)
+    }
+
+    @Test func radicalVariantFormsAreRecognised() {
+        let 河 = Decomposer.breakdown("河", in: Self.db)
+        let water = 河.children?.first
+        #expect(water?.radical?.number == 85)
+        #expect(water?.isIndexRadical == true)
+    }
+
+    @Test func unencodedShapesNeverShowANumberAndAlwaysExpand() {
+        func check(_ n: ComponentNode) {
+            if let g = n.glyph {
+                let numeric = g.allSatisfy { $0.isNumber }
+                #expect(!numeric, "numeric glyph \(g)")
+            }
+            else { #expect(n.children?.isEmpty == false, "unencoded leaf at \(n.id)") }
+            n.children?.forEach(check)
+        }
+        for ch in ["鬱", "龜", "樂", "靈", "聽", "齒", "邊", "學", "體", "讀"] {
+            check(Decomposer.breakdown(ch, in: Self.db))
+        }
+    }
+
+    @Test func extractsCharactersFromPastedText() {
+        #expect(Decomposer.characters(in: "我愛 Taiwan 台灣！") == ["我", "愛", "台", "灣"])
+        #expect(Decomposer.characters(in: "𠀋a𠀋") == ["𠀋"])          // Ext-B, surrogate pair
+        #expect(Decomposer.characters(in: "hello 123").isEmpty)
+        #expect(Decomposer.characters(in: "ㄅㄆㄇ").isEmpty)
+    }
+}

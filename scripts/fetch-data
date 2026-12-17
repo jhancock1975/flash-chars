@@ -1,0 +1,20 @@
+#!/bin/bash
+# Download the source data and regenerate FlashChars/Resources/.
+#
+#   scripts/fetch-data
+#
+# Sources: Unicode's latest Unihan.zip and CJKRadicals.txt, and cjk-decomp.txt
+# from github.com/amake/cjk-decomp. Downloads land in data-src/ (git-ignored);
+# the generated files are committed, so a normal build never needs this.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+mkdir -p data-src
+cd data-src
+fetch() { curl -fsSL --connect-timeout 10 --max-time 300 -o "$1" "$2"; }
+fetch Unihan.zip https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip
+fetch CJKRadicals.txt https://www.unicode.org/Public/UCD/latest/ucd/CJKRadicals.txt
+fetch cjk-decomp.txt https://raw.githubusercontent.com/amake/cjk-decomp/master/cjk-decomp.txt
+unzip -oq Unihan.zip
+cd ..
+python3 scripts/build_data.py data-src
+python3 scripts/test_build_data.py

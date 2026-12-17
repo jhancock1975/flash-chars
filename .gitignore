@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+._*
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+.build/
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.xcresult
+
+# Swift Package Manager
+.swiftpm/
+
+# Python
+__pycache__/
+
+# Downloaded source data (scripts/fetch-data); the generated files are committed
+data-src/
+
+# App Store Connect API keys and other secrets
+*.p8
+*.p12
+*.mobileprovision
+*.local.md

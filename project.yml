@@ -1,0 +1,67 @@
+name: FlashChars
+options:
+  bundleIdPrefix: John-Hancock
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    DEVELOPMENT_TEAM: 5H22F8M69N
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    IPHONEOS_DEPLOYMENT_TARGET: "18.0"
+targets:
+  FlashChars:
+    type: application
+    platform: iOS
+    sources:
+      - path: FlashChars
+    settings:
+      base:
+        PRODUCT_NAME: FlashChars
+        PRODUCT_BUNDLE_IDENTIFIER: John-Hancock.flashchars
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Flash Chars
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.education
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        CODE_SIGN_STYLE: Automatic
+  FlashCharsTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [FlashCharsTests]
+    dependencies:
+      - target: FlashChars
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: John-Hancock.flashcharsTests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: $(BUILT_PRODUCTS_DIR)/FlashChars.app/FlashChars
+        BUNDLE_LOADER: $(TEST_HOST)
+  FlashCharsUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [FlashCharsUITests]
+    dependencies:
+      - target: FlashChars
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: John-Hancock.flashcharsUITests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: FlashChars
+schemes:
+  FlashChars:
+    build:
+      targets:
+        FlashChars: all
+        FlashCharsTests: [test]
+        FlashCharsUITests: [test]
+    test:
+      targets: [FlashCharsTests, FlashCharsUITests]

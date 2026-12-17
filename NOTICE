@@ -1,0 +1,19 @@
+Flash Chars
+Copyright 2026 John Hancock
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+--------------------------------------------------------------------------------
+This product bundles data derived from the following sources. Each remains
+under its own terms.
+
+CJK Decomposition Data (FlashChars/Resources/decomp.txt)
+  Compiled by Gavin Grover; distributed via https://github.com/amake/cjk-decomp
+  Used under the Apache License, Version 2.0 (one of the six licences the
+  data is offered under).
+
+Unicode Character Database: Unihan and CJKRadicals.txt
+  (source of FlashChars/Resources/radicals.json and chars.tsv)
+  Copyright (c) 1991-2026 Unicode, Inc.
+  Unicode License v3, reproduced in LICENSES/Unicode-3.0.txt.
+  Readings are converted from pinyin to zhuyin by scripts/build_data.py.

@@ -1,0 +1,92 @@
+#!/bin/bash
+# Archive and export a signed Flash Chars build for App Store submission.
+#
+#   scripts/package-release            # archive + export App Store ipa
+#   scripts/package-release --archive  # archive only
+#
+# Same approach as pockterm: archive under a neutral derived-data path with
+# -ffile-prefix-map, refuse to export if a home-directory path is baked into the
+# binary, and sign manually against an existing distribution profile so no
+# Admin-role API key is needed.
+set -euo pipefail
+
+cd "$(dirname "$0")/.."
+PROFILE_NAME="Flash Chars App Store"
+BUNDLE_ID="John-Hancock.flashchars"
+TEAM_ID="5H22F8M69N"
+BUILD_ROOT=/tmp/flashchars-release
+DERIVED="$BUILD_ROOT/dd"
+ARCHIVE="$BUILD_ROOT/FlashChars.xcarchive"
+EXPORT_DIR="$BUILD_ROOT/export"
+OUT=build/release
+
+command -v xcodegen >/dev/null && xcodegen generate --quiet
+rm -rf "$BUILD_ROOT"
+mkdir -p "$DERIVED" "$OUT"
+
+echo "==> archiving"
+PREFIX_MAP="-ffile-prefix-map=$PWD/="
+xcodebuild -project FlashChars.xcodeproj -scheme FlashChars \
+    -configuration Release -destination 'generic/platform=iOS' \
+    -derivedDataPath "$DERIVED" -archivePath "$ARCHIVE" \
+    OTHER_CFLAGS="\$(inherited) $PREFIX_MAP" \
+    OTHER_SWIFT_FLAGS="\$(inherited) -file-prefix-map $PWD/=" \
+    -allowProvisioningUpdates archive
+
+BIN="$ARCHIVE/Products/Applications/FlashChars.app/FlashChars"
+echo
+echo "==> identity check on the archived binary"
+LEAKS=$(strings -a "$BIN" | grep -oE '/Users/[A-Za-z0-9._-]+' | sort -u || true)
+if [[ -n "$LEAKS" ]]; then
+    echo "!! personal build paths still present:"; echo "$LEAKS"
+    echo "   (refusing to export; fix before submitting)"
+    exit 1
+fi
+echo "   ok no personal build paths in the shipped binary"
+
+if [[ "${1:-}" == "--archive" ]]; then
+    cp -R "$ARCHIVE" "$OUT/" && echo "archive: $OUT/$(basename "$ARCHIVE")"
+    exit 0
+fi
+
+PROFILE_DIR="$HOME/Library/Developer/Xcode/UserData/Provisioning Profiles"
+if ! grep -qla "$PROFILE_NAME" "$PROFILE_DIR"/*.mobileprovision 2>/dev/null; then
+    cp -R "$ARCHIVE" "$OUT/"
+    echo "!! the '$PROFILE_NAME' provisioning profile is not installed."
+    echo "   Create it at developer.apple.com (App Store distribution, $BUNDLE_ID),"
+    echo "   then download it, or open the archive in Xcode > Organizer > Distribute App."
+    echo "   archive: $OUT/$(basename "$ARCHIVE")"
+    exit 1
+fi
+
+cat > "$BUILD_ROOT/ExportOptions.plist" <<PLIST
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>method</key><string>app-store-connect</string>
+    <key>destination</key><string>export</string>
+    <key>teamID</key><string>$TEAM_ID</string>
+    <key>uploadSymbols</key><true/>
+    <key>signingStyle</key><string>manual</string>
+    <key>signingCertificate</key><string>Apple Distribution</string>
+    <key>provisioningProfiles</key>
+    <dict>
+        <key>$BUNDLE_ID</key><string>$PROFILE_NAME</string>
+    </dict>
+</dict>
+</plist>
+PLIST
+
+echo
+echo "==> exporting for App Store"
+xcodebuild -exportArchive -archivePath "$ARCHIVE" \
+    -exportOptionsPlist "$BUILD_ROOT/ExportOptions.plist" -exportPath "$EXPORT_DIR"
+cp -R "$ARCHIVE" "$OUT/"
+cp "$EXPORT_DIR"/*.ipa "$OUT/"
+echo
+echo "artifacts in $OUT:"; ls -la "$OUT" | tail -n +2
+echo
+echo "Next: upload with"
+echo "  xcrun altool --upload-app -f $OUT/FlashChars.ipa -t ios --apiKey <KEY_ID> --apiIssuer <ISSUER_ID>"
+echo "  (the .p8 goes in ~/.appstoreconnect/private_keys/, never in this repo)"
