@@ -86,8 +86,9 @@ private struct PictureCard: View {
 
     var body: some View {
         GeometryReader { geo in
+          ScrollView {
             let side = pictureSide(geo.size)
-            VStack(spacing: 10) {
+            VStack(spacing: 6) {
                 if drill.timeLimit != nil {
                     Countdown(drill: drill)
                 }
@@ -109,11 +110,6 @@ private struct PictureCard: View {
                 if let outcome = drill.outcome {
                     Feedback(radical: drill.current, outcome: outcome, given: given, handwritten: mode == .write)
                     Spacer(minLength: 0)
-                    Button { go(1) } label: {
-                        Text("Next").frame(maxWidth: .infinity, minHeight: 36)
-                    }
-                    .buttonStyle(.borderedProminent)
-                    .accessibilityIdentifier("pictures-next-card")
                 } else {
                     answerArea
                 }
@@ -121,7 +117,10 @@ private struct PictureCard: View {
             .padding(.horizontal)
             .padding(.vertical, 8)
             .frame(maxWidth: wide ? 700 : .infinity)
-            .frame(maxWidth: .infinity)
+            .frame(maxWidth: .infinity, minHeight: geo.size.height, alignment: .top)
+          }
+          .scrollBounceBehavior(.basedOnSize)
+          .safeAreaInset(edge: .bottom) { actionBar.frame(maxWidth: wide ? 700 : .infinity).background(.bar) }
         }
         .animation(.easeInOut(duration: 0.2), value: drill.index)
         .onChange(of: mode) { clearAnswer() }
@@ -143,17 +142,17 @@ private struct PictureCard: View {
         let byWidth = min(size.width, wide ? 700 : .infinity) - 32 - arrows
         let below: CGFloat
         if drill.isAnswered {
-            below = 300
+            below = 260
         } else {
             switch mode {
-            case .zhuyin: below = 380
+            case .zhuyin: below = wide ? 400 : 600
             case .pinyin: below = 190
-            case .write: below = wide ? 440 : 330
+            case .write: below = wide ? 480 : 440
             }
         }
         let timer: CGFloat = drill.timeLimit == nil ? 0 : 30
         let byHeight = size.height - below - timer - 50
-        return max(120, min(byWidth, byHeight, wide ? 520 : 400))
+        return max(130, min(byWidth, byHeight, wide ? 520 : 400))
     }
 
     private func arrow(_ symbol: String, id: String, label: String, action: @escaping () -> Void) -> some View {
@@ -169,13 +168,14 @@ private struct PictureCard: View {
         switch mode {
         case .zhuyin:
             Text(drill.input.isEmpty ? "ㄅㄆㄇ…" : Zhuyin.display(drill.input))
-                .font(.system(size: 32, weight: .medium))
+                .font(.system(size: 26, weight: .medium))
                 .foregroundStyle(drill.input.isEmpty ? .tertiary : .primary)
-                .frame(maxWidth: .infinity, minHeight: 46)
+                .frame(maxWidth: .infinity, minHeight: 38)
                 .background(.quaternary.opacity(0.5), in: .rect(cornerRadius: 12))
                 .accessibilityIdentifier("pictures-input")
             ZhuyinKeypad(onSymbol: { drill.input += $0 },
                          onDelete: { if !drill.input.isEmpty { drill.input.removeLast() } })
+                .controlSize(.small)
             Spacer(minLength: 0)
         case .pinyin:
             TextField("pinyin, e.g. mu4 or mù", text: $drill.input)
@@ -191,12 +191,24 @@ private struct PictureCard: View {
             Spacer(minLength: 0)
         case .write:
             InkCanvas(drawing: $drawing)
-                .frame(maxWidth: .infinity, minHeight: 150, maxHeight: wide ? 360 : 220)
+                .frame(maxWidth: .infinity, minHeight: 150, maxHeight: wide ? 360 : 300)
                 .clipShape(.rect(cornerRadius: 12))
                 .overlay(RoundedRectangle(cornerRadius: 12).stroke(.quaternary, lineWidth: 1))
                 .accessibilityIdentifier("pictures-canvas")
             if checking { ProgressView() }
         }
+    }
+
+    /// Pinned above the tab bar so Check is never scrolled away.
+    @ViewBuilder private var actionBar: some View {
+        if drill.isAnswered {
+            Button { go(1) } label: {
+                Text("Next").frame(maxWidth: .infinity, minHeight: 36)
+            }
+            .buttonStyle(.borderedProminent)
+            .accessibilityIdentifier("pictures-next-card")
+            .padding(.horizontal).padding(.vertical, 8)
+        } else {
         HStack {
             Button("Skip") { typing = false; drill.skip(); given = nil }
                 .buttonStyle(.bordered)
@@ -212,6 +224,8 @@ private struct PictureCard: View {
             .buttonStyle(.borderedProminent)
             .disabled(!canCheck)
             .accessibilityIdentifier("pictures-check")
+        }
+            .padding(.horizontal).padding(.vertical, 8)
         }
     }
 
