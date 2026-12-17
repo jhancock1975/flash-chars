@@ -23,6 +23,8 @@ final class PracticeSession {
     /// nil when the timer is off.
     private(set) var deadline: Date?
     private(set) var timeLimit: TimeInterval?
+    /// Time left when the clock was paused (tab switched away, app backgrounded).
+    private(set) var pausedRemaining: TimeInterval?
 
     private let radicals: [Radical]
     private var pickNext: ([Radical], Radical?) -> Radical
@@ -48,6 +50,7 @@ final class PracticeSession {
     var isAnswered: Bool { outcome != nil }
 
     func remaining(at now: Date) -> TimeInterval? {
+        if let pausedRemaining, outcome == nil { return pausedRemaining }
         guard let deadline, outcome == nil else { return nil }
         return max(0, deadline.timeIntervalSince(now))
     }
@@ -95,6 +98,7 @@ final class PracticeSession {
     }
 
     func next(at now: Date = .now) {
+        pausedRemaining = nil
         current = pickNext(radicals, current)
         input = ""
         outcome = nil
@@ -104,6 +108,21 @@ final class PracticeSession {
     /// Turn the timer on or off; restarts the clock for the current radical.
     func setTimeLimit(_ limit: TimeInterval?, now: Date = .now) {
         timeLimit = limit
+        pausedRemaining = nil
         deadline = (outcome == nil) ? limit.map { now.addingTimeInterval($0) } : nil
+    }
+
+    /// Stop the clock while the drill is off screen, so coming back is not an
+    /// instant "time's up".
+    func pause(at now: Date = .now) {
+        guard let deadline, outcome == nil, pausedRemaining == nil else { return }
+        pausedRemaining = max(0, deadline.timeIntervalSince(now))
+        self.deadline = nil
+    }
+
+    func resume(at now: Date = .now) {
+        guard let left = pausedRemaining else { return }
+        pausedRemaining = nil
+        deadline = now.addingTimeInterval(left)
     }
 }

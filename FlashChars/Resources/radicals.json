@@ -3,9 +3,7 @@
   "number": 1,
   "char": "一",
   "zhuyin": [
-   "ㄧ",
-   "ㄧˊ",
-   "ㄧˋ"
+   "ㄧ"
   ],
   "meaning": "one; a, an; alone"
  },
@@ -29,8 +27,7 @@
   "number": 4,
   "char": "丿",
   "zhuyin": [
-   "ㄆㄧㄝˇ",
-   "ㄧˋ"
+   "ㄆㄧㄝˇ"
   ],
   "meaning": "line"
  },
@@ -38,9 +35,7 @@
   "number": 5,
   "char": "乙",
   "zhuyin": [
-   "ㄧˇ",
-   "ㄧˋ",
-   "ㄐㄩㄝˊ"
+   "ㄧˇ"
   ],
   "meaning": "second; 2nd heavenly stem"
  },
@@ -72,8 +67,7 @@
   "number": 9,
   "char": "人",
   "zhuyin": [
-   "ㄖㄣˊ",
-   "ㄖㄣ˙"
+   "ㄖㄣˊ"
   ],
   "meaning": "man; people; mankind; someone else"
  },
@@ -81,10 +75,9 @@
   "number": 10,
   "char": "儿",
   "zhuyin": [
-   "ㄦˊ",
    "ㄖㄣˊ"
   ],
-  "meaning": "son, child"
+  "meaning": "legs; walking man"
  },
  {
   "number": 11,
@@ -98,8 +91,7 @@
   "number": 12,
   "char": "八",
   "zhuyin": [
-   "ㄅㄚ",
-   "ㄅㄚˊ"
+   "ㄅㄚ"
   ],
   "meaning": "eight; all around, all sides"
  },
@@ -107,8 +99,7 @@
   "number": 13,
   "char": "冂",
   "zhuyin": [
-   "ㄐㄩㄥ",
-   "ㄐㄩㄥˇ"
+   "ㄐㄩㄥ"
   ],
   "meaning": "wide"
  },
@@ -132,8 +123,7 @@
   "number": 16,
   "char": "几",
   "zhuyin": [
-   "ㄐㄧ",
-   "ㄐㄧˇ"
+   "ㄐㄧ"
   ],
   "meaning": "small table"
  },
@@ -141,8 +131,8 @@
   "number": 17,
   "char": "凵",
   "zhuyin": [
-   "ㄑㄧㄢˇ",
-   "ㄎㄢˇ"
+   "ㄎㄢˇ",
+   "ㄑㄧㄢˇ"
   ],
   "meaning": "receptacle"
  },
@@ -150,8 +140,7 @@
   "number": 18,
   "char": "刀",
   "zhuyin": [
-   "ㄉㄠ",
-   "ㄉㄧㄠ"
+   "ㄉㄠ"
   ],
   "meaning": "knife; old coin; measure"
  },
@@ -159,8 +148,7 @@
   "number": 19,
   "char": "力",
   "zhuyin": [
-   "ㄌㄧˋ",
-   "ㄌㄧ˙"
+   "ㄌㄧˋ"
   ],
   "meaning": "power, capability, influence"
  },
@@ -176,8 +164,7 @@
   "number": 21,
   "char": "匕",
   "zhuyin": [
-   "ㄅㄧˇ",
-   "ㄆㄧㄣˋ"
+   "ㄅㄧˇ"
   ],
   "meaning": "spoon, ladle; knife, dirk"
  },
@@ -185,8 +172,7 @@
   "number": 22,
   "char": "匚",
   "zhuyin": [
-   "ㄈㄤ",
-   "ㄈㄤˋ"
+   "ㄈㄤ"
   ],
   "meaning": "box"
  },
@@ -210,9 +196,7 @@
   "number": 25,
   "char": "卜",
   "zhuyin": [
-   "ㄅㄨˇ",
-   "ㄅㄛ˙",
-   "ㄆㄨ"
+   "ㄅㄨˇ"
   ],
   "meaning": "fortune telling; prophesy"
  },
@@ -228,10 +212,7 @@
   "number": 27,
   "char": "厂",
   "zhuyin": [
-   "ㄏㄢˇ",
-   "ㄔㄤˇ",
-   "ㄢ",
-   "ㄧㄢˊ"
+   "ㄏㄢˇ"
   ],
   "meaning": "cliff"
  },
@@ -239,8 +220,7 @@
   "number": 28,
   "char": "厶",
   "zhuyin": [
-   "ㄙ",
-   "ㄇㄡˇ"
+   "ㄙ"
   ],
   "meaning": "private, secret"
  },
@@ -256,8 +236,7 @@
   "number": 30,
   "char": "口",
   "zhuyin": [
-   "ㄎㄡˇ",
-   "ㄎㄡ˙"
+   "ㄎㄡˇ"
   ],
   "meaning": "mouth; open end; entrance, gate"
  },
@@ -265,8 +244,7 @@
   "number": 31,
   "char": "囗",
   "zhuyin": [
-   "ㄨㄟˊ",
-   "ㄍㄨㄛˊ"
+   "ㄨㄟˊ"
   ],
   "meaning": "erect, proud; upright; bald"
  },
@@ -274,10 +252,7 @@
   "number": 32,
   "char": "土",
   "zhuyin": [
-   "ㄊㄨˇ",
-   "ㄉㄨˋ",
-   "ㄔㄚˇ",
-   "ㄊㄨˊ"
+   "ㄊㄨˇ"
   ],
   "meaning": "soil, earth; items made of earth"
  },
@@ -285,8 +260,7 @@
   "number": 33,
   "char": "士",
   "zhuyin": [
-   "ㄕˋ",
-   "ㄕ˙"
+   "ㄕˋ"
   ],
   "meaning": "scholar, gentleman; soldier"
  },
@@ -294,8 +268,7 @@
   "number": 34,
   "char": "夂",
   "zhuyin": [
-   "ㄓˇ",
-   "ㄓㄨㄥ"
+   "ㄓˇ"
   ],
   "meaning": "go"
  },
@@ -311,8 +284,8 @@
   "number": 36,
   "char": "夕",
   "zhuyin": [
-   "ㄒㄧ",
-   "ㄧˋ"
+   "ㄒㄧˋ",
+   "ㄒㄧ"
   ],
   "meaning": "evening, night, dusk; slanted"
  },
@@ -320,9 +293,7 @@
   "number": 37,
   "char": "大",
   "zhuyin": [
-   "ㄉㄚˋ",
-   "ㄉㄞˋ",
-   "ㄊㄞˋ"
+   "ㄉㄚˋ"
   ],
   "meaning": "big, great, vast, large, high"
  },
@@ -330,10 +301,7 @@
   "number": 38,
   "char": "女",
   "zhuyin": [
-   "ㄋㄩˇ",
-   "ㄋㄩ˙",
-   "ㄋㄩˋ",
-   "ㄖㄨˇ"
+   "ㄋㄩˇ"
   ],
   "meaning": "woman, girl; feminine; 10th lunar mansion, determinative star ε Aquarii (Albali)"
  },
@@ -341,8 +309,7 @@
   "number": 39,
   "char": "子",
   "zhuyin": [
-   "ㄗˇ",
-   "ㄗ˙"
+   "ㄗˇ"
   ],
   "meaning": "offspring, child; fruit, seed of; first earthly branch"
  },
@@ -358,9 +325,7 @@
   "number": 41,
   "char": "寸",
   "zhuyin": [
-   "ㄘㄨㄣˋ",
-   "ㄘㄨㄣ˙",
-   "ㄘㄨㄣˇ"
+   "ㄘㄨㄣˋ"
   ],
   "meaning": "inch; small, tiny"
  },
@@ -376,8 +341,7 @@
   "number": 43,
   "char": "尢",
   "zhuyin": [
-   "ㄨㄤ",
-   "ㄧㄡˊ"
+   "ㄨㄤ"
   ],
   "meaning": "weak"
  },
@@ -393,8 +357,7 @@
   "number": 45,
   "char": "屮",
   "zhuyin": [
-   "ㄔㄜˋ",
-   "ㄘㄠˇ"
+   "ㄔㄜˋ"
   ],
   "meaning": "sprout"
  },
@@ -410,8 +373,7 @@
   "number": 47,
   "char": "巛",
   "zhuyin": [
-   "ㄔㄨㄢ",
-   "ㄕㄨㄣˋ"
+   "ㄔㄨㄢ"
   ],
   "meaning": "river"
  },
@@ -427,8 +389,7 @@
   "number": 49,
   "char": "己",
   "zhuyin": [
-   "ㄐㄧˇ",
-   "ㄑㄧˇ"
+   "ㄐㄧˇ"
   ],
   "meaning": "self, oneself; personal, private; 6th heavenly stem"
  },
@@ -444,9 +405,7 @@
   "number": 51,
   "char": "干",
   "zhuyin": [
-   "ㄍㄢ",
-   "ㄍㄢˋ",
-   "ㄢˋ"
+   "ㄍㄢ"
   ],
   "meaning": "shield; to oppose"
  },
@@ -454,8 +413,7 @@
   "number": 52,
   "char": "幺",
   "zhuyin": [
-   "ㄧㄠ",
-   "ㄇㄧˋ"
+   "ㄧㄠ"
   ],
   "meaning": "one; tiny, small"
  },
@@ -463,9 +421,7 @@
   "number": 53,
   "char": "广",
   "zhuyin": [
-   "ㄧㄢˇ",
-   "ㄍㄨㄤˇ",
-   "ㄢ"
+   "ㄧㄢˇ"
   ],
   "meaning": "shelter, house on a cliff"
  },
@@ -473,8 +429,7 @@
   "number": 54,
   "char": "廴",
   "zhuyin": [
-   "ㄧㄣˇ",
-   "ㄧㄣˋ"
+   "ㄧㄣˇ"
   ],
   "meaning": "go"
  },
@@ -514,8 +469,7 @@
   "number": 59,
   "char": "彡",
   "zhuyin": [
-   "ㄕㄢ",
-   "ㄒㄧㄢˇ"
+   "ㄕㄢ"
   ],
   "meaning": "hair"
  },
@@ -523,8 +477,8 @@
   "number": 60,
   "char": "彳",
   "zhuyin": [
-   "ㄔˋ",
-   "ㄈㄨˊ"
+   "ㄔ",
+   "ㄔˋ"
   ],
   "meaning": "step with left foot; rad. no 60"
  },
@@ -532,8 +486,7 @@
   "number": 61,
   "char": "心",
   "zhuyin": [
-   "ㄒㄧㄣ",
-   "ㄒㄧㄣ˙"
+   "ㄒㄧㄣ"
   ],
   "meaning": "heart; mind, intelligence; soul; 5th lunar mansion, determinative star α Scorpii (Antares)"
  },
@@ -549,8 +502,7 @@
   "number": 63,
   "char": "戶",
   "zhuyin": [
-   "ㄏㄨˋ",
-   "ㄏㄨ˙"
+   "ㄏㄨˋ"
   ],
   "meaning": "door; family, household"
  },
@@ -558,8 +510,7 @@
   "number": 64,
   "char": "手",
   "zhuyin": [
-   "ㄕㄡˇ",
-   "ㄕㄡ˙"
+   "ㄕㄡˇ"
   ],
   "meaning": "hand"
  },
@@ -567,9 +518,7 @@
   "number": 65,
   "char": "支",
   "zhuyin": [
-   "ㄓ",
-   "ㄓˋ",
-   "ㄑㄧˊ"
+   "ㄓ"
   ],
   "meaning": "disperse, pay; support; branch"
  },
@@ -593,9 +542,7 @@
   "number": 68,
   "char": "斗",
   "zhuyin": [
-   "ㄉㄡˇ",
-   "ㄉㄡˋ",
-   "ㄓㄨˇ"
+   "ㄉㄡˇ"
   ],
   "meaning": "a dipper; unit of volume (ten 升 or litres); 8th lunar mansion, determinative star φ Sagittarii"
  },
@@ -611,13 +558,7 @@
   "number": 70,
   "char": "方",
   "zhuyin": [
-   "ㄈㄤ",
-   "ㄈㄤ˙",
-   "ㄈㄤˊ",
-   "ㄈㄤˇ",
-   "ㄆㄤˊ",
-   "ㄨㄤˇ",
-   "ㄈㄥ"
+   "ㄈㄤ"
   ],
   "meaning": "a square, rectangle; a region; local"
  },
@@ -625,8 +566,7 @@
   "number": 71,
   "char": "无",
   "zhuyin": [
-   "ㄨˊ",
-   "ㄇㄛˊ"
+   "ㄨˊ"
   ],
   "meaning": "negative, no, not"
  },
@@ -650,9 +590,7 @@
   "number": 74,
   "char": "月",
   "zhuyin": [
-   "ㄩㄝˋ",
-   "ㄩㄝ˙",
-   "ㄖㄨˋ"
+   "ㄩㄝˋ"
   ],
   "meaning": "moon; month"
  },
@@ -668,8 +606,7 @@
   "number": 76,
   "char": "欠",
   "zhuyin": [
-   "ㄑㄧㄢˋ",
-   "ㄑㄧㄢ˙"
+   "ㄑㄧㄢˋ"
   ],
   "meaning": "owe, lack, be deficient"
  },
@@ -685,9 +622,7 @@
   "number": 78,
   "char": "歹",
   "zhuyin": [
-   "ㄉㄞˇ",
-   "ㄜˋ",
-   "ㄉㄞ"
+   "ㄉㄞˇ"
   ],
   "meaning": "bad, vicious, depraved, wicked"
  },
@@ -703,8 +638,7 @@
   "number": 80,
   "char": "毋",
   "zhuyin": [
-   "ㄨˊ",
-   "ㄇㄡˊ"
+   "ㄨˊ"
   ],
   "meaning": "do not; not; surname"
  },
@@ -712,10 +646,7 @@
   "number": 81,
   "char": "比",
   "zhuyin": [
-   "ㄅㄧˇ",
-   "ㄅㄧˋ",
-   "ㄆㄧˊ",
-   "ㄆㄧˇ"
+   "ㄅㄧˇ"
   ],
   "meaning": "to compare, liken; comparison; than; hexagram ䷇"
  },
@@ -723,9 +654,7 @@
   "number": 82,
   "char": "毛",
   "zhuyin": [
-   "ㄇㄠˊ",
-   "ㄇㄠ˙",
-   "ㄇㄠˋ"
+   "ㄇㄠˊ"
   ],
   "meaning": "hair, fur, feathers; coarse"
  },
@@ -733,9 +662,7 @@
   "number": 83,
   "char": "氏",
   "zhuyin": [
-   "ㄕˋ",
-   "ㄓ",
-   "ㄐㄧㄥ"
+   "ㄕˋ"
   ],
   "meaning": "clan, family; mister"
  },
@@ -743,9 +670,7 @@
   "number": 84,
   "char": "气",
   "zhuyin": [
-   "ㄑㄧˋ",
-   "ㄑㄧ˙",
-   "ㄑㄧˇ"
+   "ㄑㄧˋ"
   ],
   "meaning": "steam, vapor"
  },
@@ -761,8 +686,7 @@
   "number": 86,
   "char": "火",
   "zhuyin": [
-   "ㄏㄨㄛˇ",
-   "ㄏㄨㄛ"
+   "ㄏㄨㄛˇ"
   ],
   "meaning": "fire, flame; burn; anger, rage"
  },
@@ -770,8 +694,7 @@
   "number": 87,
   "char": "爪",
   "zhuyin": [
-   "ㄓㄠˇ",
-   "ㄓㄨㄚˇ"
+   "ㄓㄠˇ"
   ],
   "meaning": "claw, nail, talon; animal feet"
  },
@@ -779,8 +702,7 @@
   "number": 88,
   "char": "父",
   "zhuyin": [
-   "ㄈㄨˋ",
-   "ㄈㄨˇ"
+   "ㄈㄨˋ"
   ],
   "meaning": "father"
  },
@@ -788,8 +710,7 @@
   "number": 89,
   "char": "爻",
   "zhuyin": [
-   "ㄧㄠˊ",
-   "ㄒㄧㄠˋ"
+   "ㄧㄠˊ"
   ],
   "meaning": "diagrams for divination"
  },
@@ -806,9 +727,7 @@
   "number": 91,
   "char": "片",
   "zhuyin": [
-   "ㄆㄧㄢˋ",
-   "ㄆㄧㄢ",
-   "ㄆㄢˋ"
+   "ㄆㄧㄢˋ"
   ],
   "meaning": "slice, splinter, strip"
  },
@@ -816,8 +735,7 @@
   "number": 92,
   "char": "牙",
   "zhuyin": [
-   "ㄧㄚˊ",
-   "ㄧㄚˋ"
+   "ㄧㄚˊ"
   ],
   "meaning": "tooth, molars, teeth; serrated"
  },
@@ -841,8 +759,7 @@
   "number": 95,
   "char": "玄",
   "zhuyin": [
-   "ㄒㄩㄢˊ",
-   "ㄒㄩㄢˋ"
+   "ㄒㄩㄢˊ"
   ],
   "meaning": "deep, profound, abstruse"
  },
@@ -866,8 +783,7 @@
   "number": 98,
   "char": "瓦",
   "zhuyin": [
-   "ㄨㄚˇ",
-   "ㄨㄚˋ"
+   "ㄨㄚˇ"
   ],
   "meaning": "tile; earthenware pottery; girl"
  },
@@ -875,8 +791,7 @@
   "number": 99,
   "char": "甘",
   "zhuyin": [
-   "ㄍㄢ",
-   "ㄏㄢ"
+   "ㄍㄢ"
   ],
   "meaning": "sweetness; sweet, tasty"
  },
@@ -884,8 +799,7 @@
   "number": 100,
   "char": "生",
   "zhuyin": [
-   "ㄕㄥ",
-   "ㄕㄥ˙"
+   "ㄕㄥ"
   ],
   "meaning": "life, living, lifetime; birth"
  },
@@ -893,8 +807,7 @@
   "number": 101,
   "char": "用",
   "zhuyin": [
-   "ㄩㄥˋ",
-   "ㄩㄥ˙"
+   "ㄩㄥˋ"
   ],
   "meaning": "use, employ, apply, operate; use"
  },
@@ -910,9 +823,7 @@
   "number": 103,
   "char": "疋",
   "zhuyin": [
-   "ㄆㄧˇ",
-   "ㄧㄚˇ",
-   "ㄕㄨ"
+   "ㄆㄧˇ"
   ],
   "meaning": "roll, bolt of cloth; foot"
  },
@@ -920,8 +831,8 @@
   "number": 104,
   "char": "疒",
   "zhuyin": [
-   "ㄋㄜˋ",
-   "ㄔㄨㄤˊ"
+   "ㄔㄨㄤˊ",
+   "ㄋㄜˋ"
   ],
   "meaning": "sick"
  },
@@ -937,9 +848,7 @@
   "number": 106,
   "char": "白",
   "zhuyin": [
-   "ㄅㄞˊ",
-   "ㄅㄞ˙",
-   "ㄅㄛˊ"
+   "ㄅㄞˊ"
   ],
   "meaning": "white; pure, unblemished; bright"
  },
@@ -955,8 +864,7 @@
   "number": 108,
   "char": "皿",
   "zhuyin": [
-   "ㄇㄧㄣˇ",
-   "ㄇㄧㄥˇ"
+   "ㄇㄧㄣˇ"
   ],
   "meaning": "shallow container; rad. no. 108"
  },
@@ -988,8 +896,7 @@
   "number": 112,
   "char": "石",
   "zhuyin": [
-   "ㄕˊ",
-   "ㄉㄢˋ"
+   "ㄕˊ"
   ],
   "meaning": "stone, rock, mineral"
  },
@@ -997,10 +904,7 @@
   "number": 113,
   "char": "示",
   "zhuyin": [
-   "ㄕˋ",
-   "ㄑㄧˊ",
-   "ㄓˋ",
-   "ㄕˊ"
+   "ㄕˋ"
   ],
   "meaning": "show, manifest; demonstrate"
  },
@@ -1024,8 +928,8 @@
   "number": 116,
   "char": "穴",
   "zhuyin": [
-   "ㄒㄩㄝˊ",
-   "ㄐㄩㄝˊ"
+   "ㄒㄩㄝˋ",
+   "ㄒㄩㄝˊ"
   ],
   "meaning": "cave, den, hole"
  },
@@ -1033,8 +937,7 @@
   "number": 117,
   "char": "立",
   "zhuyin": [
-   "ㄌㄧˋ",
-   "ㄨㄟˋ"
+   "ㄌㄧˋ"
   ],
   "meaning": "stand; let stand; establish, set"
  },
@@ -1058,8 +961,7 @@
   "number": 120,
   "char": "糸",
   "zhuyin": [
-   "ㄇㄧˋ",
-   "ㄙ"
+   "ㄇㄧˋ"
   ],
   "meaning": "silk"
  },
@@ -1091,8 +993,7 @@
   "number": 124,
   "char": "羽",
   "zhuyin": [
-   "ㄩˇ",
-   "ㄏㄨˋ"
+   "ㄩˇ"
   ],
   "meaning": "feather, plume; wings"
  },
@@ -1108,8 +1009,7 @@
   "number": 126,
   "char": "而",
   "zhuyin": [
-   "ㄦˊ",
-   "ㄋㄥˊ"
+   "ㄦˊ"
   ],
   "meaning": "and; and then; and yet; but"
  },
@@ -1125,8 +1025,7 @@
   "number": 128,
   "char": "耳",
   "zhuyin": [
-   "ㄦˇ",
-   "ㄖㄥˊ"
+   "ㄦˇ"
   ],
   "meaning": "ear; merely, only; handle"
  },
@@ -1142,8 +1041,7 @@
   "number": 130,
   "char": "肉",
   "zhuyin": [
-   "ㄖㄡˋ",
-   "ㄖㄨˋ"
+   "ㄖㄡˋ"
   ],
   "meaning": "flesh; meat"
  },
@@ -1167,8 +1065,7 @@
   "number": 133,
   "char": "至",
   "zhuyin": [
-   "ㄓˋ",
-   "ㄉㄧㄝˊ"
+   "ㄓˋ"
   ],
   "meaning": "reach, arrive; extremely, very"
  },
@@ -1184,8 +1081,7 @@
   "number": 135,
   "char": "舌",
   "zhuyin": [
-   "ㄕㄜˊ",
-   "ㄍㄨㄚ"
+   "ㄕㄜˊ"
   ],
   "meaning": "tongue; clapper of bell"
  },
@@ -1209,9 +1105,8 @@
   "number": 138,
   "char": "艮",
   "zhuyin": [
-   "ㄍㄣˇ",
    "ㄍㄣˋ",
-   "ㄏㄣˊ"
+   "ㄍㄣˇ"
   ],
   "meaning": "trigram ☶; hexagram ䷳"
  },
@@ -1219,8 +1114,7 @@
   "number": 139,
   "char": "色",
   "zhuyin": [
-   "ㄙㄜˋ",
-   "ㄕㄞˇ"
+   "ㄙㄜˋ"
   ],
   "meaning": "color, tint, hue, shade; form, body; beauty, desire for beauty"
  },
@@ -1244,8 +1138,8 @@
   "number": 142,
   "char": "虫",
   "zhuyin": [
-   "ㄔㄨㄥˊ",
-   "ㄏㄨㄟˇ"
+   "ㄏㄨㄟˇ",
+   "ㄔㄨㄥˊ"
   ],
   "meaning": "insects, worms"
  },
@@ -1253,8 +1147,8 @@
   "number": 143,
   "char": "血",
   "zhuyin": [
-   "ㄒㄩㄝˋ",
-   "ㄒㄧㄝˇ"
+   "ㄒㄧㄝˇ",
+   "ㄒㄩㄝˋ"
   ],
   "meaning": "blood"
  },
@@ -1262,11 +1156,7 @@
   "number": 144,
   "char": "行",
   "zhuyin": [
-   "ㄒㄧㄥˊ",
-   "ㄏㄤˊ",
-   "ㄏㄤˋ",
-   "ㄏㄥˊ",
-   "ㄒㄧㄥˋ"
+   "ㄒㄧㄥˊ"
   ],
   "meaning": "go; walk; move, travel; circulate"
  },
@@ -1274,8 +1164,7 @@
   "number": 145,
   "char": "衣",
   "zhuyin": [
-   "ㄧ",
-   "ㄧˋ"
+   "ㄧ"
   ],
   "meaning": "clothes, clothing; cover, skin"
  },
@@ -1291,9 +1180,7 @@
   "number": 147,
   "char": "見",
   "zhuyin": [
-   "ㄐㄧㄢˋ",
-   "ㄒㄧㄢˋ",
-   "ㄐㄧㄢ˙"
+   "ㄐㄧㄢˋ"
   ],
   "meaning": "see, observe, behold; perceive"
  },
@@ -1301,10 +1188,7 @@
   "number": 148,
   "char": "角",
   "zhuyin": [
-   "ㄐㄧㄠˇ",
-   "ㄐㄩㄝˊ",
-   "ㄌㄨˋ",
-   "ㄍㄨˇ"
+   "ㄐㄧㄠˇ"
   ],
   "meaning": "horn; angle, corner; point; 1st lunar mansion, determinative star Spica"
  },
@@ -1312,9 +1196,7 @@
   "number": 149,
   "char": "言",
   "zhuyin": [
-   "ㄧㄢˊ",
-   "ㄧㄢˋ",
-   "ㄧㄣˊ"
+   "ㄧㄢˊ"
   ],
   "meaning": "words, speech; speak, say"
  },
@@ -1322,9 +1204,7 @@
   "number": 150,
   "char": "谷",
   "zhuyin": [
-   "ㄍㄨˇ",
-   "ㄩˋ",
-   "ㄌㄨˋ"
+   "ㄍㄨˇ"
   ],
   "meaning": "valley, gorge, ravine"
  },
@@ -1348,8 +1228,7 @@
   "number": 153,
   "char": "豸",
   "zhuyin": [
-   "ㄓˋ",
-   "ㄓㄞˋ"
+   "ㄓˋ"
   ],
   "meaning": "legless insect-like animal, worm"
  },
@@ -1381,8 +1260,7 @@
   "number": 157,
   "char": "足",
   "zhuyin": [
-   "ㄗㄨˊ",
-   "ㄐㄩˋ"
+   "ㄗㄨˊ"
   ],
   "meaning": "foot; attain, satisfy, enough"
  },
@@ -1390,8 +1268,7 @@
   "number": 158,
   "char": "身",
   "zhuyin": [
-   "ㄕㄣ",
-   "ㄐㄩㄢ"
+   "ㄕㄣ"
   ],
   "meaning": "body; trunk, hull"
  },
@@ -1399,8 +1276,7 @@
   "number": 159,
   "char": "車",
   "zhuyin": [
-   "ㄔㄜ",
-   "ㄐㄩ"
+   "ㄔㄜ"
   ],
   "meaning": "cart, vehicle; carry in a cart"
  },
@@ -1432,8 +1308,7 @@
   "number": 163,
   "char": "邑",
   "zhuyin": [
-   "ㄧˋ",
-   "ㄜˋ"
+   "ㄧˋ"
   ],
   "meaning": "area; district; city; state"
  },
@@ -1449,8 +1324,7 @@
   "number": 165,
   "char": "釆",
   "zhuyin": [
-   "ㄅㄧㄢˋ",
-   "ㄅㄧㄢˇ"
+   "ㄅㄧㄢˋ"
   ],
   "meaning": "distinguish"
  },
@@ -1458,8 +1332,7 @@
   "number": 166,
   "char": "里",
   "zhuyin": [
-   "ㄌㄧˇ",
-   "ㄌㄧ˙"
+   "ㄌㄧˇ"
   ],
   "meaning": "unit of distance; village; lane"
  },
@@ -1467,8 +1340,7 @@
   "number": 167,
   "char": "金",
   "zhuyin": [
-   "ㄐㄧㄣ",
-   "ㄐㄧㄣˋ"
+   "ㄐㄧㄣ"
   ],
   "meaning": "gold; metals in general; money"
  },
@@ -1477,8 +1349,7 @@
   "char": "長",
   "zhuyin": [
    "ㄔㄤˊ",
-   "ㄓㄤˇ",
-   "ㄓㄤˋ"
+   "ㄓㄤˇ"
   ],
   "meaning": "long; length; excel in; leader"
  },
@@ -1486,8 +1357,7 @@
   "number": 169,
   "char": "門",
   "zhuyin": [
-   "ㄇㄣˊ",
-   "ㄇㄣ˙"
+   "ㄇㄣˊ"
   ],
   "meaning": "gate, door, entrance, opening"
  },
@@ -1503,10 +1373,7 @@
   "number": 171,
   "char": "隶",
   "zhuyin": [
-   "ㄉㄞˋ",
-   "ㄌㄧˋ",
-   "ㄧˋ",
-   "ㄉㄧˋ"
+   "ㄉㄞˋ"
   ],
   "meaning": "subservient; servant"
  },
@@ -1514,9 +1381,7 @@
   "number": 172,
   "char": "隹",
   "zhuyin": [
-   "ㄓㄨㄟ",
-   "ㄘㄨㄟ",
-   "ㄨㄟˊ"
+   "ㄓㄨㄟ"
   ],
   "meaning": "short-tailed bird"
  },
@@ -1524,8 +1389,7 @@
   "number": 173,
   "char": "雨",
   "zhuyin": [
-   "ㄩˇ",
-   "ㄩˋ"
+   "ㄩˇ"
   ],
   "meaning": "rain; rainy"
  },
@@ -1541,8 +1405,7 @@
   "number": 175,
   "char": "非",
   "zhuyin": [
-   "ㄈㄟ",
-   "ㄈㄟˇ"
+   "ㄈㄟ"
   ],
   "meaning": "not, negative, non-; oppose"
  },
@@ -1550,8 +1413,7 @@
   "number": 176,
   "char": "面",
   "zhuyin": [
-   "ㄇㄧㄢˋ",
-   "ㄇㄧㄢ˙"
+   "ㄇㄧㄢˋ"
   ],
   "meaning": "face; surface; plane; side, dimension"
  },
@@ -1559,8 +1421,7 @@
   "number": 177,
   "char": "革",
   "zhuyin": [
-   "ㄍㄜˊ",
-   "ㄐㄧˊ"
+   "ㄍㄜˊ"
   ],
   "meaning": "leather, animal hides; hexagram ䷰"
  },
@@ -1568,8 +1429,7 @@
   "number": 178,
   "char": "韋",
   "zhuyin": [
-   "ㄨㄟˊ",
-   "ㄏㄨㄟˊ"
+   "ㄨㄟˊ"
   ],
   "meaning": "tanned leather; surname"
  },
@@ -1593,8 +1453,7 @@
   "number": 181,
   "char": "頁",
   "zhuyin": [
-   "ㄧㄝˋ",
-   "ㄒㄧㄝˊ"
+   "ㄧㄝˋ"
   ],
   "meaning": "page, sheet, leaf"
  },
@@ -1602,9 +1461,7 @@
   "number": 182,
   "char": "風",
   "zhuyin": [
-   "ㄈㄥ",
-   "ㄈㄥˇ",
-   "ㄈㄥˋ"
+   "ㄈㄥ"
   ],
   "meaning": "wind; air; manners, atmosphere"
  },
@@ -1620,10 +1477,7 @@
   "number": 184,
   "char": "食",
   "zhuyin": [
-   "ㄕˊ",
-   "ㄕ˙",
-   "ㄙˋ",
-   "ㄧˋ"
+   "ㄕˊ"
   ],
   "meaning": "eat; meal; food"
  },
@@ -1655,9 +1509,7 @@
   "number": 188,
   "char": "骨",
   "zhuyin": [
-   "ㄍㄨˇ",
-   "ㄍㄨˊ",
-   "ㄍㄨ"
+   "ㄍㄨˇ"
   ],
   "meaning": "bone; skeleton; frame, framework"
  },
@@ -1665,8 +1517,7 @@
   "number": 189,
   "char": "高",
   "zhuyin": [
-   "ㄍㄠ",
-   "ㄍㄠˋ"
+   "ㄍㄠ"
   ],
   "meaning": "high, tall; lofty, elevated"
  },
@@ -1674,9 +1525,7 @@
   "number": 190,
   "char": "髟",
   "zhuyin": [
-   "ㄅㄧㄠ",
-   "ㄆㄧㄠˋ",
-   "ㄕㄢ"
+   "ㄅㄧㄠ"
   ],
   "meaning": "hair"
  },
@@ -1700,9 +1549,8 @@
   "number": 193,
   "char": "鬲",
   "zhuyin": [
-   "ㄍㄜˊ",
    "ㄌㄧˋ",
-   "ㄜˋ"
+   "ㄍㄜˊ"
   ],
   "meaning": "type of caldron with three hollow legs; name of a state"
  },
@@ -1726,10 +1574,7 @@
   "number": 196,
   "char": "鳥",
   "zhuyin": [
-   "ㄋㄧㄠˇ",
-   "ㄉㄧㄠˇ",
-   "ㄉㄠˇ",
-   "ㄑㄩㄝˋ"
+   "ㄋㄧㄠˇ"
   ],
   "meaning": "bird"
  },
@@ -1737,8 +1582,7 @@
   "number": 197,
   "char": "鹵",
   "zhuyin": [
-   "ㄌㄨˇ",
-   "ㄌㄨˊ"
+   "ㄌㄨˇ"
   ],
   "meaning": "saline soil; natural salt, rock salt"
  },
@@ -1746,8 +1590,7 @@
   "number": 198,
   "char": "鹿",
   "zhuyin": [
-   "ㄌㄨˋ",
-   "ㄌㄩˊ"
+   "ㄌㄨˋ"
   ],
   "meaning": "deer; surname"
  },
@@ -1763,9 +1606,7 @@
   "number": 200,
   "char": "麻",
   "zhuyin": [
-   "ㄇㄚˊ",
-   "ㄇㄚ˙",
-   "ㄇㄚ"
+   "ㄇㄚˊ"
   ],
   "meaning": "hemp, jute, flax; sesame"
  },
@@ -1797,8 +1638,7 @@
   "number": 204,
   "char": "黹",
   "zhuyin": [
-   "ㄓˇ",
-   "ㄒㄧㄢˋ"
+   "ㄓˇ"
   ],
   "meaning": "embroidery, needlework"
  },
@@ -1807,9 +1647,7 @@
   "char": "黽",
   "zhuyin": [
    "ㄇㄧㄣˇ",
-   "ㄇㄧㄢˇ",
-   "ㄇㄥˇ",
-   "ㄇㄥˊ"
+   "ㄇㄧㄢˇ"
   ],
   "meaning": "to strive; to endeavor"
  },
@@ -1817,8 +1655,7 @@
   "number": 206,
   "char": "鼎",
   "zhuyin": [
-   "ㄉㄧㄥˇ",
-   "ㄓㄣ"
+   "ㄉㄧㄥˇ"
   ],
   "meaning": "large, three-legged bronze caldron; hexagram ䷱"
  },
@@ -1850,12 +1687,7 @@
   "number": 210,
   "char": "齊",
   "zhuyin": [
-   "ㄑㄧˊ",
-   "ㄐㄧˋ",
-   "ㄐㄧ",
-   "ㄗ",
-   "ㄓㄞ",
-   "ㄐㄧㄢˇ"
+   "ㄑㄧˊ"
   ],
   "meaning": "even, uniform, of equal length"
  },
@@ -1871,8 +1703,7 @@
   "number": 212,
   "char": "龍",
   "zhuyin": [
-   "ㄌㄨㄥˊ",
-   "ㄇㄤˊ"
+   "ㄌㄨㄥˊ"
   ],
   "meaning": "dragon"
  },
@@ -1880,9 +1711,7 @@
   "number": 213,
   "char": "龜",
   "zhuyin": [
-   "ㄍㄨㄟ",
-   "ㄐㄩㄣ",
-   "ㄑㄧㄡ"
+   "ㄍㄨㄟ"
   ],
   "meaning": "turtle or tortoise; cuckold"
  },

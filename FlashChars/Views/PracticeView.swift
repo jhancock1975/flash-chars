@@ -1,9 +1,12 @@
 import SwiftUI
 
 struct PracticeView: View {
+    /// The clock only runs while the drill is the selected tab and the app is active.
+    var isOnScreen = true
     @AppStorage(Settings.timerEnabledKey) private var timerEnabled = false
     @AppStorage(Settings.timerSecondsKey) private var timerSeconds = Settings.defaultTimerSeconds
     @State private var session: PracticeSession?
+    @Environment(\.scenePhase) private var scenePhase
 
     var body: some View {
         NavigationStack {
@@ -36,8 +39,19 @@ struct PracticeView: View {
                 session = PracticeSession(timeLimit: limit, pick: Self.picker())
             }
         }
-        .onChange(of: timerEnabled) { session?.setTimeLimit(limit) }
-        .onChange(of: timerSeconds) { session?.setTimeLimit(limit) }
+        .onChange(of: clockRuns) { _, runs in
+            if runs { session?.resume() } else { session?.pause() }
+        }
+        .onChange(of: timerEnabled) { applyLimit() }
+        .onChange(of: timerSeconds) { applyLimit() }
+    }
+
+    private var clockRuns: Bool { isOnScreen && scenePhase == .active }
+
+    /// A change made in Settings starts a fresh clock, held until the drill is back on screen.
+    private func applyLimit() {
+        session?.setTimeLimit(limit)
+        if !clockRuns { session?.pause() }
     }
 
     private var limit: TimeInterval? { timerEnabled ? TimeInterval(timerSeconds) : nil }
@@ -55,7 +69,7 @@ private struct PracticeCard: View {
 
     var body: some View {
         VStack(spacing: 12) {
-            if session.deadline != nil || session.timeLimit != nil {
+            if session.timeLimit != nil {
                 Countdown(session: session)
             }
             Text(session.current.char)

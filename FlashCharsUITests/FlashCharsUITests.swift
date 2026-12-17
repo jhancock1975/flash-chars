@@ -7,7 +7,7 @@ final class FlashCharsUITests: XCTestCase {
     private func launch(_ args: [String] = []) -> XCUIApplication {
         let app = XCUIApplication()
         // 木 (radical 75, ㄇㄨˋ) every time, timer off unless a test turns it on.
-        app.launchArguments = ["-uiTestRadical", "75", "-timerEnabled", "NO"] + args
+        app.launchArguments = ["-uiTestRadical", "75", "-uiTestResetSettings", "YES"] + args
         app.launch()
         return app
     }
@@ -56,6 +56,7 @@ final class FlashCharsUITests: XCTestCase {
     func testTimerDefaultsToTenSeconds() {
         // Nothing in these tests writes timerSeconds, so a fresh install shows the default.
         let app = launch()
+        XCTAssertFalse(app.staticTexts["practice-countdown"].exists, "timer is off by default")
         app.tabBars.buttons["Settings"].tap()
         let stepper = app.descendants(matching: .any)["settings-timer-seconds"]
         XCTAssertTrue(stepper.waitForExistence(timeout: 2))
@@ -78,5 +79,66 @@ final class FlashCharsUITests: XCTestCase {
         field.typeText("鬱")
         XCTAssertTrue(app.descendants(matching: .any)["component-unencoded"].waitForExistence(timeout: 2))
         shot(app, "breakdown-鬱")
+    }
+
+    func testSettingsTurnOnTimerAndSetSeconds() {
+        let app = launch()
+        app.tabBars.buttons["Settings"].tap()
+        let toggle = app.switches["settings-timer-toggle"]
+        XCTAssertTrue(toggle.waitForExistence(timeout: 2))
+        toggle.switches.firstMatch.tap()
+        let stepper = app.descendants(matching: .any)["settings-timer-seconds"]
+        let down = app.buttons["Seconds per radical, 10-Decrement"].exists
+            ? app.buttons["Seconds per radical, 10-Decrement"] : stepper.buttons.element(boundBy: 0)
+        for _ in 0..<6 { down.tap() }
+        XCTAssertEqual(stepper.label, "Seconds per radical, 4")
+        shot(app, "settings-timed-4")
+        app.tabBars.buttons["Practice"].tap()
+        let countdown = app.staticTexts["practice-countdown"]
+        XCTAssertTrue(countdown.waitForExistence(timeout: 2))
+        // A fresh 4-second clock started on return; XCUITest's queries take a second or two.
+        XCTAssertFalse(app.staticTexts["practice-outcome"].exists)
+        XCTAssertTrue(["4 s", "3 s", "2 s"].contains(countdown.label), countdown.label)
+        XCTAssertTrue(app.staticTexts["practice-outcome"].waitForExistence(timeout: 7))
+        XCTAssertTrue(app.staticTexts["practice-outcome"].label.contains("Time's up"))
+    }
+
+    func testTimerPausesOnAnotherTab() {
+        let app = launch(["-timerEnabled", "YES", "-timerSeconds", "4"])
+        XCTAssertTrue(app.staticTexts["practice-countdown"].waitForExistence(timeout: 2))
+        app.tabBars.buttons["Break Down"].tap()
+        sleep(6)                                   // longer than the limit
+        app.tabBars.buttons["Practice"].tap()
+        XCTAssertFalse(app.staticTexts["practice-outcome"].exists, "clock ran while off screen")
+        XCTAssertTrue(app.buttons["key-ㄅ"].exists)
+        shot(app, "timer-resumed")
+        XCTAssertTrue(app.staticTexts["practice-outcome"].waitForExistence(timeout: 6))
+    }
+
+    func testPasteButtonBreaksDownAPhrase() {
+        UIPasteboard.general.string = "我愛台灣"
+        let app = launch()
+        app.tabBars.buttons["Break Down"].tap()
+        let paste = app.buttons["Paste"]
+        XCTAssertTrue(paste.waitForExistence(timeout: 5))
+        paste.tap()
+        XCTAssertEqual(app.textFields["decompose-input"].value as? String, "我愛台灣")
+        XCTAssertTrue(app.staticTexts["decompose-root"].waitForExistence(timeout: 10))
+        shot(app, "paste-phrase")
+    }
+
+    func testRareComponentsRender() {
+        let app = launch()
+        app.tabBars.buttons["Break Down"].tap()
+        let field = app.textFields["decompose-input"]
+        XCTAssertTrue(field.waitForExistence(timeout: 5))
+        for (i, ch) in ["學", "劉", "聽", "木", "一"].enumerated() {
+            if i > 0 { app.buttons["Clear"].tap() }
+            field.tap()
+            field.typeText(ch)
+            XCTAssertTrue(app.staticTexts["decompose-root"].waitForExistence(timeout: 10))
+            field.typeText("\n")                   // Done: hide the keyboard
+            shot(app, "render-\(ch)")
+        }
     }
 }

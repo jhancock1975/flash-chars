@@ -32,6 +32,19 @@ struct DecomposerTests {
         #expect(Decomposer.breakdown("木", in: Self.db).children != nil)
     }
 
+    @Test(arguments: ["一", "二", "三", "十", "八", "九"])
+    func cjkNumeralsAreRealCharacters(_ ch: String) {
+        #expect(!Decomposer.isUnencodedID(ch))
+        let n = Decomposer.breakdown(ch, in: Self.db)
+        #expect(n.glyph == ch)
+        #expect(n.info != nil)
+    }
+
+    @Test func unencodedIDs() {
+        #expect(Decomposer.isUnencodedID("47951"))
+        #expect(!Decomposer.isUnencodedID(""))
+    }
+
     @Test func repeatsAreExpanded() {
         #expect(Decomposer.expandRepeats(Decomposition(kind: "ra", parts: ["木"])) == ["木", "木"])
         #expect(Decomposer.expandRepeats(Decomposition(kind: "r3tr", parts: ["木"])) == ["木", "木", "木"])
@@ -49,7 +62,7 @@ struct DecomposerTests {
     @Test func unencodedShapesNeverShowANumberAndAlwaysExpand() {
         func check(_ n: ComponentNode) {
             if let g = n.glyph {
-                let numeric = g.allSatisfy { $0.isNumber }
+                let numeric = Decomposer.isUnencodedID(g)
                 #expect(!numeric, "numeric glyph \(g)")
             }
             else { #expect(n.children?.isEmpty == false, "unencoded leaf at \(n.id)") }

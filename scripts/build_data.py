@@ -164,25 +164,57 @@ def readings_for(entry):
     return seen
 
 
-# Taiwan radical names where the character's everyday reading is something else.
-# Source: Ministry of Education 部首 names (e.g. 广 is read yǎn as radical 53).
+# Radical names per the Ministry of Education 部首字音讀表
+# (https://dict.mini.moe.edu.tw/SearchIndex/RadicalsTable), where they differ from
+# the character's Unihan zh-Hant reading. Checked against all 214 rows; every
+# other radical's MOE reading equals its kMandarin zh-Hant value.
 RADICAL_PRIMARY = {
-    16: "ㄐㄧ",    # 几 (small table), not jǐ
+    10: "ㄖㄣˊ",   # 儿 (ㄦˊ is the simplified 兒)
+    16: "ㄐㄧ",    # 几 (small table); jǐ is the simplified 幾
+    17: "ㄎㄢˇ",   # 凵
     27: "ㄏㄢˇ",   # 厂 (cliff); chǎng is the simplified 廠
+    36: "ㄒㄧˋ",   # 夕
     51: "ㄍㄢ",    # 干; gàn is the simplified 幹
-    53: "ㄧㄢˇ",   # 广
+    53: "ㄧㄢˇ",   # 广; guǎng is the simplified 廣
+    60: "ㄔ",     # 彳
     90: "ㄑㄧㄤˊ",  # 爿
-    104: "ㄋㄜˋ",  # 疒
+    104: "ㄔㄨㄤˊ",  # 疒
+    116: "ㄒㄩㄝˋ",  # 穴
+    138: "ㄍㄣˋ",  # 艮
+    142: "ㄏㄨㄟˇ",  # 虫
+    143: "ㄒㄧㄝˇ",  # 血
     168: "ㄔㄤˊ",  # 長
-    171: "ㄉㄞˋ",  # 隶
+    171: "ㄉㄞˋ",  # 隶; lì is the simplified 隸
+    193: "ㄌㄧˋ",  # 鬲
     205: "ㄇㄧㄣˇ",  # 黽
 }
 
-# Glosses where Unihan describes the simplified character the radical doubles as.
-RADICAL_MEANING = {27: "cliff", 53: "shelter, house on a cliff", 51: "shield; to oppose"}
+# Readings Unihan gives that belong to a simplified character the radical
+# doubles as, so they are not accepted for the traditional radical.
+SIMPLIFIED_ONLY = {10: ["ㄦˊ"], 16: ["ㄐㄧˇ"], 27: ["ㄔㄤˇ"], 51: ["ㄍㄢˋ"], 53: ["ㄍㄨㄤˇ"], 171: ["ㄌㄧˋ"]}
 
-# Further readings in common use for a radical's name.
-RADICAL_EXTRA = {104: ["ㄔㄨㄤˊ"]}
+# Glosses where Unihan describes the simplified character the radical doubles as.
+RADICAL_MEANING = {
+    10: "legs; walking man", 16: "small table", 27: "cliff",
+    51: "shield; to oppose", 53: "shelter, house on a cliff",
+}
+
+
+def radical_answers(n, entry):
+    """MOE name first, then the character's own zh-Hant reading(s).
+
+    Deliberately narrower than readings_for(): the "also accepted" list is shown
+    to learners, so obscure dictionary readings do not belong in it.
+    """
+    mand = entry.get("kMandarin", "").split()
+    if len(mand) == 2:
+        mand = [mand[1]]                        # zh-Hant value only
+    answers = [RADICAL_PRIMARY[n]] if n in RADICAL_PRIMARY else []
+    for p in mand:
+        z = pinyin_to_zhuyin(p)
+        if z and z not in answers and z not in SIMPLIFIED_ONLY.get(n, []):
+            answers.append(z)
+    return answers
 
 
 def main():
@@ -206,14 +238,9 @@ def main():
             n = int(num)
             ch = chr(int(unified, 16))
             entry = uni.get(ch, {})
-            answers = readings_for(entry)
-            primary = RADICAL_PRIMARY.get(n, answers[0] if answers else None)
-            if primary is None:
+            answers = radical_answers(n, entry)
+            if not answers:
                 sys.exit(f"no reading for radical {n} {ch}")
-            if primary in answers:
-                answers.remove(primary)
-            answers.insert(0, primary)
-            answers += [z for z in RADICAL_EXTRA.get(n, []) if z not in answers]
             gloss = entry.get("kDefinition", "")
             gloss = re.sub(r";?\s*(Kangxi )?rad(ical|\.)\s*\d+\s*", "", gloss).strip(" ;,")
             gloss = RADICAL_MEANING.get(n, gloss)

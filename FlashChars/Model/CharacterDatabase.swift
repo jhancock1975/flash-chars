@@ -92,6 +92,12 @@ enum Decomposer {
         }
     }
 
+    /// cjk-decomp names shapes Unicode lacks with five-digit numbers. Not
+    /// `Character.isNumber`: that is true for 一, 二, 三 and other CJK numerals.
+    static func isUnencodedID(_ key: String) -> Bool {
+        !key.isEmpty && key.allSatisfy { $0.isASCII && $0.isNumber }
+    }
+
     static func isStroke(_ s: String) -> Bool {
         s.unicodeScalars.count == 1 && (0x31C0...0x31EF).contains(s.unicodeScalars.first!.value)
     }
@@ -129,7 +135,7 @@ enum Decomposer {
     }
 
     private static func build(key: String, path: String, depth: Int, db: CharacterDatabase) -> ComponentNode {
-        let unencoded = key.allSatisfy(\.isNumber)
+        let unencoded = isUnencodedID(key)
         let glyph = unencoded ? nil : key
         let info = glyph.flatMap { db.info[$0] }
         let radical = glyph.flatMap { radicalForm($0, info: info) }
