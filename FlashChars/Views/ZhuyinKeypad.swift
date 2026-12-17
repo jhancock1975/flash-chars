@@ -5,6 +5,9 @@ import SwiftUI
 struct ZhuyinKeypad: View {
     var onSymbol: (String) -> Void
     var onDelete: () -> Void
+    /// Practice keeps the roomy keys; the picture drill passes less to leave the picture its space.
+    var keyHeight: CGFloat = 40
+    private var compact: Bool { keyHeight < 40 }
 
     private let symbols = Zhuyin.initials + Zhuyin.medials + Zhuyin.finals
     private let columns = Array(repeating: GridItem(.flexible(), spacing: 6), count: 8)
@@ -15,14 +18,8 @@ struct ZhuyinKeypad: View {
                 ForEach(symbols, id: \.self) { s in
                     key(s, tint: Zhuyin.medials.contains(s) ? .teal : .primary)
                 }
-                Button(action: onDelete) {
-                    Image(systemName: "delete.left")
-                        .frame(maxWidth: .infinity, minHeight: 40)
-                }
-                .buttonStyle(.bordered)
-                .accessibilityLabel("Delete")
-                .accessibilityIdentifier("key-delete")
-                .gridCellColumns(3)
+                deleteKey
+                    .gridCellColumns(3)
             }
             HStack(spacing: 6) {
                 ForEach(Zhuyin.tones, id: \.self) { t in
@@ -32,14 +29,32 @@ struct ZhuyinKeypad: View {
         }
     }
 
-    private func key(_ s: String, tint: Color, font: Font = .title3) -> some View {
-        Button { onSymbol(s) } label: {
-            Text(s)
-                .font(font)
-                .frame(maxWidth: .infinity, minHeight: 40)
+    @ViewBuilder private var deleteKey: some View {
+        let button = Button(action: onDelete) {
+            Image(systemName: "delete.left")
+                .frame(maxWidth: .infinity, minHeight: keyHeight)
+                .background { if compact { RoundedRectangle(cornerRadius: 8).fill(.secondary.opacity(0.15)) } }
         }
-        .buttonStyle(.bordered)
-        .tint(tint)
-        .accessibilityIdentifier("key-\(s)")
+        if compact {
+            button.buttonStyle(.plain).foregroundStyle(.red)
+                .accessibilityLabel("Delete").accessibilityIdentifier("key-delete")
+        } else {
+            button.buttonStyle(.bordered)
+                .accessibilityLabel("Delete").accessibilityIdentifier("key-delete")
+        }
+    }
+
+    @ViewBuilder private func key(_ s: String, tint: Color, font: Font = .title3) -> some View {
+        let button = Button { onSymbol(s) } label: {
+            Text(s)
+                .font(compact ? (font == .title3 ? .callout.bold() : .title3.bold()) : font)
+                .frame(maxWidth: .infinity, minHeight: keyHeight)
+                .background { if compact { RoundedRectangle(cornerRadius: 8).fill(tint.opacity(0.15)) } }
+        }
+        if compact {
+            button.buttonStyle(.plain).foregroundStyle(tint).accessibilityIdentifier("key-\(s)")
+        } else {
+            button.buttonStyle(.bordered).tint(tint).accessibilityIdentifier("key-\(s)")
+        }
     }
 }

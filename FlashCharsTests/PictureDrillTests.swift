@@ -27,8 +27,9 @@ struct PictureDrillTests {
         d.next(at: t0)
         #expect(d.current == 水 && d.input.isEmpty && d.outcome == nil)
         d.previous(at: t0)
+        #expect(d.current == 木 && d.outcome == .correct, "an answered card keeps its answer")
         d.previous(at: t0)
-        #expect(d.current == 火)
+        #expect(d.current == 火 && d.outcome == nil)
         d.next(at: t0)
         #expect(d.current == 木)
     }
@@ -42,6 +43,19 @@ struct PictureDrillTests {
         d.next(at: t0)
         d.skip()
         #expect(d.outcome == .skipped && d.answeredCount == 2)
+    }
+
+    @Test func anAnsweredCardIsNotScoredTwice() {
+        let d = drill(limit: 10)
+        d.submit(correct: false, given: "x", at: t0)
+        d.next(at: t0)
+        d.previous(at: t0)
+        #expect(d.outcome == .wrong("x"))
+        d.submit(correct: true, given: "ㄇㄨˋ", at: t0)
+        d.skip()
+        #expect(d.outcome == .wrong("x") && d.answeredCount == 1 && d.correctCount == 0)
+        #expect(d.deadline == nil, "no clock on an answered card")
+        #expect(!d.tick(t0.addingTimeInterval(100)))
     }
 
     @Test func timerRunsOutAndCountsAsAnswered() {

@@ -19,6 +19,29 @@ enum HandwritingRecognizer {
         return (request.results ?? []).flatMap { $0.topCandidates(maxCandidates).map(\.string) }
     }
 
+    struct Verdict: Sendable {
+        let correct: Bool
+        /// The radical the drawing looks most like, for "That looks like 土".
+        let guess: String?
+    }
+
+    /// Correct if the shape matcher ranks the target in its top 3, or Vision reads
+    /// the target or a variant. The matcher goes first because it is fast.
+    static func judge(_ image: UIImage, for radical: Radical) async -> Verdict {
+        await Task.detached(priority: .userInitiated) {
+            let matcher = await GlyphMatcher.shared()
+            let ranked = image.cgImage.map { matcher.rank($0) } ?? []
+            let guess = ranked.first.flatMap { r in RadicalStore.radical(number: r.number)?.char }
+            if ranked.prefix(3).contains(where: { $0.number == radical.number }) {
+                return Verdict(correct: true, guess: radical.char)
+            }
+            if isCorrect(candidates(in: image), for: radical) {
+                return Verdict(correct: true, guess: radical.char)
+            }
+            return Verdict(correct: false, guess: guess)
+        }.value
+    }
+
     static func candidatesAsync(in image: UIImage) async -> [String] {
         await Task.detached(priority: .userInitiated) { candidates(in: image) }.value
     }

@@ -38,8 +38,10 @@
 		D39CDD2F0316F18EEBC6DDAF /* shapes.tsv in Resources */ = {isa = PBXBuildFile; fileRef = C571039FB2BF1A681F5B3632 /* shapes.tsv */; };
 		DA119AF3458D486080B8D0BB /* InkCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A49D59656E06906FB1C783D /* InkCanvas.swift */; };
 		E155FD4EEEE63C4B5D4E8D6A /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 237399804B767686C3948739 /* AppRouter.swift */; };
+		E1641AF7D152926EDC8CE1F8 /* GlyphMatcherTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52C21822D34D9F2AB0343057 /* GlyphMatcherTests.swift */; };
 		E549E8021E3AF285370B13EF /* PicturesUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF07635E40A8B0670192DE9D /* PicturesUITests.swift */; };
 		EC9E50E216C87AD1C04B1919 /* PinyinTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 260472DD3C578BB9ADF4C8F0 /* PinyinTests.swift */; };
+		EE32A6FD1A33B0E7664B1416 /* GlyphMatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1ABF3C9180A10BD965B0609 /* GlyphMatcher.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -71,6 +73,7 @@
 		403D9EB44168B1B5A95A0AA5 /* PracticeSessionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeSessionTests.swift; sourceTree = "<group>"; };
 		4733197613F70AD118A87428 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		47C4D9AD64BA294E98C9B73A /* StoreScreenshots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreScreenshots.swift; sourceTree = "<group>"; };
+		52C21822D34D9F2AB0343057 /* GlyphMatcherTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlyphMatcherTests.swift; sourceTree = "<group>"; };
 		55C7BE8C1C634EAB8ECCC548 /* PictureDrill.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PictureDrill.swift; sourceTree = "<group>"; };
 		5629465CB72FCB8413842D6D /* Pinyin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pinyin.swift; sourceTree = "<group>"; };
 		5982844C5EABEE1DDD1D3645 /* PictureDrillTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PictureDrillTests.swift; sourceTree = "<group>"; };
@@ -84,6 +87,7 @@
 		9C50401B0780E5CE520D8DDF /* FlashCharsUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlashCharsUITests.swift; sourceTree = "<group>"; };
 		9DBDDE141398F5B369EA3998 /* PracticeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeView.swift; sourceTree = "<group>"; };
 		9E867464D5562905D4C43040 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A1ABF3C9180A10BD965B0609 /* GlyphMatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlyphMatcher.swift; sourceTree = "<group>"; };
 		A775D7605806B2C17F71B985 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		AA55E008903DE26B15A1FC6E /* Radical.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Radical.swift; sourceTree = "<group>"; };
 		B7FF242B2B7FE18BF374EF37 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
@@ -153,6 +157,7 @@
 			isa = PBXGroup;
 			children = (
 				FFA025225A589FB213BA77F0 /* DecomposerTests.swift */,
+				52C21822D34D9F2AB0343057 /* GlyphMatcherTests.swift */,
 				9084D4479A69436F20D9DDEF /* HandwritingTests.swift */,
 				5982844C5EABEE1DDD1D3645 /* PictureDrillTests.swift */,
 				260472DD3C578BB9ADF4C8F0 /* PinyinTests.swift */,
@@ -187,6 +192,7 @@
 			isa = PBXGroup;
 			children = (
 				C68ECA5A1B48E9630CC992CC /* CharacterDatabase.swift */,
+				A1ABF3C9180A10BD965B0609 /* GlyphMatcher.swift */,
 				8279F434906D815FEEB2DAE5 /* HandwritingRecognizer.swift */,
 				55C7BE8C1C634EAB8ECCC548 /* PictureDrill.swift */,
 				5629465CB72FCB8413842D6D /* Pinyin.swift */,
@@ -319,6 +325,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				5594A55DA3687F20FBF42F11 /* DecomposerTests.swift in Sources */,
+				E1641AF7D152926EDC8CE1F8 /* GlyphMatcherTests.swift in Sources */,
 				1F8BA52C35BEBFAA7717143B /* HandwritingTests.swift in Sources */,
 				1FA29EBCF830FA06A3676DD9 /* PictureDrillTests.swift in Sources */,
 				EC9E50E216C87AD1C04B1919 /* PinyinTests.swift in Sources */,
@@ -348,6 +355,7 @@
 				5B36E33E164FFCAE932534AB /* ContentView.swift in Sources */,
 				2E28B859834F5213B2C1A02D /* DecomposeView.swift in Sources */,
 				2BF81D539434C2617B7C650B /* FlashCharsApp.swift in Sources */,
+				EE32A6FD1A33B0E7664B1416 /* GlyphMatcher.swift in Sources */,
 				7B73EB13F1392EEA021F3751 /* HandwritingRecognizer.swift in Sources */,
 				DA119AF3458D486080B8D0BB /* InkCanvas.swift in Sources */,
 				58CF6EDFC5C99B65594AF0A8 /* PictureDrill.swift in Sources */,

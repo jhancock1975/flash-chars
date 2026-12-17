@@ -45,7 +45,21 @@ final class PicturesUITests: XCTestCase {
         XCTAssertFalse(app.staticTexts["pictures-outcome"].exists)
     }
 
-    func testPinyinAnswers() {
+    func testPinyinCorrectWithToneNumber() {
+        let app = launch()
+        chooseMode(app, "Pinyin")
+        let field = app.textFields["pictures-pinyin"]
+        XCTAssertTrue(field.waitForExistence(timeout: 2))
+        field.tap()
+        field.typeText("mu4")
+        app.buttons["pictures-check"].tap()
+        XCTAssertTrue(app.staticTexts["pictures-outcome"].waitForExistence(timeout: 2))
+        XCTAssertTrue(app.staticTexts["pictures-outcome"].label.contains("Correct!"))
+        XCTAssertEqual(app.staticTexts["pictures-score"].label, "1/1")
+        shot(app, "pictures-pinyin-correct")
+    }
+
+    func testPinyinWrongToneAndRevisitingACard() {
         let app = launch()
         chooseMode(app, "Pinyin")
         let field = app.textFields["pictures-pinyin"]
@@ -55,18 +69,16 @@ final class PicturesUITests: XCTestCase {
         app.buttons["pictures-check"].tap()
         XCTAssertTrue(app.staticTexts["pictures-outcome"].waitForExistence(timeout: 2))
         XCTAssertTrue(app.staticTexts["pictures-outcome"].label.contains("Not quite"))
+        XCTAssertEqual(app.staticTexts["pictures-score"].label, "0/1")
         shot(app, "pictures-pinyin-wrong")
         app.buttons["pictures-next-card"].tap()
-        // Back to the same card through the previous arrow, which clears the answer.
+        XCTAssertFalse(app.staticTexts["pictures-outcome"].exists, "a new card is unanswered")
         app.buttons["pictures-prev"].tap()
-        XCTAssertFalse(app.staticTexts["pictures-outcome"].exists)
-        XCTAssertNotEqual(app.textFields["pictures-pinyin"].value as? String, "mu3", "input cleared")
-        app.textFields["pictures-pinyin"].tap()
-        app.textFields["pictures-pinyin"].typeText("mu4")
-        app.buttons["pictures-check"].tap()
+        // Back on the answered card: its answer shows and it cannot be scored again.
         XCTAssertTrue(app.staticTexts["pictures-outcome"].waitForExistence(timeout: 2))
-        XCTAssertTrue(app.staticTexts["pictures-outcome"].label.contains("Correct!"))
-        XCTAssertEqual(app.staticTexts["pictures-score"].label, "1/2")
+        XCTAssertTrue(app.staticTexts["pictures-outcome"].label.contains("Not quite"))
+        XCTAssertEqual(app.staticTexts["pictures-score"].label, "0/1")
+        XCTAssertFalse(app.buttons["pictures-check"].exists)
     }
 
     func testArrowsAndSwipeChangeTheCard() {

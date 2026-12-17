@@ -16,7 +16,10 @@ final class PictureDrill {
 
     private(set) var deck: [Radical]
     private(set) var index = 0
-    private(set) var outcome: Outcome?
+    /// Each card keeps its outcome, so swiping back to an answered card shows its
+    /// answer and does not let it be scored twice.
+    private(set) var results: [Int: Outcome] = [:]
+    var outcome: Outcome? { results[current.number] }
     /// Typed zhuyin or pinyin; cleared when the card changes.
     var input = ""
     private(set) var correctCount = 0
@@ -61,16 +64,16 @@ final class PictureDrill {
         answeredCount += 1
         if correct {
             correctCount += 1
-            outcome = .correct
+            results[current.number] = .correct
         } else {
-            outcome = .wrong(given)
+            results[current.number] = .wrong(given)
         }
     }
 
     func skip() {
         guard outcome == nil else { return }
         answeredCount += 1
-        outcome = .skipped
+        results[current.number] = .skipped
     }
 
     /// Call as time passes. Returns true if this call ran the clock out.
@@ -78,17 +81,17 @@ final class PictureDrill {
     func tick(_ now: Date) -> Bool {
         guard outcome == nil, let deadline, now >= deadline else { return false }
         answeredCount += 1
-        outcome = .timedOut
+        results[current.number] = .timedOut
         return true
     }
 
-    /// Move to another card (wrapping round the deck), clearing input and outcome.
+    /// Move to another card (wrapping round the deck), clearing the input. An
+    /// unanswered card gets a fresh clock; an answered one shows its answer.
     func move(by step: Int, at now: Date = .now) {
         index = ((index + step) % deck.count + deck.count) % deck.count
         pausedRemaining = nil
         input = ""
-        outcome = nil
-        deadline = timeLimit.map { now.addingTimeInterval($0) }
+        deadline = outcome == nil ? timeLimit.map { now.addingTimeInterval($0) } : nil
     }
 
     func next(at now: Date = .now) { move(by: 1, at: now) }

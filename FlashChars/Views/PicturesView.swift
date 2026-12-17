@@ -49,6 +49,7 @@ struct PicturesView: View {
             }
         }
         .onAppear {
+            GlyphMatcher.prewarm()
             if drill == nil, !RadicalStore.all.isEmpty {
                 drill = PictureDrill(pinned: RadicalStore.radical(number: UserDefaults.standard.integer(forKey: "uiTestRadical")),
                                      timeLimit: limit)
@@ -79,48 +80,37 @@ private struct PictureCard: View {
     @Environment(\.horizontalSizeClass) private var sizeClass
     @State private var drawing = PKDrawing()
     @State private var checking = false
-    @State private var given: String?
     @FocusState private var typing: Bool
 
     private var wide: Bool { sizeClass == .regular }
 
     var body: some View {
-        GeometryReader { geo in
-          ScrollView {
-            let side = pictureSide(geo.size)
-            VStack(spacing: 6) {
-                if drill.timeLimit != nil {
-                    Countdown(drill: drill)
-                }
-                HStack(spacing: 8) {
-                    arrow("chevron.left.circle.fill", id: "pictures-prev", label: "Previous picture") { go(-1) }
-                    RadicalPicture(radical: drill.current)
-                        .frame(width: side, height: side)
-                        .id(drill.index)
-                        .transition(.opacity)
-                        .gesture(swipe)
-                    arrow("chevron.right.circle.fill", id: "pictures-next", label: "Next picture") { go(1) }
-                }
-                Picker("Answer with", selection: $mode) {
-                    ForEach(PictureAnswerMode.allCases) { Text($0.label).tag($0) }
-                }
-                .pickerStyle(.segmented)
-                .accessibilityIdentifier("pictures-mode")
-                .disabled(drill.isAnswered)
-                if let outcome = drill.outcome {
-                    Feedback(radical: drill.current, outcome: outcome, given: given, handwritten: mode == .write)
-                    Spacer(minLength: 0)
-                } else {
-                    answerArea
-                }
+        VStack(spacing: 8) {
+            if drill.timeLimit != nil {
+                Countdown(drill: drill)
             }
-            .padding(.horizontal)
-            .padding(.vertical, 8)
-            .frame(maxWidth: wide ? 700 : .infinity)
-            .frame(maxWidth: .infinity, minHeight: geo.size.height, alignment: .top)
-          }
-          .scrollBounceBehavior(.basedOnSize)
-          .safeAreaInset(edge: .bottom) { actionBar.frame(maxWidth: wide ? 700 : .infinity).background(.bar) }
+            picture
+            Picker("Answer with", selection: $mode) {
+                ForEach(PictureAnswerMode.allCases) { Text($0.label).tag($0) }
+            }
+            .pickerStyle(.segmented)
+            .accessibilityIdentifier("pictures-mode")
+            .disabled(drill.isAnswered)
+            if let outcome = drill.outcome {
+                Feedback(radical: drill.current, outcome: outcome)
+            } else {
+                answerArea
+            }
+        }
+        .padding(.horizontal)
+        .padding(.top, 4)
+        .frame(maxWidth: wide ? 700 : .infinity)
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .safeAreaInset(edge: .bottom) {
+            actionBar
+                .frame(maxWidth: wide ? 700 : .infinity)
+                .frame(maxWidth: .infinity)
+                .background(.bar)
         }
         .animation(.easeInOut(duration: 0.2), value: drill.index)
         .onChange(of: mode) { clearAnswer() }
@@ -136,30 +126,30 @@ private struct PictureCard: View {
 
     // MARK: Layout
 
-    /// The picture takes what the answer area leaves, within a cap.
-    private func pictureSide(_ size: CGSize) -> CGFloat {
-        let arrows: CGFloat = 2 * (36 + 8)
-        let byWidth = min(size.width, wide ? 700 : .infinity) - 32 - arrows
-        let below: CGFloat
-        if drill.isAnswered {
-            below = 260
-        } else {
-            switch mode {
-            case .zhuyin: below = wide ? 400 : 600
-            case .pinyin: below = 190
-            case .write: below = wide ? 480 : 440
+    /// The picture takes every point the answer area leaves, with the arrows over its edges.
+    private var picture: some View {
+        RadicalPicture(radical: drill.current)
+            .id(drill.index)
+            .transition(.opacity)
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .frame(minHeight: 100)
+            .overlay(alignment: .leading) {
+                arrow("chevron.left", id: "pictures-prev", label: "Previous picture") { go(-1) }
             }
-        }
-        let timer: CGFloat = drill.timeLimit == nil ? 0 : 30
-        let byHeight = size.height - below - timer - 50
-        return max(130, min(byWidth, byHeight, wide ? 520 : 400))
+            .overlay(alignment: .trailing) {
+                arrow("chevron.right", id: "pictures-next", label: "Next picture") { go(1) }
+            }
+            .gesture(swipe)
     }
 
     private func arrow(_ symbol: String, id: String, label: String, action: @escaping () -> Void) -> some View {
         Button(action: action) {
-            Image(systemName: symbol).font(.system(size: 36)).foregroundStyle(.tint)
+            Image(systemName: symbol)
+                .font(.title2.weight(.semibold))
+                .frame(width: 44, height: 44)
+                .background(.regularMaterial, in: Circle())
         }
-        .frame(width: 36)
+        .padding(8)
         .accessibilityLabel(label)
         .accessibilityIdentifier(id)
     }
@@ -168,15 +158,14 @@ private struct PictureCard: View {
         switch mode {
         case .zhuyin:
             Text(drill.input.isEmpty ? "ㄅㄆㄇ…" : Zhuyin.display(drill.input))
-                .font(.system(size: 26, weight: .medium))
+                .font(.system(size: 24, weight: .medium))
                 .foregroundStyle(drill.input.isEmpty ? .tertiary : .primary)
-                .frame(maxWidth: .infinity, minHeight: 38)
+                .frame(maxWidth: .infinity, minHeight: 30)
                 .background(.quaternary.opacity(0.5), in: .rect(cornerRadius: 12))
                 .accessibilityIdentifier("pictures-input")
             ZhuyinKeypad(onSymbol: { drill.input += $0 },
-                         onDelete: { if !drill.input.isEmpty { drill.input.removeLast() } })
-                .controlSize(.small)
-            Spacer(minLength: 0)
+                         onDelete: { if !drill.input.isEmpty { drill.input.removeLast() } },
+                         keyHeight: 26)
         case .pinyin:
             TextField("pinyin, e.g. mu4 or mù", text: $drill.input)
                 .textInputAutocapitalization(.never)
@@ -188,18 +177,18 @@ private struct PictureCard: View {
                 .background(.quaternary.opacity(0.5), in: .rect(cornerRadius: 12))
                 .onSubmit(check)
                 .accessibilityIdentifier("pictures-pinyin")
-            Spacer(minLength: 0)
         case .write:
             InkCanvas(drawing: $drawing)
-                .frame(maxWidth: .infinity, minHeight: 150, maxHeight: wide ? 360 : 300)
+                .frame(maxWidth: .infinity)
+                .frame(height: wide ? 300 : 200)
                 .clipShape(.rect(cornerRadius: 12))
                 .overlay(RoundedRectangle(cornerRadius: 12).stroke(.quaternary, lineWidth: 1))
+                .overlay { if checking { ProgressView() } }
                 .accessibilityIdentifier("pictures-canvas")
-            if checking { ProgressView() }
         }
     }
 
-    /// Pinned above the tab bar so Check is never scrolled away.
+    /// Pinned above the tab bar so Check is never scrolled or covered away.
     @ViewBuilder private var actionBar: some View {
         if drill.isAnswered {
             Button { go(1) } label: {
@@ -209,22 +198,22 @@ private struct PictureCard: View {
             .accessibilityIdentifier("pictures-next-card")
             .padding(.horizontal).padding(.vertical, 8)
         } else {
-        HStack {
-            Button("Skip") { typing = false; drill.skip(); given = nil }
-                .buttonStyle(.bordered)
-                .accessibilityIdentifier("pictures-skip")
-            if mode == .write {
-                Button("Clear") { drawing = PKDrawing() }
+            HStack {
+                Button("Skip") { typing = false; drill.skip() }
                     .buttonStyle(.bordered)
-                    .accessibilityIdentifier("pictures-clear")
+                    .accessibilityIdentifier("pictures-skip")
+                if mode == .write {
+                    Button("Clear") { drawing = PKDrawing() }
+                        .buttonStyle(.bordered)
+                        .accessibilityIdentifier("pictures-clear")
+                }
+                Button(action: check) {
+                    Text("Check").frame(maxWidth: .infinity, minHeight: 36)
+                }
+                .buttonStyle(.borderedProminent)
+                .disabled(!canCheck)
+                .accessibilityIdentifier("pictures-check")
             }
-            Button(action: check) {
-                Text("Check").frame(maxWidth: .infinity, minHeight: 36)
-            }
-            .buttonStyle(.borderedProminent)
-            .disabled(!canCheck)
-            .accessibilityIdentifier("pictures-check")
-        }
             .padding(.horizontal).padding(.vertical, 8)
         }
     }
@@ -247,7 +236,6 @@ private struct PictureCard: View {
     private func clearAnswer() {
         drill.input = ""
         drawing = PKDrawing()
-        given = nil
         checking = false
     }
 
@@ -265,22 +253,19 @@ private struct PictureCard: View {
         let radical = drill.current
         switch mode {
         case .zhuyin:
-            given = Zhuyin.display(drill.input)
-            drill.submit(correct: Zhuyin.matches(drill.input, any: radical.zhuyin), given: given ?? "")
+            drill.submit(correct: Zhuyin.matches(drill.input, any: radical.zhuyin), given: Zhuyin.display(drill.input))
         case .pinyin:
-            given = drill.input.trimmingCharacters(in: .whitespaces)
-            drill.submit(correct: Pinyin.matches(drill.input, any: radical.pinyin), given: given ?? "")
+            let text = drill.input.trimmingCharacters(in: .whitespaces)
+            drill.submit(correct: Pinyin.matches(text, any: radical.pinyin), given: text)
         case .write:
             guard let image = InkImage.render(drawing) else { return }
             let index = drill.index
             checking = true
             Task {
-                let candidates = await HandwritingRecognizer.candidatesAsync(in: image)
+                let verdict = await HandwritingRecognizer.judge(image, for: radical)
                 guard drill.index == index, drill.outcome == nil else { return }
                 checking = false
-                given = candidates.first
-                drill.submit(correct: HandwritingRecognizer.isCorrect(candidates, for: radical),
-                             given: candidates.first ?? "")
+                drill.submit(correct: verdict.correct, given: verdict.guess ?? "")
             }
         }
     }
@@ -295,7 +280,7 @@ private struct RadicalPicture: View {
     var body: some View {
         Group {
             if let image = Self.load(radical.number) {
-                Image(uiImage: image).resizable().scaledToFill()
+                Image(uiImage: image).resizable().scaledToFit().frame(maxWidth: .infinity, maxHeight: .infinity)
             } else {
                 VStack(spacing: 10) {
                     Image(systemName: "photo.artframe").font(.system(size: 56)).foregroundStyle(.secondary)
@@ -305,9 +290,9 @@ private struct RadicalPicture: View {
                         .padding(.horizontal)
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
-                .background(.quaternary.opacity(0.5))
             }
         }
+        .background(.quaternary.opacity(0.5))
         .clipShape(.rect(cornerRadius: 20))
         .overlay(RoundedRectangle(cornerRadius: 20).stroke(.quaternary, lineWidth: 1))
         .accessibilityElement(children: .ignore)
@@ -349,8 +334,6 @@ private struct Countdown: View {
 private struct Feedback: View {
     let radical: Radical
     let outcome: PictureDrill.Outcome
-    let given: String?
-    let handwritten: Bool
 
     var body: some View {
         VStack(spacing: 4) {
@@ -379,9 +362,13 @@ private struct Feedback: View {
 
     /// What the learner entered, or what Vision read from their writing.
     private var note: String? {
-        guard case .wrong = outcome else { return nil }
-        guard let given, !given.isEmpty else { return "Couldn't read that" }
-        return handwritten ? "Read as: \(given)" : "You entered: \(given)"
+        guard case .wrong(let given) = outcome else { return nil }
+        if given.isEmpty { return "Couldn't read that" }
+        // A single ideograph is what the shape matcher thought the drawing was.
+        if given.count == 1, given.unicodeScalars.first?.properties.isIdeographic == true {
+            return "That looks like \(given)"
+        }
+        return "You entered: \(given)"
     }
 
     private var title: String {
