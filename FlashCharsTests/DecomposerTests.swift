@@ -7,6 +7,20 @@ struct DecomposerTests {
     @Test func dataLoads() {
         #expect(Self.db.info.count > 40_000)
         #expect(Self.db.decomp.count > 80_000)
+        #expect(Self.db.shapes.count > 10_000)
+    }
+
+    @Test func unencodedShapesAreNamed() {
+        // 愛 = (⺤ over 冖 over 心) over 夂; the top has no Unicode character.
+        let 愛 = Decomposer.breakdown("愛", in: Self.db)
+        let top = try! #require(愛.children?.first)
+        #expect(top.glyph == nil)
+        #expect(top.shape?.name == "愛字頭 · top of 愛")
+        #expect(top.shape?.description == "⺤ over (冖 over 心)")
+    }
+
+    @Test func strokesAreNamed() {
+        #expect(Self.db.shapes["㇆"]?.name == "橫折鉤 · horizontal-turn-hook stroke")
     }
 
     @Test func parsesRecords() {

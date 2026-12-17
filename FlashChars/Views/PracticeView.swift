@@ -66,6 +66,10 @@ struct PracticeView: View {
 
 private struct PracticeCard: View {
     @Bindable var session: PracticeSession
+    @Environment(\.horizontalSizeClass) private var sizeClass
+
+    /// iPad: a bigger radical, and the drill kept to a comfortable width.
+    private var wide: Bool { sizeClass == .regular }
 
     var body: some View {
         VStack(spacing: 12) {
@@ -73,9 +77,9 @@ private struct PracticeCard: View {
                 Countdown(session: session)
             }
             Text(session.current.char)
-                .font(.system(size: 140))
+                .font(.system(size: wide ? 260 : 140))
                 .minimumScaleFactor(0.5)
-                .frame(maxHeight: 180)
+                .frame(maxHeight: wide ? 330 : 180)
                 .accessibilityIdentifier("practice-radical")
             answerLine
             Spacer(minLength: 0)
@@ -106,6 +110,8 @@ private struct PracticeCard: View {
             }
         }
         .padding()
+        .frame(maxWidth: wide ? 640 : .infinity)
+        .frame(maxWidth: .infinity)
         .task(id: session.deadline) {
             // Drive the clock while a deadline is pending.
             while session.deadline != nil, session.outcome == nil, !Task.isCancelled {

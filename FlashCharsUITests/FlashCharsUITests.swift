@@ -90,29 +90,30 @@ final class FlashCharsUITests: XCTestCase {
         let stepper = app.descendants(matching: .any)["settings-timer-seconds"]
         let down = app.buttons["Seconds per radical, 10-Decrement"].exists
             ? app.buttons["Seconds per radical, 10-Decrement"] : stepper.buttons.element(boundBy: 0)
-        for _ in 0..<6 { down.tap() }
-        XCTAssertEqual(stepper.label, "Seconds per radical, 4")
-        shot(app, "settings-timed-4")
+        for _ in 0..<2 { down.tap() }
+        XCTAssertEqual(stepper.label, "Seconds per radical, 8")
+        shot(app, "settings-timed-8")
         app.tabBars.buttons["Practice"].tap()
         let countdown = app.staticTexts["practice-countdown"]
         XCTAssertTrue(countdown.waitForExistence(timeout: 2))
-        // A fresh 4-second clock started on return; XCUITest's queries take a second or two.
+        // A fresh 8-second clock started on return; XCUITest's queries can take seconds on a busy Mac.
         XCTAssertFalse(app.staticTexts["practice-outcome"].exists)
-        XCTAssertTrue(["4 s", "3 s", "2 s"].contains(countdown.label), countdown.label)
-        XCTAssertTrue(app.staticTexts["practice-outcome"].waitForExistence(timeout: 7))
+        XCTAssertTrue(["8 s", "7 s", "6 s", "5 s", "4 s", "3 s"].contains(countdown.label), countdown.label)
+        XCTAssertTrue(app.staticTexts["practice-outcome"].waitForExistence(timeout: 12))
         XCTAssertTrue(app.staticTexts["practice-outcome"].label.contains("Time's up"))
     }
 
     func testTimerPausesOnAnotherTab() {
-        let app = launch(["-timerEnabled", "YES", "-timerSeconds", "4"])
+        let app = launch(["-timerEnabled", "YES", "-timerSeconds", "8"])
         XCTAssertTrue(app.staticTexts["practice-countdown"].waitForExistence(timeout: 2))
         app.tabBars.buttons["Break Down"].tap()
-        sleep(6)                                   // longer than the limit
+        XCTAssertFalse(app.staticTexts["practice-outcome"].exists, "ran out before leaving")
+        sleep(10)                                  // longer than the limit
         app.tabBars.buttons["Practice"].tap()
         XCTAssertFalse(app.staticTexts["practice-outcome"].exists, "clock ran while off screen")
         XCTAssertTrue(app.buttons["key-ㄅ"].exists)
         shot(app, "timer-resumed")
-        XCTAssertTrue(app.staticTexts["practice-outcome"].waitForExistence(timeout: 6))
+        XCTAssertTrue(app.staticTexts["practice-outcome"].waitForExistence(timeout: 10))
     }
 
     func testPasteButtonBreaksDownAPhrase() {

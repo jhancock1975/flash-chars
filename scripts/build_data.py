@@ -11,6 +11,8 @@ Writes, under FlashChars/Resources/:
   radicals.json   the 214 Kangxi radicals with zhuyin answers
   chars.tsv       char, zhuyin readings, radical.residual-strokes, English gloss
   decomp.txt      cjk-decomp, trimmed to the records the app can reach
+  shapes.tsv      key, name, description: labels for cjk-decomp's numbered shapes
+                  (which Unicode does not encode) and for the CJK strokes
 """
 import json
 import re
@@ -127,7 +129,7 @@ def pinyin_to_zhuyin(syllable):
 def load_unihan(data_dir, fields):
     want = set(fields)
     table = {}
-    for name in ("Unihan_Readings.txt", "Unihan_IRGSources.txt"):
+    for name in ("Unihan_Readings.txt", "Unihan_IRGSources.txt", "Unihan_OtherMappings.txt"):
         with open(data_dir / name, encoding="utf-8") as f:
             for line in f:
                 if line.startswith("#") or not line.strip():
@@ -217,13 +219,173 @@ def radical_answers(n, entry):
     return answers
 
 
+# -- labels for shapes Unicode does not encode --------------------------------
+# cjk-decomp numbers the shapes it needs but Unicode lacks (37024, 90011 ...).
+# Most are its own groupings of encoded parts, so each gets a description built
+# from its record ("亠 over 口", "冫 mirrored") and a name in the way Chinese
+# teachers name a part with no name of its own: after a common character it is
+# found in, and where (寒字底, the bottom of 寒).
+
+# Stroke names from the letters in the Unicode names (CJK STROKE HZG ...).
+STROKE_LETTERS = {"H": ("橫", "horizontal"), "S": ("豎", "vertical"), "P": ("撇", "left-falling"),
+                  "N": ("捺", "right-falling"), "D": ("點", "dot"), "T": ("提", "rising"),
+                  "Z": ("折", "turn"), "G": ("鉤", "hook"), "W": ("彎", "bend"),
+                  "X": ("斜", "slant"), "B": ("扁", "flat"), "Q": ("圈", "circle")}
+
+
+def stroke_name(ch):
+    """('橫折鉤', 'horizontal-turn-hook') for ㇆; None for anything not a CJK stroke."""
+    if len(ch) != 1 or not 0x31C0 <= ord(ch) <= 0x31EF:
+        return None
+    letters = unicodedata.name(ch, "").removeprefix("CJK STROKE ")
+    if not letters or any(c not in STROKE_LETTERS for c in letters):
+        return None
+    return ("".join(STROKE_LETTERS[c][0] for c in letters),
+            "-".join(STROKE_LETTERS[c][1] for c in letters))
+
+
+def parse_record(value):
+    m = re.match(r"([^(]*)\((.*)\)$", value)
+    if not m:
+        return None, []
+    return m.group(1), [p for p in m.group(2).split(",") if p]
+
+
+def is_shape_id(key):
+    return key.isascii() and key.isdigit()
+
+
+# Where part i of n sits in a record of this kind: (Chinese suffix, English).
+def position(kind, i, n):
+    k = kind.split("/")[0]
+    if k == "d" or k.startswith("d"):
+        if i == 0:
+            return "頭", "top"
+        return ("底", "bottom") if i == n - 1 else ("中", "middle")
+    if k == "a":
+        if i == 0:
+            return "旁", "left side"
+        return ("邊", "right side") if i == n - 1 else ("中", "middle")
+    if k.startswith(("w", "s")):
+        return ("框", "frame") if i == 0 else ("心", "inside")
+    return None
+
+
+REPEAT = {"ra": "two {0} side by side", "rd": "two {0} stacked",
+          "r3a": "three {0} side by side", "r3d": "three {0} stacked",
+          "r3tr": "three {0} in a triangle", "r4sq": "four {0} in a square",
+          "refh": "{0} mirrored left to right", "refv": "{0} flipped top to bottom",
+          "rot": "{0} turned around", "rrefl": "{0} beside its mirror image",
+          "rrefr": "{0} beside its mirror image", "rrefd": "{0} over its reflection",
+          "rrot": "{0} with a copy turned around"}
+
+
+def describe(kind, parts, label):
+    """A plain description of one cjk-decomp record, parts named by `label`."""
+    k = kind.split("/")[0]
+    names = [label(p) for p in parts]
+    if len(parts) == 1:
+        if k in REPEAT:
+            return REPEAT[k].format(names[0])
+        if k.startswith("r"):
+            return f"{names[0]} repeated"
+        return f"a variant of {names[0]}"
+    a, b = names[0], names[-1]
+    if k == "a":
+        return " beside ".join(names)
+    if k.startswith("d"):
+        return " over ".join(names)
+    if k.startswith("w"):
+        return f"{a} with {b} inside"
+    if k.startswith("s"):
+        return f"{a} around {b}"
+    if k == "lock":
+        return f"{a} and {b} interlocked"
+    if k == "ba":
+        return f"{b} between the halves of {a}"
+    return " + ".join(names)
+
+
+def shape_labels(decomp, uni):
+    """{key: (name, description)} for every numbered shape and every CJK stroke."""
+    recs = {k: parse_record(v) for k, v in decomp.items()}
+
+    def rank(ch):
+        """Lower is more common: Big5 level 1 (Taiwan's common characters) first,
+        then other Big5, then the rest; Hanyu Pinlu frequency breaks ties."""
+        e = uni.get(ch, {})
+        freq = sum(int(x) for x in re.findall(r"\((\d+)\)", e.get("kHanyuPinlu", "")))
+        big5 = e.get("kBigFive", "").split()
+        code = int(big5[0].strip("'"), 16) if big5 else 0
+        tier = 0 if 0xA440 <= code <= 0xC67E else 1 if code else 2
+        return (tier, -freq, ch)
+
+    users = {}
+    for key, (kind, parts) in recs.items():
+        for i, p in enumerate(parts):
+            users.setdefault(p, []).append((key, kind, i, len(parts)))
+
+    def hosts(key, steps=0, seen=frozenset()):
+        """(host, [positions from the host down]) for each character the shape is in,
+        climbing through numbered shapes and through rare characters."""
+        for host, kind, i, n in users.get(key, []):
+            if host in seen or steps > 5:
+                continue
+            pos = position(kind, i, n)
+            if not is_shape_id(host):
+                yield host, [pos]
+            if is_shape_id(host) or rank(host)[0] > 0:
+                for up, path in hosts(host, steps + 1, seen | {key}):
+                    yield up, path + [pos]
+
+    names = {}
+    for key in recs:
+        if not is_shape_id(key):
+            continue
+        best = min(hosts(key), key=lambda h: (rank(h[0]), len(h[1])), default=None)
+        if not best:
+            continue
+        ch, path = best
+        top = path[0]                        # where it sits in the host itself
+        if top and len(path) == 1:
+            names[key] = (f"{ch}字{top[0]}", f"{top[1]} of {ch}")
+        elif top:
+            names[key] = (f"{ch}字{top[0]}部件", f"part of the {top[1]} of {ch}")
+        else:
+            names[key] = (f"{ch}字部件", f"part of {ch}")
+
+    def label(p, depth=0):
+        if stroke_name(p):
+            return f"{p} ({stroke_name(p)[1]})"
+        if not is_shape_id(p):
+            return p
+        kind, parts = recs.get(p, (None, []))
+        # A small group of known parts reads better spelled out than named.
+        if kind is not None and depth < 1 and parts and not any(is_shape_id(q) for q in parts):
+            return f"({describe(kind, parts, lambda q: label(q, depth + 1))})"
+        if p in names:
+            return names[p][0]
+        return "another shape"
+
+    out = {}
+    for key, (zh, en) in names.items():
+        kind, parts = recs[key]
+        desc = describe(kind, parts, label) if parts else ""
+        out[key] = (f"{zh} · {en}", desc)
+    for cp in range(0x31C0, 0x31F0):
+        sn = stroke_name(chr(cp))
+        if sn:
+            out[chr(cp)] = (f"{sn[0]} · {sn[1]} stroke", "")
+    return out
+
+
 def main():
     if len(sys.argv) != 2:
         sys.exit(__doc__)
     data = Path(sys.argv[1])
     OUT.mkdir(parents=True, exist_ok=True)
     fields = ["kMandarin", "kHanyuPinlu", "kXHC1983", "kTGHZ2013", "kHanyuPinyin",
-              "kDefinition", "kRSUnicode"]
+              "kDefinition", "kRSUnicode", "kBigFive"]
     uni = load_unihan(data, fields)
 
     # -- radicals -------------------------------------------------------------
@@ -277,6 +439,12 @@ def main():
         for key in sorted(keep, key=lambda k: (k.isdigit(), k)):
             f.write(f"{key}:{decomp[key]}\n")
 
+    labels = shape_labels({k: decomp[k] for k in keep}, uni)
+    with open(OUT / "shapes.tsv", "w", encoding="utf-8") as f:
+        for key in sorted(labels, key=lambda k: (is_shape_id(k), k)):
+            name, desc = labels[key]
+            f.write(f"{key}\t{name}\t{desc}\n")
+
     # -- per-character readings and glosses -----------------------------------
     rows = 0
     with open(OUT / "chars.tsv", "w", encoding="utf-8") as f:
@@ -291,7 +459,8 @@ def main():
             gloss = e.get("kDefinition", "").replace("\t", " ")[:80]
             f.write(f"{ch}\t{' '.join(z)}\t{rad}\t{gloss}\n")
             rows += 1
-    print(f"radicals: {len(radicals)}  decomp records: {len(keep)}  chars: {rows}")
+    print(f"radicals: {len(radicals)}  decomp records: {len(keep)}  chars: {rows}  "
+          f"shape labels: {len(labels)}")
 
 
 if __name__ == "__main__":

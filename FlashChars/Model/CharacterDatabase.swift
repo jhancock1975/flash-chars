@@ -8,6 +8,14 @@ struct CharInfo: Sendable, Hashable {
     let gloss: String
 }
 
+/// A label for a shape Unicode does not encode, or for a CJK stroke.
+struct ShapeLabel: Sendable, Hashable {
+    /// "愛字頭 · top of 愛": named after a common character it is found in.
+    let name: String
+    /// "⺤ over (冖 over 心)": what it is made of.
+    let description: String
+}
+
 struct Decomposition: Sendable, Hashable {
     let kind: String
     let parts: [String]
@@ -17,15 +25,30 @@ struct Decomposition: Sendable, Hashable {
 final class CharacterDatabase: Sendable {
     let info: [String: CharInfo]
     let decomp: [String: Decomposition]
+    let shapes: [String: ShapeLabel]
 
-    init(info: [String: CharInfo], decomp: [String: Decomposition]) {
+    init(info: [String: CharInfo], decomp: [String: Decomposition], shapes: [String: ShapeLabel] = [:]) {
         self.info = info
         self.decomp = decomp
+        self.shapes = shapes
     }
 
     static func load(bundle: Bundle = .main) -> CharacterDatabase {
         CharacterDatabase(info: loadInfo(bundle.url(forResource: "chars", withExtension: "tsv")),
-                          decomp: loadDecomp(bundle.url(forResource: "decomp", withExtension: "txt")))
+                          decomp: loadDecomp(bundle.url(forResource: "decomp", withExtension: "txt")),
+                          shapes: loadShapes(bundle.url(forResource: "shapes", withExtension: "tsv")))
+    }
+
+    static func loadShapes(_ url: URL?) -> [String: ShapeLabel] {
+        guard let url, let text = try? String(contentsOf: url, encoding: .utf8) else { return [:] }
+        var out: [String: ShapeLabel] = [:]
+        out.reserveCapacity(11_000)
+        for line in text.split(separator: "\n", omittingEmptySubsequences: true) {
+            let f = line.split(separator: "\t", maxSplits: 2, omittingEmptySubsequences: false)
+            guard f.count == 3 else { continue }
+            out[String(f[0])] = ShapeLabel(name: String(f[1]), description: String(f[2]))
+        }
+        return out
     }
 
     static func loadInfo(_ url: URL?) -> [String: CharInfo] {
@@ -76,6 +99,8 @@ struct ComponentNode: Identifiable, Hashable, Sendable {
     let info: CharInfo?
     /// Set when this component is one of the 214 radicals or a form of one (氵, 扌).
     let radical: Radical?
+    /// What to call a shape Unicode lacks, or a stroke.
+    var shape: ShapeLabel? = nil
     /// Set on the component that is the Kangxi radical of the character being broken down.
     var isIndexRadical = false
     var children: [ComponentNode]?
@@ -155,7 +180,7 @@ enum Decomposer {
             }
         }
         return ComponentNode(id: path, glyph: glyph, layout: d.flatMap { layoutName($0.kind) },
-                             info: info, radical: radical, children: children)
+                             info: info, radical: radical, shape: db.shapes[key], children: children)
     }
 
     /// "ra(木)" means 木 repeated across: show both copies, as 林 has two trees.

@@ -141,8 +141,13 @@ private struct NodeRow: View {
                     }
                 }
                 if node.glyph == nil {
-                    Text("A shape with no Unicode character of its own")
-                        .font(.caption).foregroundStyle(.secondary)
+                    Text(node.shape?.name ?? "A shape with no Unicode character of its own")
+                        .font(.subheadline)
+                    if let d = node.shape?.description, !d.isEmpty {
+                        Text(d).font(.caption).foregroundStyle(.secondary).lineLimit(2)
+                    }
+                } else if node.info == nil, let s = node.shape {
+                    Text(s.name).font(.caption).foregroundStyle(.secondary).lineLimit(1)
                 } else if let r = node.radical, r.char != node.glyph {
                     Text("Form of \(r.char) · \(r.meaning)").font(.caption).foregroundStyle(.secondary)
                         .lineLimit(1)

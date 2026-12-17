@@ -9,7 +9,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_data import OUT, pinyin_to_zhuyin  # noqa: E402
+from build_data import OUT, describe, pinyin_to_zhuyin, stroke_name  # noqa: E402
 
 CASES = {
     # tones
@@ -70,6 +70,37 @@ class GeneratedDataTests(unittest.TestCase):
         self.assertNotIn("ㄍㄨㄤˇ", rads[53]["zhuyin"])
         self.assertNotIn("ㄦˊ", rads[10]["zhuyin"])
         self.assertTrue(all(len(r["zhuyin"]) <= 2 for r in rads.values()))
+
+
+class ShapeLabelTests(unittest.TestCase):
+    def test_stroke_names(self):
+        self.assertEqual(stroke_name("㇆"), ("橫折鉤", "horizontal-turn-hook"))
+        self.assertEqual(stroke_name("㇔"), ("點", "dot"))
+        self.assertIsNone(stroke_name("木"))
+
+    def test_describe(self):
+        same = lambda p: p
+        self.assertEqual(describe("d", ["亠", "口"], same), "亠 over 口")
+        self.assertEqual(describe("a", ["彳", "亍"], same), "彳 beside 亍")
+        self.assertEqual(describe("w", ["臼", "同"], same), "臼 with 同 inside")
+        self.assertEqual(describe("ra", ["㇑"], same), "two ㇑ side by side")
+        self.assertEqual(describe("refh", ["冫"], same), "冫 mirrored left to right")
+
+    def test_generated_labels(self):
+        rows = {}
+        for line in (OUT / "shapes.tsv").read_text(encoding="utf-8").splitlines():
+            key, name, desc = line.split("\t")
+            rows[key] = (name, desc)
+        decomp = dict(l.split(":", 1) for l in (OUT / "decomp.txt").read_text(encoding="utf-8").splitlines())
+        numbered = [k for k in decomp if k.isdigit()]
+        self.assertTrue(all(k in rows for k in numbered), "every numbered shape has a label")
+        # Named after the common character they are found in, and where.
+        self.assertEqual(rows["38462"], ("愛字頭 · top of 愛", "⺤ over (冖 over 心)"))
+        self.assertEqual(rows["99846"], ("興字頭 · top of 興", "臼 with 同 inside"))
+        self.assertEqual(rows["37887"][0], "寒字底 · bottom of 寒")
+        self.assertEqual(rows["37244"], ("言字底 · bottom of 言", "二 over 口"))
+        self.assertEqual(rows["10001"][1], "two ㇑ (vertical) side by side")
+        self.assertEqual(rows["㇆"][0], "橫折鉤 · horizontal-turn-hook stroke")
 
 
 if __name__ == "__main__":
