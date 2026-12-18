@@ -31,19 +31,15 @@ final class PictureDrill {
     /// Time left when the clock was paused (tab switched away, app backgrounded).
     private(set) var pausedRemaining: TimeInterval?
 
-    /// `pinned` goes first (UI tests need to know the answer); the rest are shuffled.
+    /// `pinned` go first, in order (UI tests need to know the answers); the rest are shuffled.
     init(radicals: [Radical] = RadicalStore.all,
-         pinned: Radical? = nil,
+         pinned: [Radical] = [],
          timeLimit: TimeInterval? = nil,
          now: Date = .now,
          shuffle: ([Radical]) -> [Radical] = { $0.shuffled() }) {
         precondition(!radicals.isEmpty, "no radicals loaded")
-        var deck = shuffle(radicals)
-        if let pinned, let at = deck.firstIndex(of: pinned) {
-            deck.remove(at: at)
-            deck.insert(pinned, at: 0)
-        }
-        self.deck = deck
+        let first = pinned.filter(radicals.contains)
+        self.deck = first + shuffle(radicals).filter { !first.contains($0) }
         self.timeLimit = timeLimit
         self.deadline = timeLimit.map { now.addingTimeInterval($0) }
     }

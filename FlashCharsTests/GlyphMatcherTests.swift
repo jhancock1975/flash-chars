@@ -1,5 +1,6 @@
 import Foundation
 import Testing
+import PencilKit
 import UIKit
 @testable import FlashChars
 
@@ -115,4 +116,41 @@ struct SplitMix: RandomNumberGenerator {
         return z ^ (z >> 31)
     }
     mutating func unit() -> Double { Double(next() >> 11) / Double(1 << 53) }
+}
+
+/// Finger drawings go through InkImage like the Pictures canvas does. The same
+/// four-stroke 木 drawn at iPhone size (180pt) and iPad size (270pt) must rank the same.
+@MainActor
+struct DrawnInkTests {
+    static func drawing(_ strokes: [(CGPoint, CGPoint)], side: CGFloat) -> PKDrawing {
+        let ink = PKInk(.pen, color: .black)
+        return PKDrawing(strokes: strokes.map { a, b in
+            let points = (0...12).map { i -> PKStrokePoint in
+                let t = CGFloat(i) / 12
+                return PKStrokePoint(location: CGPoint(x: (a.x + (b.x - a.x) * t) * side, y: (a.y + (b.y - a.y) * t) * side),
+                                     timeOffset: Double(i) * 0.01, size: CGSize(width: 14, height: 14),
+                                     opacity: 1, force: 1, azimuth: 0, altitude: .pi / 2)
+            }
+            return PKStroke(ink: ink, path: PKStrokePath(controlPoints: points, creationDate: .now))
+        })
+    }
+
+    static let tree: [(CGPoint, CGPoint)] = [
+        (CGPoint(x: 0.15, y: 0.35), CGPoint(x: 0.85, y: 0.35)),
+        (CGPoint(x: 0.5, y: 0.1), CGPoint(x: 0.5, y: 0.92)),
+        (CGPoint(x: 0.48, y: 0.38), CGPoint(x: 0.15, y: 0.78)),
+        (CGPoint(x: 0.52, y: 0.38), CGPoint(x: 0.85, y: 0.78)),
+    ]
+
+    @Test(arguments: [120.0, 180.0, 270.0, 400.0]) func treeIsInTheTopThreeAtAnySize(side: Double) throws {
+        let ui = try #require(InkImage.render(Self.drawing(Self.tree, side: side)))
+        if let dir = ProcessInfo.processInfo.environment["INK_DUMP"] {
+            try ui.pngData()?.write(to: URL(fileURLWithPath: "\(dir)/ink-\(Int(side)).png"))
+        }
+        let image = try #require(ui.cgImage)
+        let order = GlyphMatcherTests.matcher.rank(image).map(\.number)
+        let place = order.firstIndex(of: 75).map { $0 + 1 } ?? -1
+        print("DRAWN-INK side \(side): 木 ranked \(place), top \(order.prefix(3).compactMap { RadicalStore.radical(number: $0)?.char })")
+        #expect((1...3).contains(place))
+    }
 }

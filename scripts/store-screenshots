@@ -1,21 +1,27 @@
 #!/bin/bash
-# Capture App Store screenshots (6.9", 1320x2868) into build/store-screenshots/.
+# Capture App Store screenshots into build/store-screenshots/<device>/:
+# 6.9" iPhone (1320x2868) and 13" iPad (2064x2752).
+#   CAMERA_IMAGE=$PWD/scripts/store-camera-street.jpg scripts/store-screenshots [iphone|ipad]
+# The Camera shot needs CAMERA_IMAGE; the street scene there was made with Z-Image-Turbo.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-SIM=${SIM:-"iPhone 17 Pro Max"}
 OUT=build/store-screenshots
-RESULT=$(mktemp -d)/shots.xcresult
-UDID=$(xcrun simctl list devices available | grep -F "$SIM (" | head -1 | grep -oE '[0-9A-F-]{36}')
-xcrun simctl boot "$UDID" 2>/dev/null || true
-xcrun simctl status_bar "$UDID" override --time 9:41 --batteryState charged --batteryLevel 100 \
-    --cellularBars 4 --wifiBars 3
-TEST_RUNNER_STORE_SHOTS=1 xcodebuild test -project FlashChars.xcodeproj -scheme FlashChars \
-    -destination "id=$UDID" -only-testing:FlashCharsUITests/StoreScreenshots \
-    -resultBundlePath "$RESULT" > "${TMPDIR:-/tmp}/flashchars-shots.log" 2>&1
-rm -rf "$OUT"; mkdir -p "$OUT"
-TMP=$(mktemp -d)
-xcrun xcresulttool export attachments --path "$RESULT" --output-path "$TMP" >/dev/null
-python3 - "$TMP" "$OUT" <<'PY'
+shoot() {
+    local sim=$1 dir=$2
+    local result udid tmp
+    result=$(mktemp -d)/shots.xcresult
+    udid=$(xcrun simctl list devices available | grep -F "$sim (" | head -1 | grep -oE '[0-9A-F-]{36}')
+    xcrun simctl boot "$udid" 2>/dev/null || true
+    xcrun simctl status_bar "$udid" override --time 9:41 --batteryState charged --batteryLevel 100 \
+        --cellularBars 4 --wifiBars 3
+    TEST_RUNNER_STORE_SHOTS=1 TEST_RUNNER_STORE_CAMERA_IMAGE=${CAMERA_IMAGE:-} \
+        xcodebuild test -project FlashChars.xcodeproj -scheme FlashChars \
+        -destination "id=$udid" -only-testing:FlashCharsUITests/StoreScreenshots \
+        -resultBundlePath "$result" > "${TMPDIR:-/tmp}/flashchars-shots-$dir.log" 2>&1
+    rm -rf "${OUT:?}/$dir"; mkdir -p "$OUT/$dir"
+    tmp=$(mktemp -d)
+    xcrun xcresulttool export attachments --path "$result" --output-path "$tmp" >/dev/null
+    python3 - "$tmp" "$OUT/$dir" <<'PY'
 import json, shutil, sys, pathlib
 src, out = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
 for t in json.load(open(src / "manifest.json")):
@@ -23,6 +29,9 @@ for t in json.load(open(src / "manifest.json")):
         name = a["suggestedHumanReadableName"].split("_")[0]
         shutil.copy(src / a["exportedFileName"], out / f"{name}.png")
 PY
-xcrun simctl status_bar "$UDID" clear
-xcrun simctl shutdown "$UDID"
-for f in "$OUT"/*.png; do echo "$f $(sips -g pixelWidth -g pixelHeight "$f" | awk '/pixel/{printf "%s ", $2}')"; done
+    xcrun simctl status_bar "$udid" clear
+    xcrun simctl shutdown "$udid"
+}
+[[ "${1:-iphone}" == ipad ]] || shoot "${IPHONE:-iPhone 17 Pro Max}" iphone
+[[ "${1:-ipad}" == iphone ]] || shoot "${IPAD:-iPad Pro 13-inch (M5)}" ipad
+for f in "$OUT"/*/*.png; do echo "$f $(sips -g pixelWidth -g pixelHeight "$f" | awk '/pixel/{printf "%s ", $2}')"; done

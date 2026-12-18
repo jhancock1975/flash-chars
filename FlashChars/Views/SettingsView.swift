@@ -42,7 +42,7 @@ struct SettingsView: View {
                 }
                 Section {
                     Link("Source code", destination: URL(string: "https://github.com/jhancock1975/flash-chars")!)
-                    Text("Character readings: Unicode Unihan database. Decompositions: CJK Decomposition Data (Apache 2.0).")
+                    Text("Character readings: Unicode Unihan database. Decompositions: CJK Decomposition Data (Apache 2.0). Camera labels: DETR segmentation (Meta; Core ML conversion by Apple; Apache 2.0), run on the device. Pictures: made for this app with Z-Image-Turbo (Tongyi-MAI, Apache 2.0).")
                         .font(.footnote).foregroundStyle(.secondary)
                 } header: {
                     Text("About")

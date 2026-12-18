@@ -7,50 +7,264 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0006DDBEB686B661EB8B5F43 /* radical-191.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F19B337151EF5594038A406A /* radical-191.jpg */; };
+		003C5B5CAC2C990D277D0AE4 /* radical-065.jpg in Resources */ = {isa = PBXBuildFile; fileRef = DE08660CCF1DA4977EED478E /* radical-065.jpg */; };
+		05B54D0CD2502E0A8017DADB /* radical-211.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4721C5C6A1B2A2A3E3074304 /* radical-211.jpg */; };
 		05EA252A1BEC2E22C1573458 /* CharacterDatabase.swift in Sources */ = {isa = PBXBuildFile; fileRef = C68ECA5A1B48E9630CC992CC /* CharacterDatabase.swift */; };
 		06A2867365618841BAC016D7 /* ReviewDemo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33C4EB25EF3D35FF6CC9B2C3 /* ReviewDemo.swift */; };
+		06FB1133E973B06FB56DC5C1 /* radical-091.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8D1A0F57C8CDD8603C95C65C /* radical-091.jpg */; };
+		070AE3A0316E756CF59142CB /* radical-062.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A8A84C9050B88BB6C7388A86 /* radical-062.jpg */; };
+		078FC2702D2C9CA1D3D981C3 /* radical-160.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 9115E48E2C59C4D3CD9C47BA /* radical-160.jpg */; };
 		081D3A26C1460C94F964BC55 /* CaptureEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 230CB623115266C149E4CD55 /* CaptureEngine.swift */; };
+		08584C676CF9686E7E52B8FC /* radical-076.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 925B29090FFD9F9CB7ADFDDD /* radical-076.jpg */; };
+		09B2F47416AF1209D29D5D29 /* radical-121.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A2EDD0B8B923CEB45BE76CB9 /* radical-121.jpg */; };
+		0A479C8BCA3FD4651536BEC3 /* radical-136.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 456FFCEDC5F73856AEB40210 /* radical-136.jpg */; };
+		0AF0564ACEBDDBE85577C542 /* radical-164.jpg in Resources */ = {isa = PBXBuildFile; fileRef = DCE9DFB9B3F1B39F34E1ADD1 /* radical-164.jpg */; };
+		0BA4ADDCE23D7AE5147004FB /* radical-181.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B921B35F72E2CCDE3E0934A7 /* radical-181.jpg */; };
+		0C732224148EBA51903CCED1 /* radical-084.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 18227A0BF9F82E125D6A7888 /* radical-084.jpg */; };
 		0D91292DE14EB566E3C087CF /* decomp.txt in Resources */ = {isa = PBXBuildFile; fileRef = 14C86D50562EE67AE91150F4 /* decomp.txt */; };
+		0DDF832FEC4E337F9FBE47D3 /* radical-090.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8B92FCAA7EA7A4B819C77FCE /* radical-090.jpg */; };
+		0F8C8F39AABCCDFE51709CB2 /* radical-019.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 7310D874D2F7670B798CFF8E /* radical-019.jpg */; };
+		1001C5226E7558C89A026657 /* radical-125.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 6822C90BC79E3733B3B17BBC /* radical-125.jpg */; };
+		102882F5D69E50718638284D /* radical-093.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 153269549D4565DBE340D194 /* radical-093.jpg */; };
+		10DB68EB5993D0FC003D824C /* radical-127.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 03361A618BDE9EF6F755BFFE /* radical-127.jpg */; };
+		11EB4BA107B09078BD62DC0C /* radical-048.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 1BD54AAD26B3B7456F87E88C /* radical-048.jpg */; };
+		125052EAE9E198D7CFAE0C63 /* radical-105.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 6B22E031B10F092B7DD391B5 /* radical-105.jpg */; };
+		1267DC0D07A288DDC5A8411A /* radical-170.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 83722DC7C38FC967963218EA /* radical-170.jpg */; };
+		1513549B72A71CF6E3F474E5 /* radical-100.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8DEF77B58E14408D036703C3 /* radical-100.jpg */; };
+		152B01E760BDA27200751FF9 /* radical-185.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 082511139E59CDB277F8BA9B /* radical-185.jpg */; };
+		162D11B03BA8700568992415 /* radical-197.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 14B5454A59A033676F34307A /* radical-197.jpg */; };
 		162D1F5768433BD22B3D3818 /* FlashCharsUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C50401B0780E5CE520D8DDF /* FlashCharsUITests.swift */; };
 		1956015DDAFA8A9BD5EAEF26 /* ZhuyinTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6CAD1AA594FAFD69830630D /* ZhuyinTests.swift */; };
+		197ABEF5EF6CC4110299C3F6 /* radical-029.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 0E8D7AFD67C31FE87523741F /* radical-029.jpg */; };
+		1AC92610DF57C7AA6600769C /* radical-051.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 107CE0F5FAD709C347052F66 /* radical-051.jpg */; };
 		1B7BA70BAAD94B089CE73E3E /* Zhuyin.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC030F922802A459C2611B28 /* Zhuyin.swift */; };
+		1D8F920C03EDE93749DD9231 /* radical-085.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 86E32350E65DE15BB96B02A2 /* radical-085.jpg */; };
+		1E9D5113322D9327BA8AEE5A /* radical-182.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 86F518D5CDB33E7E69499720 /* radical-182.jpg */; };
 		1F8BA52C35BEBFAA7717143B /* HandwritingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9084D4479A69436F20D9DDEF /* HandwritingTests.swift */; };
 		1FA29EBCF830FA06A3676DD9 /* PictureDrillTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5982844C5EABEE1DDD1D3645 /* PictureDrillTests.swift */; };
+		200D124396B6D7D22C7C5E3D /* radical-089.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B3E29080452D1C1DA5A0D0FD /* radical-089.jpg */; };
+		210589BCF3E0A0F4B00295A3 /* radical-204.jpg in Resources */ = {isa = PBXBuildFile; fileRef = FF698958251548934BA82035 /* radical-204.jpg */; };
 		22F380BB9823A78FE6DB8724 /* PicturesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC472E56D7D12C4C55A1EA81 /* PicturesView.swift */; };
+		22F7247F7BA062E62244DA52 /* radical-086.jpg in Resources */ = {isa = PBXBuildFile; fileRef = BB9DE98531766612624376FD /* radical-086.jpg */; };
+		24EE26BC005C878F26637649 /* radical-199.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 102CEA82347D3E339DF23439 /* radical-199.jpg */; };
+		254608452052DCCDBBF63875 /* radical-070.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F89A4C4F80317BA419052A13 /* radical-070.jpg */; };
+		2635934CFC37EE2A71DDA62D /* radical-213.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 2B62F253EF2037BE87BC9034 /* radical-213.jpg */; };
+		28394C278DCECE84BBBA3165 /* radical-214.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 0E7AC8D73895685E0D8AADBA /* radical-214.jpg */; };
+		28730A2D9C7679ECBF1DC2DF /* radical-168.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CAEE546531B3F5CA635FB5CD /* radical-168.jpg */; };
 		29B429CEFE9A7AC16955FFD5 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 4733197613F70AD118A87428 /* PrivacyInfo.xcprivacy */; };
+		2A7FB11443CFD75EAE0C3318 /* radical-148.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CBA737E8F08F34AEDEAD200C /* radical-148.jpg */; };
+		2B24BFFA5A8BD04DD47D8DDA /* radical-003.jpg in Resources */ = {isa = PBXBuildFile; fileRef = C76E089A24056EB9C2163299 /* radical-003.jpg */; };
 		2BF81D539434C2617B7C650B /* FlashCharsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 349D0E9356F55197F2B0330B /* FlashCharsApp.swift */; };
+		2CB5A8678B4E32B5F55A42A2 /* radical-145.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 694FA9749AAC68E9BE0A8AFB /* radical-145.jpg */; };
+		2CBDCA3CF9709152392FE4E5 /* radical-149.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 0503A4E34A3B1CA51E3A4A51 /* radical-149.jpg */; };
+		2D07A959EA252E0E3FE0953F /* radical-058.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 5B831EE1DBC642494A07F5C6 /* radical-058.jpg */; };
+		2E140331D14D69AF42957F80 /* radical-054.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 2FC3E15838205B6FA05D5CD5 /* radical-054.jpg */; };
 		2E28B859834F5213B2C1A02D /* DecomposeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8FB1C00964A43B4B750BAF0 /* DecomposeView.swift */; };
+		2E44D471F4CBA77740477064 /* radical-192.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4C6021ADBDE3C7EC2253ADCF /* radical-192.jpg */; };
+		2F3EF9C714070D0BAACBEEA8 /* radical-066.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 61DD703DA8FD178FEC8E26A4 /* radical-066.jpg */; };
+		2F892954323DA40EAB983D42 /* radical-112.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B44B34CCFD748EE0FECAA44D /* radical-112.jpg */; };
+		3098E30289DC5AC93229FC43 /* radical-179.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 63BA76FAEBCDBD1C77ACB8FB /* radical-179.jpg */; };
+		318942D4AD72FEEEA0D7C948 /* radical-035.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 310B6929C4537091C8C6E21B /* radical-035.jpg */; };
 		3282660E3FD8DD74C8F6CB04 /* LabelLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AB8F3FE0F9CF7208127E4D0 /* LabelLayout.swift */; };
+		328C0FD7A48A9F6C429B131A /* radical-032.jpg in Resources */ = {isa = PBXBuildFile; fileRef = AE8B4CE1B741FD9BFC699C2B /* radical-032.jpg */; };
+		355B7E528CF8F491FEFD75FE /* radical-079.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E9B3DA5DFD6219CC85A69C08 /* radical-079.jpg */; };
+		35EFB8FDF8361DA6154607D6 /* radical-067.jpg in Resources */ = {isa = PBXBuildFile; fileRef = EBC69F9C055D1FE20A35590B /* radical-067.jpg */; };
+		3658F02CFAC64F8B62E46FE4 /* radical-135.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B90A04BFFEEC05EBAB69CA87 /* radical-135.jpg */; };
+		36ED2403BA980E1A8D8863A2 /* radical-038.jpg in Resources */ = {isa = PBXBuildFile; fileRef = C6EAF9B65A48D12765FAFD72 /* radical-038.jpg */; };
+		3817096A29AB0B8562833DF3 /* radical-092.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 01E86B4A70BB1148856632A5 /* radical-092.jpg */; };
+		38B15E857E02720851AC49EB /* radical-208.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 0A01D8A553C44E81C562FD30 /* radical-208.jpg */; };
 		38C3D216CC2DF5020A4F8C61 /* StoreScreenshots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47C4D9AD64BA294E98C9B73A /* StoreScreenshots.swift */; };
+		3A2A71E2B157F9A118ECAA25 /* radical-210.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B96D761E83D418DD7D169DC3 /* radical-210.jpg */; };
+		3A63EF94E35F60BF713D3970 /* radical-150.jpg in Resources */ = {isa = PBXBuildFile; fileRef = EA99ADA22BA5229DA6B523AF /* radical-150.jpg */; };
+		3C87F5FF503AC3A5EA31BAA5 /* radical-097.jpg in Resources */ = {isa = PBXBuildFile; fileRef = DBAB9925A5640E2BA3CCA639 /* radical-097.jpg */; };
+		3D3E0DF39276E35192DF47F1 /* radical-203.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 1398F00F26B4AFD30182074E /* radical-203.jpg */; };
+		3F664C0DF6C2092BE3CFC4E8 /* radical-143.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 904F7CE6B57B3A10370EE488 /* radical-143.jpg */; };
+		4026F2F441A6C7975AA4BE49 /* radical-157.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CF92FF7EB197922505BA5629 /* radical-157.jpg */; };
+		41D9EC638BE3763C40BBEF20 /* radical-087.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 3AE47F783DBD43800F2B07BE /* radical-087.jpg */; };
 		424609020343C59AAD253D64 /* CameraLabelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89EBB2FCAA8732CF528C2ABF /* CameraLabelTests.swift */; };
+		424A7D1468FDD5A1223476B0 /* radical-196.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A6168FC0AEA756023CF44133 /* radical-196.jpg */; };
 		432E91DA868063900FF1485E /* chars.tsv in Resources */ = {isa = PBXBuildFile; fileRef = 76A25983E7557895D9030516 /* chars.tsv */; };
+		434F1B6AB2D0816828A67E7A /* radical-102.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 85D2828432CD1F1DF88B2637 /* radical-102.jpg */; };
+		463498F1DEEE56A3AC0797AE /* radical-141.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 7E7DE804165897A5B9B821AF /* radical-141.jpg */; };
+		47259886121165650D7E7C31 /* radical-075.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 2DBECACE47360043AFF897F3 /* radical-075.jpg */; };
+		477C3A9F62AE8DF4BAB1EB7F /* radical-126.jpg in Resources */ = {isa = PBXBuildFile; fileRef = FAEB5B586CF41D4E387FB679 /* radical-126.jpg */; };
+		479CC04AAF93C6ECD3C2FCAD /* radical-131.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 416B852AAB10E8CF75E0215E /* radical-131.jpg */; };
+		48F4213B82298A0E9B22C6C7 /* radical-172.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B43C899717DE4B3FB7A0E8D7 /* radical-172.jpg */; };
+		49BEA2FDE2F3ADB58E41E7DE /* radical-107.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F7A0D7570EA4B3F4BC5C74D0 /* radical-107.jpg */; };
+		4A1D05399337E43F07E0EA56 /* radical-053.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 969914BE417FB6E5FE48392F /* radical-053.jpg */; };
+		4A7325AC45F701D423459EFC /* radical-071.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 361CB760A620D76902DB44FA /* radical-071.jpg */; };
+		4EFF1D1610E677C11673DBDA /* radical-205.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4FEFF3FED682A4361BFBD84D /* radical-205.jpg */; };
+		5020D82AF7A1C2A7200FB0BD /* radical-028.jpg in Resources */ = {isa = PBXBuildFile; fileRef = FB28DAB580CA90CF729C9AE8 /* radical-028.jpg */; };
+		51693B0EB64EA20E87F55DCD /* radical-124.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 9E76C426ADA1B8E4532BFBFD /* radical-124.jpg */; };
+		54B3C72B4F74F0688933541D /* radical-016.jpg in Resources */ = {isa = PBXBuildFile; fileRef = C8078A82C776D91241F4C9FA /* radical-016.jpg */; };
+		558FAFF1AC5C63D014F1F3B3 /* radical-155.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A2AA85FA09996F5BC0175552 /* radical-155.jpg */; };
 		5594A55DA3687F20FBF42F11 /* DecomposerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFA025225A589FB213BA77F0 /* DecomposerTests.swift */; };
 		58CF6EDFC5C99B65594AF0A8 /* PictureDrill.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55C7BE8C1C634EAB8ECCC548 /* PictureDrill.swift */; };
 		59183A77774FDBBF14F4632A /* CameraModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA5CC860FBB0E49A4E75B4DC /* CameraModel.swift */; };
+		5966E8F0D9BEDC0284390D17 /* radical-122.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 51F25E5873FD3AA761DB6E71 /* radical-122.jpg */; };
 		5AAAC4CF580A9DF6B6B1934E /* ZhuyinKeypad.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99D19F5EC6BE0B071C2F630D /* ZhuyinKeypad.swift */; };
 		5B36E33E164FFCAE932534AB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A775D7605806B2C17F71B985 /* ContentView.swift */; };
+		5B4B8A9F7282D190D38185A1 /* radical-082.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 5BF0D80C9FA7A53EFE745DC9 /* radical-082.jpg */; };
+		5BB3E18ADC4E762EE17274F4 /* radical-117.jpg in Resources */ = {isa = PBXBuildFile; fileRef = D30C8396E54CC9F8AA695870 /* radical-117.jpg */; };
+		5CBED6E2E7F83AB13768C566 /* radical-094.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 52F97B82447240BE40A25FE1 /* radical-094.jpg */; };
+		5DE312B58F13DDD794BEF820 /* radical-052.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 0A12FA9293DB906C346E1350 /* radical-052.jpg */; };
+		5E08885D4ABDAC17BE00D930 /* radical-098.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CF7DEBD9F3EA3352B833135A /* radical-098.jpg */; };
+		6001AC1788E5DBDD56AE9FD1 /* radical-190.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 7EB3582821F5C1DF1337AC10 /* radical-190.jpg */; };
 		608E5EF32C8CC969D79E04DE /* DETRResnet50SemanticSegmentationF16P8.mlpackage in Sources */ = {isa = PBXBuildFile; fileRef = 7884BADAE0A57FC89937D563 /* DETRResnet50SemanticSegmentationF16P8.mlpackage */; };
+		612A196ABC20A8067A42B5A1 /* radical-207.jpg in Resources */ = {isa = PBXBuildFile; fileRef = FB8C8A381696EF95BCBB1B96 /* radical-207.jpg */; };
+		615F6D161E9AA32710DF358A /* radical-201.jpg in Resources */ = {isa = PBXBuildFile; fileRef = C9F5CAF139456E102C97DBAF /* radical-201.jpg */; };
+		6443586B8A498CAF7477D2C4 /* radical-206.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E9504E23D0753AF9539C0FA9 /* radical-206.jpg */; };
+		64A5E298D459D4437982A79C /* radical-013.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 64E712516679D27D3F8714BC /* radical-013.jpg */; };
+		64BB00590E5401657C8157BC /* radical-177.jpg in Resources */ = {isa = PBXBuildFile; fileRef = DD1BA48A794D11D79C055390 /* radical-177.jpg */; };
 		653E6449B0331335C40F90BB /* CameraUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B3F24424D83D19C4061D899 /* CameraUITests.swift */; };
+		659DA0DF5102C9FE3C0E4E2E /* radical-037.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 1A4163ADDEEE4F8821CE97A2 /* radical-037.jpg */; };
+		660CF821EE9C85E74077B8FA /* radical-050.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 764E7E30B3B2EB0C5390AAC2 /* radical-050.jpg */; };
 		662B6BB8DF5F5B216C66A53F /* Segmentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = E23D8FECE4A1C62994706496 /* Segmentation.swift */; };
+		683EBF114CCD7AE8E7C4F96D /* radical-108.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 7BB80494A5CEAE7BA0EE5CC9 /* radical-108.jpg */; };
+		68CED31331EACA1A085EA013 /* radical-106.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 9B6298DBE5B025DE4287F731 /* radical-106.jpg */; };
+		6986B87CF0CE023835713D45 /* radical-006.jpg in Resources */ = {isa = PBXBuildFile; fileRef = FF81ADFDF03BB5C6D4476729 /* radical-006.jpg */; };
+		6B39FCD8BCA1F4E6D8B81EA3 /* radical-134.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CBF2C98214ED7B89FCB0C3BA /* radical-134.jpg */; };
 		6DA2B2C9A8AFFC1E9F1F5E95 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7FF242B2B7FE18BF374EF37 /* SettingsView.swift */; };
+		6E7A919A38A6B69337B94673 /* radical-119.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 45DCC9FEB6E79F4024073696 /* radical-119.jpg */; };
+		6E8885FE983BC738C95A4DA7 /* radical-171.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 06470D4052EBD75BDB065898 /* radical-171.jpg */; };
+		6EE762F176EE3DF77E50DA34 /* radical-144.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 7A81822BEBF0773836719C7F /* radical-144.jpg */; };
+		6EFED297A223B4B6A7408F7F /* radical-022.jpg in Resources */ = {isa = PBXBuildFile; fileRef = D08277508989A62DD1B46A1D /* radical-022.jpg */; };
+		6FE74D054D23C6DFAB24DDFA /* radical-047.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 5FF22152D27BA0B7DF4E01F8 /* radical-047.jpg */; };
+		715C5B368852549CE994F942 /* radical-020.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 1755445C5D4AE94BDC6AAEF5 /* radical-020.jpg */; };
+		727633DE38EEF854BA2D278A /* radical-173.jpg in Resources */ = {isa = PBXBuildFile; fileRef = C260BDE44E9241192CE6BAC1 /* radical-173.jpg */; };
+		72AB15497A3948F9D8B24934 /* radical-074.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4B24FFEB5CCF2416C3B579F1 /* radical-074.jpg */; };
+		7931E6A68C37EF0EFEADF3E8 /* radical-045.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 655259645D6960C97E10A099 /* radical-045.jpg */; };
 		7B73EB13F1392EEA021F3751 /* HandwritingRecognizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8279F434906D815FEEB2DAE5 /* HandwritingRecognizer.swift */; };
+		7CE19B1799D181AF657CF37D /* radical-209.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4C0FD8AB3471460FEB404AC9 /* radical-209.jpg */; };
+		7CE61CBDDFAA9C8155FEC493 /* radical-001.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 6E4E578B6BA57F7B0A47E8FD /* radical-001.jpg */; };
+		7E5BA2743239362CF0FE2033 /* radical-152.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 399B946E479FD8819F8063DC /* radical-152.jpg */; };
+		7E6596828061E092DD22BDF6 /* radical-163.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8F1FB7B9386CA577D15CBF5A /* radical-163.jpg */; };
+		7F9A6C92104C846CB3EE55A5 /* radical-027.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 637824D7E4D2C9120DE077A9 /* radical-027.jpg */; };
+		800AF41BAD7C62906A5D3CEC /* radical-193.jpg in Resources */ = {isa = PBXBuildFile; fileRef = BD77BC2F1B932A2C13B947D6 /* radical-193.jpg */; };
+		8582A7F0174481F4CCA640CB /* radical-083.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 48875C13372F1A7CC1ABC5A6 /* radical-083.jpg */; };
+		8708AC3B67AEB01ADD56A04E /* radical-069.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 220A80170688ECFC35CCB962 /* radical-069.jpg */; };
+		89D599FFAC7A5CA82801B1AB /* radical-167.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 437DDA94E644C8D7B6981A4F /* radical-167.jpg */; };
+		8B41ADF5369E3C249EBC7B40 /* radical-039.jpg in Resources */ = {isa = PBXBuildFile; fileRef = C42B8BF8B408BAE09E058D2B /* radical-039.jpg */; };
 		8B84A6C86E10508BC584D07E /* CameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2795C2A4D08CD14A9EB8284E /* CameraView.swift */; };
+		8BC20B26988D4883172E07B4 /* radical-044.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8867B3AF067ED1AFDFF0FB2C /* radical-044.jpg */; };
+		8D422CD8AD917276A2F1EBB2 /* radical-110.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 633D0C1F49E5E77C4435287E /* radical-110.jpg */; };
+		8F146EB337982147753D8BEE /* radical-068.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 22A60D34C8F0992B69E01696 /* radical-068.jpg */; };
+		914383A47F32B54937A40B31 /* radical-114.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A889030B6A4BE0C1E2B678AA /* radical-114.jpg */; };
+		932AD36F48EBAAC950066202 /* radical-178.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F1741B12430ECA1670709EE6 /* radical-178.jpg */; };
+		958E5E53B89A7C1781F5DD30 /* radical-061.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 6FF879CD3B820A49B549A8C7 /* radical-061.jpg */; };
+		96157BB336032EB0A24007C7 /* radical-077.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 6F3B5EE9D028006E4F47B80F /* radical-077.jpg */; };
+		975F41AAE8673B01C1C1F7AD /* radical-005.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8FE3C5CF6ACDA45FF5801A49 /* radical-005.jpg */; };
+		97A083453248E3302E87513C /* radical-111.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 86DD2E451CB14D87AF76D967 /* radical-111.jpg */; };
+		97A0A25ED47A802FC2C5EA51 /* radical-031.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A961CF68C25EF65A779B65DB /* radical-031.jpg */; };
+		99853E364FE1B5DAA0DC0F1B /* radical-056.jpg in Resources */ = {isa = PBXBuildFile; fileRef = C08049A9FBD3AF5799AF46C4 /* radical-056.jpg */; };
 		9A65690C03E64170C1620FFB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9E867464D5562905D4C43040 /* Assets.xcassets */; };
+		9A9B56E8BCE2A3A6EC620F40 /* radical-139.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 7B73C4AC36DED6FE0236700A /* radical-139.jpg */; };
+		9B117E9D16CF82FC04072EE2 /* radical-059.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 01C7DE994BF731B471B09661 /* radical-059.jpg */; };
+		9B64E49766C6185E608144B7 /* radical-202.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A1489D1BAC221315D8B061CB /* radical-202.jpg */; };
+		9D12921684570EEA0EAFEAB6 /* radical-012.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 88BD3C86712ABC0D08E8C0CC /* radical-012.jpg */; };
 		9E1DE39F18349030EC03B599 /* Radical.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA55E008903DE26B15A1FC6E /* Radical.swift */; };
+		9E7F986DB94355E5246A4D23 /* radical-146.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 000990631C37A6D8B58DEE1B /* radical-146.jpg */; };
+		9F9446A88E41382D0AF7A81B /* radical-161.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 63AAC6C72738F69074CB6085 /* radical-161.jpg */; };
 		9FC14FAA03B21883D7DAFCBC /* camera-labels.tsv in Resources */ = {isa = PBXBuildFile; fileRef = 370ACA07F2D6851245FEB4EC /* camera-labels.tsv */; };
+		9FE28AEB33398E4E16773FD9 /* radical-154.jpg in Resources */ = {isa = PBXBuildFile; fileRef = AF17F5984B46BF3CABCA9568 /* radical-154.jpg */; };
+		A02577DB57C3118CE7F56DAB /* radical-042.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 9CE3B284D8F18A3B8B129D45 /* radical-042.jpg */; };
+		A03B050BC5E8609CD7959FDE /* radical-142.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B69F5C84A286678661733EF1 /* radical-142.jpg */; };
+		A1DFD90CE0087323FE307C53 /* radical-063.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 008D1987B8DDF7D6624588A2 /* radical-063.jpg */; };
+		A232BA371043B98389A7FFDA /* radical-186.jpg in Resources */ = {isa = PBXBuildFile; fileRef = C7421B7C5E7A2124D96F1201 /* radical-186.jpg */; };
+		A23EEEEB7409D1C1CBAA25DE /* radical-101.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 2AB09424302BCA4A166CF5A0 /* radical-101.jpg */; };
+		A2D305029B81151B170EEB86 /* radical-078.jpg in Resources */ = {isa = PBXBuildFile; fileRef = FD2DA8B95EE2C82FEF70BE7C /* radical-078.jpg */; };
+		A44BDFEDD93BEBDA3E12C289 /* radical-073.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 76388A78203DC9E3BDF71895 /* radical-073.jpg */; };
+		A4CC77399444B23E08D88A8D /* radical-008.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B762F4EBB78C9A3AC7212C2E /* radical-008.jpg */; };
+		A51B4806B4678948476144AB /* radical-174.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 28888A0009B44CC7D3BE52AA /* radical-174.jpg */; };
+		A66F7A63312FB5A32708FC6E /* radical-198.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CA7114634903917A22013242 /* radical-198.jpg */; };
+		A9243738D92F98160630863A /* radical-113.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 21A609A654A7817740CF6875 /* radical-113.jpg */; };
 		A9915A7C20D74658E9D6F35B /* PracticeSessionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 403D9EB44168B1B5A95A0AA5 /* PracticeSessionTests.swift */; };
+		AAD5D0C15F5605AFE71C5EC0 /* radical-128.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E30EF49D5B2A112E4F60592B /* radical-128.jpg */; };
 		AC1D05A6447938982168E1B5 /* Pinyin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5629465CB72FCB8413842D6D /* Pinyin.swift */; };
+		ACE26B4874E8C62E7ABB1CC7 /* radical-095.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F5947CE17E4EDFFBF3D1ECA9 /* radical-095.jpg */; };
+		AEF5E87D380064A09C78A29E /* radical-103.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B1A5ED9615AE553748996959 /* radical-103.jpg */; };
+		B0B3B8E5435CA71E31B11AD8 /* radical-060.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 36B8B281EFD537546647A7D5 /* radical-060.jpg */; };
+		B0F058388BAFB5F57DB66F73 /* radical-151.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 0920215FC252FC286AEFCEF4 /* radical-151.jpg */; };
+		B24C72B40B0261C13F3BA13F /* radical-041.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CE378F82B7D49215F2323239 /* radical-041.jpg */; };
+		B251BCE123CE73CB46C27F52 /* radical-115.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 185E76218344646C14849208 /* radical-115.jpg */; };
+		B27D3E7AB635F72B5C2934DA /* radical-043.jpg in Resources */ = {isa = PBXBuildFile; fileRef = D3F0160F9B6AB2AC6FC83701 /* radical-043.jpg */; };
+		B33E2D41AD9489D5B39F13A3 /* radical-064.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 70C1547F7951A420113F60E4 /* radical-064.jpg */; };
+		B3BC1A156C274295BBA7C558 /* radical-021.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E20077648AD2EB0FB294BFC1 /* radical-021.jpg */; };
+		B44E04361978C0BFB6F9B095 /* radical-057.jpg in Resources */ = {isa = PBXBuildFile; fileRef = C7383A82F22EBDA23004D617 /* radical-057.jpg */; };
+		B50009E7D3D60F500818D664 /* radical-180.jpg in Resources */ = {isa = PBXBuildFile; fileRef = D0884E33D1B855FF6EF9A95F /* radical-180.jpg */; };
+		B52DA737AE6B22CE32FAFB9D /* radical-200.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 0A535446B652B698526FC2AF /* radical-200.jpg */; };
+		B5A4BD5E990B8EED84620990 /* radical-147.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 502D6D0B656E5EAD81B1298D /* radical-147.jpg */; };
 		B87D2830192727F46E91B0E1 /* PracticeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DBDDE141398F5B369EA3998 /* PracticeView.swift */; };
+		BB861FF4BDB3B46436588016 /* radical-049.jpg in Resources */ = {isa = PBXBuildFile; fileRef = C97F4161F36E9C33F824DB7F /* radical-049.jpg */; };
 		BC2A9F5444F38F8A7A6FF0F0 /* CameraLabels.swift in Sources */ = {isa = PBXBuildFile; fileRef = AADE11FB760E6955B67CBFB7 /* CameraLabels.swift */; };
+		BCCF83FF25B2AD6DA65FA3ED /* radical-055.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 789F0A5CC6846C9C185D3717 /* radical-055.jpg */; };
+		BDD949CAA466A3876B109540 /* radical-096.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 80E0DF664657FBDE6E430B25 /* radical-096.jpg */; };
+		BE31AE82A9B22CECE9376D79 /* radical-116.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E2F13F7831DE9BE09441D876 /* radical-116.jpg */; };
+		BF555B8A7D03F675C6503D8A /* radical-212.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 76DD8FA1906859C90CF92485 /* radical-212.jpg */; };
+		C0AFDD68FB3E73703DD98377 /* radical-004.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 63DA1B3D59AE7E39FAC400EE /* radical-004.jpg */; };
+		C23A3726AAD3FA4568786E19 /* radical-023.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F510E7F3A1D911BA110469CB /* radical-023.jpg */; };
 		C3EE4E43EA59FE446A6086A8 /* PracticeSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2651BDD04915DE26627181 /* PracticeSession.swift */; };
+		C40A4919B2A9623713F9E1C0 /* radical-081.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8D39AA5878F2377973E9AAA5 /* radical-081.jpg */; };
+		C63B5F1A10AB2B494C59FA55 /* radical-188.jpg in Resources */ = {isa = PBXBuildFile; fileRef = D4D7F233AD8ACCB89521642F /* radical-188.jpg */; };
 		C669D1C08E51845F8FA4441C /* radicals.json in Resources */ = {isa = PBXBuildFile; fileRef = 5DE25173BBE93526FD7629AF /* radicals.json */; };
+		C6A4CF1C877D8B76E697F94F /* radical-137.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 5E0B541434882A161A45DD64 /* radical-137.jpg */; };
+		C7012B9EF6C590F9C89BC218 /* radical-025.jpg in Resources */ = {isa = PBXBuildFile; fileRef = FB41EBA604EA89BD862A12C3 /* radical-025.jpg */; };
+		C76AE5DB38B146200BF7AE0D /* radical-158.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4982FEA5CF37428CB94E77FF /* radical-158.jpg */; };
+		C84637B6E6E7D79793D8AB82 /* radical-140.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 685F05A5969638044EE07F7E /* radical-140.jpg */; };
+		C95B011EA4E4EC0BC000109D /* radical-010.jpg in Resources */ = {isa = PBXBuildFile; fileRef = ECC049B0EA112C15A0F03D64 /* radical-010.jpg */; };
+		C9FB2ABC7ABE45B17AE199A2 /* radical-088.jpg in Resources */ = {isa = PBXBuildFile; fileRef = DFA44CB5486DACAC8CDC4204 /* radical-088.jpg */; };
+		CA350A96CB48A1DEB5A200D4 /* radical-033.jpg in Resources */ = {isa = PBXBuildFile; fileRef = FF4A01232052D97AB1DE8A1B /* radical-033.jpg */; };
+		CA8C2F224587D2DEEA2C75A5 /* radical-133.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 61CF940E0101C0C2EA5BC693 /* radical-133.jpg */; };
+		CAECEC4263CE5C8D26391EB6 /* radical-030.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E4D77D906D0B0B39C4CD5241 /* radical-030.jpg */; };
+		CAFC4F6725A3A35351F74525 /* radical-024.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 615D9FF3169FB275014CC8CC /* radical-024.jpg */; };
+		CB9D18DD099366362C5196C4 /* radical-109.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 310921109E09A1F56392BD20 /* radical-109.jpg */; };
+		CD18AAC8C4683C2B37AC9AE8 /* radical-046.jpg in Resources */ = {isa = PBXBuildFile; fileRef = ECF4540E40B4495CBA7C387D /* radical-046.jpg */; };
+		CDE181FE49B963189A91CC3E /* radical-130.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 104E11FB33FB29D26D40EB54 /* radical-130.jpg */; };
+		CE4235396F684080A2258C6D /* radical-118.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 1287A71CD11C65B9D75F5666 /* radical-118.jpg */; };
+		D0CE7327AC88B2228588768D /* radical-195.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 7FF6521C99FCF56D195F1742 /* radical-195.jpg */; };
+		D1B1B87648F627EEADA39D43 /* radical-002.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 29D242729F482F8129D353BA /* radical-002.jpg */; };
 		D39CDD2F0316F18EEBC6DDAF /* shapes.tsv in Resources */ = {isa = PBXBuildFile; fileRef = C571039FB2BF1A681F5B3632 /* shapes.tsv */; };
+		D4100A59252C27578D2FC482 /* radical-169.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 9EEECF14D7991D9037E8FF23 /* radical-169.jpg */; };
+		D620AE128CBEDE8CE294A418 /* radical-015.jpg in Resources */ = {isa = PBXBuildFile; fileRef = DC8C59D78B34197D63988E44 /* radical-015.jpg */; };
+		D844F524454C6E0DA9FB7C71 /* radical-018.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 41FFECF213D68035E184FB95 /* radical-018.jpg */; };
+		D8FF1978F64911B37E736BA7 /* radical-129.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 3130FF72E20A73A559FB1271 /* radical-129.jpg */; };
+		D91D2F248D3C814855378B73 /* radical-120.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 1D69C36B7F6FAC39D0FA82D2 /* radical-120.jpg */; };
 		DA119AF3458D486080B8D0BB /* InkCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A49D59656E06906FB1C783D /* InkCanvas.swift */; };
+		DB4641152ED81D1F25B9284B /* radical-017.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 16F008ED5239A8A4D8BF398D /* radical-017.jpg */; };
+		DD78B24AA3335A6C1E16B693 /* radical-036.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8A2895A5D8F45F76D9B681E1 /* radical-036.jpg */; };
 		E155FD4EEEE63C4B5D4E8D6A /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 237399804B767686C3948739 /* AppRouter.swift */; };
 		E1641AF7D152926EDC8CE1F8 /* GlyphMatcherTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52C21822D34D9F2AB0343057 /* GlyphMatcherTests.swift */; };
+		E1698CAF6CE89EC358AA8912 /* radical-183.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 36E62B1A853F45D91FA07CCF /* radical-183.jpg */; };
+		E213768D2D10E12029070EEE /* radical-099.jpg in Resources */ = {isa = PBXBuildFile; fileRef = D967A4F26720895C27EAABE7 /* radical-099.jpg */; };
+		E293CC7254657378C4A788B5 /* radical-165.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A194E38895D242A89A1A54A3 /* radical-165.jpg */; };
+		E2DE50771D2CECA9B61AF390 /* radical-153.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CC2E5EC7A80471D59D2E159A /* radical-153.jpg */; };
+		E3739FB91310BA45DA0F2245 /* radical-104.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 25B6CB5E2954EF640F184B5E /* radical-104.jpg */; };
+		E49938D8CC798653FB0C33BC /* radical-184.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 2904A2220FDA8ECEC51DFD09 /* radical-184.jpg */; };
 		E549E8021E3AF285370B13EF /* PicturesUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF07635E40A8B0670192DE9D /* PicturesUITests.swift */; };
+		E6E5702B556219B30A1AB89F /* radical-162.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CF52672EFF2F2F5DC4BDEE09 /* radical-162.jpg */; };
 		EC9E50E216C87AD1C04B1919 /* PinyinTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 260472DD3C578BB9ADF4C8F0 /* PinyinTests.swift */; };
+		ECA427A3823B620ED7951525 /* radical-138.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F3FA32CBCAA5089E3FE434B0 /* radical-138.jpg */; };
+		ECD07B1B9EA4F049A26C063F /* radical-194.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 5ECE5F4120E0A4A46D2407D3 /* radical-194.jpg */; };
+		EDEE43DF5BA815EAFA8597A4 /* radical-014.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F6B6E14A3B2DA247FD5854CE /* radical-014.jpg */; };
 		EE32A6FD1A33B0E7664B1416 /* GlyphMatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1ABF3C9180A10BD965B0609 /* GlyphMatcher.swift */; };
+		EE5E48F98495F229237AAFB3 /* radical-189.jpg in Resources */ = {isa = PBXBuildFile; fileRef = AA5759F4901D664691F4CA5E /* radical-189.jpg */; };
+		EE9BB791DF714D0EDFD16670 /* radical-072.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 1E36AD90111212D325879C6D /* radical-072.jpg */; };
+		EEDEB1F2F5B8F8E7426E1B41 /* radical-187.jpg in Resources */ = {isa = PBXBuildFile; fileRef = D9C49E7B07FBEE600E548DAA /* radical-187.jpg */; };
+		F003290EC1789C23E3E15CA4 /* radical-159.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E8DF0070FA93D9A9A3BF5220 /* radical-159.jpg */; };
+		F0558278F765778923C998F0 /* radical-034.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 875C7A46EAD5A9FC1865613F /* radical-034.jpg */; };
+		F0AEF959B5A4EAAE0DEA3CB4 /* radical-011.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4EA0C8D169369BB939AE73A2 /* radical-011.jpg */; };
+		F1971493FB0600A995089048 /* radical-156.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 2860DC8EA250990C25D83791 /* radical-156.jpg */; };
+		F1E376A46FB4D351A39F3C50 /* radical-175.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 7BA7257F1C636C28FED28193 /* radical-175.jpg */; };
+		F205562163698F223261CEF1 /* radical-009.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A1AD09CEC28BD00AD869F7D8 /* radical-009.jpg */; };
+		F37077E8852B21E2E91E21B0 /* radical-007.jpg in Resources */ = {isa = PBXBuildFile; fileRef = D1C937310D6DE7C327323219 /* radical-007.jpg */; };
+		F4101FE65CA8BB0496389286 /* radical-176.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A9B7C70D8F9862047776501A /* radical-176.jpg */; };
+		F45E97402E627283C5792714 /* radical-166.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 7AD73261EEA7BF4245D24E85 /* radical-166.jpg */; };
+		F5FF18E292CD0FFFC6586DFF /* radical-132.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 38513F25CAD149175ACF2804 /* radical-132.jpg */; };
+		F7F79E5F814AED21FDCE99D0 /* radical-123.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 9147E8BCE05C43A565D646A9 /* radical-123.jpg */; };
+		F9C5815357B4815DB1CB4BFA /* radical-080.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 392E9BD92561873635872CA4 /* radical-080.jpg */; };
+		FAE727F1042B980E39AE224B /* radical-026.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 028157A53D0231D8A84F955A /* radical-026.jpg */; };
+		FFAE8FCFCF501F0B3A28F84A /* radical-040.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 68947601AAEC1295487A8D1C /* radical-040.jpg */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -71,52 +285,266 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		000990631C37A6D8B58DEE1B /* radical-146.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-146.jpg"; sourceTree = "<group>"; };
+		008D1987B8DDF7D6624588A2 /* radical-063.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-063.jpg"; sourceTree = "<group>"; };
+		01C7DE994BF731B471B09661 /* radical-059.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-059.jpg"; sourceTree = "<group>"; };
+		01E86B4A70BB1148856632A5 /* radical-092.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-092.jpg"; sourceTree = "<group>"; };
+		028157A53D0231D8A84F955A /* radical-026.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-026.jpg"; sourceTree = "<group>"; };
+		03361A618BDE9EF6F755BFFE /* radical-127.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-127.jpg"; sourceTree = "<group>"; };
+		0503A4E34A3B1CA51E3A4A51 /* radical-149.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-149.jpg"; sourceTree = "<group>"; };
+		06470D4052EBD75BDB065898 /* radical-171.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-171.jpg"; sourceTree = "<group>"; };
+		082511139E59CDB277F8BA9B /* radical-185.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-185.jpg"; sourceTree = "<group>"; };
+		0920215FC252FC286AEFCEF4 /* radical-151.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-151.jpg"; sourceTree = "<group>"; };
+		0A01D8A553C44E81C562FD30 /* radical-208.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-208.jpg"; sourceTree = "<group>"; };
+		0A12FA9293DB906C346E1350 /* radical-052.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-052.jpg"; sourceTree = "<group>"; };
+		0A535446B652B698526FC2AF /* radical-200.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-200.jpg"; sourceTree = "<group>"; };
+		0E7AC8D73895685E0D8AADBA /* radical-214.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-214.jpg"; sourceTree = "<group>"; };
+		0E8D7AFD67C31FE87523741F /* radical-029.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-029.jpg"; sourceTree = "<group>"; };
+		102CEA82347D3E339DF23439 /* radical-199.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-199.jpg"; sourceTree = "<group>"; };
+		104E11FB33FB29D26D40EB54 /* radical-130.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-130.jpg"; sourceTree = "<group>"; };
+		107CE0F5FAD709C347052F66 /* radical-051.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-051.jpg"; sourceTree = "<group>"; };
+		1287A71CD11C65B9D75F5666 /* radical-118.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-118.jpg"; sourceTree = "<group>"; };
+		1398F00F26B4AFD30182074E /* radical-203.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-203.jpg"; sourceTree = "<group>"; };
+		14B5454A59A033676F34307A /* radical-197.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-197.jpg"; sourceTree = "<group>"; };
 		14C86D50562EE67AE91150F4 /* decomp.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = decomp.txt; sourceTree = "<group>"; };
+		153269549D4565DBE340D194 /* radical-093.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-093.jpg"; sourceTree = "<group>"; };
+		16F008ED5239A8A4D8BF398D /* radical-017.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-017.jpg"; sourceTree = "<group>"; };
+		1755445C5D4AE94BDC6AAEF5 /* radical-020.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-020.jpg"; sourceTree = "<group>"; };
+		18227A0BF9F82E125D6A7888 /* radical-084.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-084.jpg"; sourceTree = "<group>"; };
+		185E76218344646C14849208 /* radical-115.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-115.jpg"; sourceTree = "<group>"; };
 		1A2651BDD04915DE26627181 /* PracticeSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeSession.swift; sourceTree = "<group>"; };
+		1A4163ADDEEE4F8821CE97A2 /* radical-037.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-037.jpg"; sourceTree = "<group>"; };
 		1AB8F3FE0F9CF7208127E4D0 /* LabelLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabelLayout.swift; sourceTree = "<group>"; };
+		1BD54AAD26B3B7456F87E88C /* radical-048.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-048.jpg"; sourceTree = "<group>"; };
+		1D69C36B7F6FAC39D0FA82D2 /* radical-120.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-120.jpg"; sourceTree = "<group>"; };
+		1E36AD90111212D325879C6D /* radical-072.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-072.jpg"; sourceTree = "<group>"; };
+		21A609A654A7817740CF6875 /* radical-113.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-113.jpg"; sourceTree = "<group>"; };
+		220A80170688ECFC35CCB962 /* radical-069.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-069.jpg"; sourceTree = "<group>"; };
+		22A60D34C8F0992B69E01696 /* radical-068.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-068.jpg"; sourceTree = "<group>"; };
 		230CB623115266C149E4CD55 /* CaptureEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureEngine.swift; sourceTree = "<group>"; };
 		237399804B767686C3948739 /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		25B6CB5E2954EF640F184B5E /* radical-104.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-104.jpg"; sourceTree = "<group>"; };
 		260472DD3C578BB9ADF4C8F0 /* PinyinTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PinyinTests.swift; sourceTree = "<group>"; };
 		2795C2A4D08CD14A9EB8284E /* CameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraView.swift; sourceTree = "<group>"; };
+		2860DC8EA250990C25D83791 /* radical-156.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-156.jpg"; sourceTree = "<group>"; };
+		28888A0009B44CC7D3BE52AA /* radical-174.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-174.jpg"; sourceTree = "<group>"; };
+		2904A2220FDA8ECEC51DFD09 /* radical-184.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-184.jpg"; sourceTree = "<group>"; };
+		29D242729F482F8129D353BA /* radical-002.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-002.jpg"; sourceTree = "<group>"; };
 		2A49D59656E06906FB1C783D /* InkCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InkCanvas.swift; sourceTree = "<group>"; };
+		2AB09424302BCA4A166CF5A0 /* radical-101.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-101.jpg"; sourceTree = "<group>"; };
+		2B62F253EF2037BE87BC9034 /* radical-213.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-213.jpg"; sourceTree = "<group>"; };
+		2DBECACE47360043AFF897F3 /* radical-075.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-075.jpg"; sourceTree = "<group>"; };
+		2FC3E15838205B6FA05D5CD5 /* radical-054.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-054.jpg"; sourceTree = "<group>"; };
+		310921109E09A1F56392BD20 /* radical-109.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-109.jpg"; sourceTree = "<group>"; };
+		310B6929C4537091C8C6E21B /* radical-035.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-035.jpg"; sourceTree = "<group>"; };
+		3130FF72E20A73A559FB1271 /* radical-129.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-129.jpg"; sourceTree = "<group>"; };
 		33C4EB25EF3D35FF6CC9B2C3 /* ReviewDemo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewDemo.swift; sourceTree = "<group>"; };
 		349D0E9356F55197F2B0330B /* FlashCharsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlashCharsApp.swift; sourceTree = "<group>"; };
+		361CB760A620D76902DB44FA /* radical-071.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-071.jpg"; sourceTree = "<group>"; };
+		36B8B281EFD537546647A7D5 /* radical-060.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-060.jpg"; sourceTree = "<group>"; };
+		36E62B1A853F45D91FA07CCF /* radical-183.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-183.jpg"; sourceTree = "<group>"; };
 		370ACA07F2D6851245FEB4EC /* camera-labels.tsv */ = {isa = PBXFileReference; path = "camera-labels.tsv"; sourceTree = "<group>"; };
+		38513F25CAD149175ACF2804 /* radical-132.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-132.jpg"; sourceTree = "<group>"; };
+		392E9BD92561873635872CA4 /* radical-080.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-080.jpg"; sourceTree = "<group>"; };
+		399B946E479FD8819F8063DC /* radical-152.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-152.jpg"; sourceTree = "<group>"; };
+		3AE47F783DBD43800F2B07BE /* radical-087.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-087.jpg"; sourceTree = "<group>"; };
 		403D9EB44168B1B5A95A0AA5 /* PracticeSessionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeSessionTests.swift; sourceTree = "<group>"; };
+		416B852AAB10E8CF75E0215E /* radical-131.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-131.jpg"; sourceTree = "<group>"; };
+		41FFECF213D68035E184FB95 /* radical-018.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-018.jpg"; sourceTree = "<group>"; };
+		437DDA94E644C8D7B6981A4F /* radical-167.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-167.jpg"; sourceTree = "<group>"; };
+		456FFCEDC5F73856AEB40210 /* radical-136.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-136.jpg"; sourceTree = "<group>"; };
+		45DCC9FEB6E79F4024073696 /* radical-119.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-119.jpg"; sourceTree = "<group>"; };
+		4721C5C6A1B2A2A3E3074304 /* radical-211.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-211.jpg"; sourceTree = "<group>"; };
 		4733197613F70AD118A87428 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		47C4D9AD64BA294E98C9B73A /* StoreScreenshots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreScreenshots.swift; sourceTree = "<group>"; };
+		48875C13372F1A7CC1ABC5A6 /* radical-083.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-083.jpg"; sourceTree = "<group>"; };
+		4982FEA5CF37428CB94E77FF /* radical-158.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-158.jpg"; sourceTree = "<group>"; };
+		4B24FFEB5CCF2416C3B579F1 /* radical-074.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-074.jpg"; sourceTree = "<group>"; };
+		4C0FD8AB3471460FEB404AC9 /* radical-209.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-209.jpg"; sourceTree = "<group>"; };
+		4C6021ADBDE3C7EC2253ADCF /* radical-192.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-192.jpg"; sourceTree = "<group>"; };
+		4EA0C8D169369BB939AE73A2 /* radical-011.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-011.jpg"; sourceTree = "<group>"; };
+		4FEFF3FED682A4361BFBD84D /* radical-205.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-205.jpg"; sourceTree = "<group>"; };
+		502D6D0B656E5EAD81B1298D /* radical-147.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-147.jpg"; sourceTree = "<group>"; };
+		51F25E5873FD3AA761DB6E71 /* radical-122.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-122.jpg"; sourceTree = "<group>"; };
 		52C21822D34D9F2AB0343057 /* GlyphMatcherTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlyphMatcherTests.swift; sourceTree = "<group>"; };
+		52F97B82447240BE40A25FE1 /* radical-094.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-094.jpg"; sourceTree = "<group>"; };
 		55C7BE8C1C634EAB8ECCC548 /* PictureDrill.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PictureDrill.swift; sourceTree = "<group>"; };
 		5629465CB72FCB8413842D6D /* Pinyin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pinyin.swift; sourceTree = "<group>"; };
 		5982844C5EABEE1DDD1D3645 /* PictureDrillTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PictureDrillTests.swift; sourceTree = "<group>"; };
+		5B831EE1DBC642494A07F5C6 /* radical-058.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-058.jpg"; sourceTree = "<group>"; };
+		5BF0D80C9FA7A53EFE745DC9 /* radical-082.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-082.jpg"; sourceTree = "<group>"; };
 		5DE25173BBE93526FD7629AF /* radicals.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = radicals.json; sourceTree = "<group>"; };
+		5E0B541434882A161A45DD64 /* radical-137.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-137.jpg"; sourceTree = "<group>"; };
+		5ECE5F4120E0A4A46D2407D3 /* radical-194.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-194.jpg"; sourceTree = "<group>"; };
+		5FF22152D27BA0B7DF4E01F8 /* radical-047.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-047.jpg"; sourceTree = "<group>"; };
+		615D9FF3169FB275014CC8CC /* radical-024.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-024.jpg"; sourceTree = "<group>"; };
+		61CF940E0101C0C2EA5BC693 /* radical-133.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-133.jpg"; sourceTree = "<group>"; };
+		61DD703DA8FD178FEC8E26A4 /* radical-066.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-066.jpg"; sourceTree = "<group>"; };
 		6288A80071F78E1A05D94B75 /* FlashCharsUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = FlashCharsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		633D0C1F49E5E77C4435287E /* radical-110.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-110.jpg"; sourceTree = "<group>"; };
+		637824D7E4D2C9120DE077A9 /* radical-027.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-027.jpg"; sourceTree = "<group>"; };
+		63AAC6C72738F69074CB6085 /* radical-161.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-161.jpg"; sourceTree = "<group>"; };
+		63BA76FAEBCDBD1C77ACB8FB /* radical-179.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-179.jpg"; sourceTree = "<group>"; };
+		63DA1B3D59AE7E39FAC400EE /* radical-004.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-004.jpg"; sourceTree = "<group>"; };
+		64E712516679D27D3F8714BC /* radical-013.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-013.jpg"; sourceTree = "<group>"; };
+		655259645D6960C97E10A099 /* radical-045.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-045.jpg"; sourceTree = "<group>"; };
+		6822C90BC79E3733B3B17BBC /* radical-125.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-125.jpg"; sourceTree = "<group>"; };
+		685F05A5969638044EE07F7E /* radical-140.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-140.jpg"; sourceTree = "<group>"; };
+		68947601AAEC1295487A8D1C /* radical-040.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-040.jpg"; sourceTree = "<group>"; };
+		694FA9749AAC68E9BE0A8AFB /* radical-145.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-145.jpg"; sourceTree = "<group>"; };
+		6B22E031B10F092B7DD391B5 /* radical-105.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-105.jpg"; sourceTree = "<group>"; };
 		6B3F24424D83D19C4061D899 /* CameraUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraUITests.swift; sourceTree = "<group>"; };
+		6E4E578B6BA57F7B0A47E8FD /* radical-001.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-001.jpg"; sourceTree = "<group>"; };
+		6F3B5EE9D028006E4F47B80F /* radical-077.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-077.jpg"; sourceTree = "<group>"; };
+		6FF879CD3B820A49B549A8C7 /* radical-061.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-061.jpg"; sourceTree = "<group>"; };
+		70C1547F7951A420113F60E4 /* radical-064.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-064.jpg"; sourceTree = "<group>"; };
+		7310D874D2F7670B798CFF8E /* radical-019.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-019.jpg"; sourceTree = "<group>"; };
+		76388A78203DC9E3BDF71895 /* radical-073.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-073.jpg"; sourceTree = "<group>"; };
+		764E7E30B3B2EB0C5390AAC2 /* radical-050.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-050.jpg"; sourceTree = "<group>"; };
 		76A25983E7557895D9030516 /* chars.tsv */ = {isa = PBXFileReference; path = chars.tsv; sourceTree = "<group>"; };
+		76DD8FA1906859C90CF92485 /* radical-212.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-212.jpg"; sourceTree = "<group>"; };
 		7884BADAE0A57FC89937D563 /* DETRResnet50SemanticSegmentationF16P8.mlpackage */ = {isa = PBXFileReference; path = DETRResnet50SemanticSegmentationF16P8.mlpackage; sourceTree = "<group>"; };
+		789F0A5CC6846C9C185D3717 /* radical-055.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-055.jpg"; sourceTree = "<group>"; };
+		7A81822BEBF0773836719C7F /* radical-144.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-144.jpg"; sourceTree = "<group>"; };
+		7AD73261EEA7BF4245D24E85 /* radical-166.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-166.jpg"; sourceTree = "<group>"; };
+		7B73C4AC36DED6FE0236700A /* radical-139.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-139.jpg"; sourceTree = "<group>"; };
+		7BA7257F1C636C28FED28193 /* radical-175.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-175.jpg"; sourceTree = "<group>"; };
+		7BB80494A5CEAE7BA0EE5CC9 /* radical-108.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-108.jpg"; sourceTree = "<group>"; };
+		7E7DE804165897A5B9B821AF /* radical-141.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-141.jpg"; sourceTree = "<group>"; };
+		7EB3582821F5C1DF1337AC10 /* radical-190.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-190.jpg"; sourceTree = "<group>"; };
+		7FF6521C99FCF56D195F1742 /* radical-195.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-195.jpg"; sourceTree = "<group>"; };
+		80E0DF664657FBDE6E430B25 /* radical-096.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-096.jpg"; sourceTree = "<group>"; };
 		8279F434906D815FEEB2DAE5 /* HandwritingRecognizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandwritingRecognizer.swift; sourceTree = "<group>"; };
 		82E7456ECE1629FB463CD202 /* FlashChars.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = FlashChars.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		83722DC7C38FC967963218EA /* radical-170.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-170.jpg"; sourceTree = "<group>"; };
+		85D2828432CD1F1DF88B2637 /* radical-102.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-102.jpg"; sourceTree = "<group>"; };
+		86DD2E451CB14D87AF76D967 /* radical-111.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-111.jpg"; sourceTree = "<group>"; };
+		86E32350E65DE15BB96B02A2 /* radical-085.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-085.jpg"; sourceTree = "<group>"; };
+		86F518D5CDB33E7E69499720 /* radical-182.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-182.jpg"; sourceTree = "<group>"; };
+		875C7A46EAD5A9FC1865613F /* radical-034.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-034.jpg"; sourceTree = "<group>"; };
+		8867B3AF067ED1AFDFF0FB2C /* radical-044.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-044.jpg"; sourceTree = "<group>"; };
+		88BD3C86712ABC0D08E8C0CC /* radical-012.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-012.jpg"; sourceTree = "<group>"; };
 		89EBB2FCAA8732CF528C2ABF /* CameraLabelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraLabelTests.swift; sourceTree = "<group>"; };
+		8A2895A5D8F45F76D9B681E1 /* radical-036.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-036.jpg"; sourceTree = "<group>"; };
+		8B92FCAA7EA7A4B819C77FCE /* radical-090.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-090.jpg"; sourceTree = "<group>"; };
+		8D1A0F57C8CDD8603C95C65C /* radical-091.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-091.jpg"; sourceTree = "<group>"; };
+		8D39AA5878F2377973E9AAA5 /* radical-081.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-081.jpg"; sourceTree = "<group>"; };
+		8DEF77B58E14408D036703C3 /* radical-100.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-100.jpg"; sourceTree = "<group>"; };
+		8F1FB7B9386CA577D15CBF5A /* radical-163.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-163.jpg"; sourceTree = "<group>"; };
+		8FE3C5CF6ACDA45FF5801A49 /* radical-005.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-005.jpg"; sourceTree = "<group>"; };
+		904F7CE6B57B3A10370EE488 /* radical-143.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-143.jpg"; sourceTree = "<group>"; };
 		9084D4479A69436F20D9DDEF /* HandwritingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandwritingTests.swift; sourceTree = "<group>"; };
+		9115E48E2C59C4D3CD9C47BA /* radical-160.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-160.jpg"; sourceTree = "<group>"; };
+		9147E8BCE05C43A565D646A9 /* radical-123.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-123.jpg"; sourceTree = "<group>"; };
+		925B29090FFD9F9CB7ADFDDD /* radical-076.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-076.jpg"; sourceTree = "<group>"; };
+		969914BE417FB6E5FE48392F /* radical-053.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-053.jpg"; sourceTree = "<group>"; };
 		99D19F5EC6BE0B071C2F630D /* ZhuyinKeypad.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZhuyinKeypad.swift; sourceTree = "<group>"; };
+		9B6298DBE5B025DE4287F731 /* radical-106.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-106.jpg"; sourceTree = "<group>"; };
 		9C50401B0780E5CE520D8DDF /* FlashCharsUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlashCharsUITests.swift; sourceTree = "<group>"; };
+		9CE3B284D8F18A3B8B129D45 /* radical-042.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-042.jpg"; sourceTree = "<group>"; };
 		9DBDDE141398F5B369EA3998 /* PracticeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeView.swift; sourceTree = "<group>"; };
+		9E76C426ADA1B8E4532BFBFD /* radical-124.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-124.jpg"; sourceTree = "<group>"; };
 		9E867464D5562905D4C43040 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9EEECF14D7991D9037E8FF23 /* radical-169.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-169.jpg"; sourceTree = "<group>"; };
+		A1489D1BAC221315D8B061CB /* radical-202.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-202.jpg"; sourceTree = "<group>"; };
+		A194E38895D242A89A1A54A3 /* radical-165.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-165.jpg"; sourceTree = "<group>"; };
 		A1ABF3C9180A10BD965B0609 /* GlyphMatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlyphMatcher.swift; sourceTree = "<group>"; };
+		A1AD09CEC28BD00AD869F7D8 /* radical-009.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-009.jpg"; sourceTree = "<group>"; };
+		A2AA85FA09996F5BC0175552 /* radical-155.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-155.jpg"; sourceTree = "<group>"; };
+		A2EDD0B8B923CEB45BE76CB9 /* radical-121.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-121.jpg"; sourceTree = "<group>"; };
+		A6168FC0AEA756023CF44133 /* radical-196.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-196.jpg"; sourceTree = "<group>"; };
 		A775D7605806B2C17F71B985 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A889030B6A4BE0C1E2B678AA /* radical-114.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-114.jpg"; sourceTree = "<group>"; };
+		A8A84C9050B88BB6C7388A86 /* radical-062.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-062.jpg"; sourceTree = "<group>"; };
+		A961CF68C25EF65A779B65DB /* radical-031.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-031.jpg"; sourceTree = "<group>"; };
+		A9B7C70D8F9862047776501A /* radical-176.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-176.jpg"; sourceTree = "<group>"; };
 		AA55E008903DE26B15A1FC6E /* Radical.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Radical.swift; sourceTree = "<group>"; };
+		AA5759F4901D664691F4CA5E /* radical-189.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-189.jpg"; sourceTree = "<group>"; };
 		AA5CC860FBB0E49A4E75B4DC /* CameraModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraModel.swift; sourceTree = "<group>"; };
 		AADE11FB760E6955B67CBFB7 /* CameraLabels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraLabels.swift; sourceTree = "<group>"; };
+		AE8B4CE1B741FD9BFC699C2B /* radical-032.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-032.jpg"; sourceTree = "<group>"; };
+		AF17F5984B46BF3CABCA9568 /* radical-154.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-154.jpg"; sourceTree = "<group>"; };
+		B1A5ED9615AE553748996959 /* radical-103.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-103.jpg"; sourceTree = "<group>"; };
+		B3E29080452D1C1DA5A0D0FD /* radical-089.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-089.jpg"; sourceTree = "<group>"; };
+		B43C899717DE4B3FB7A0E8D7 /* radical-172.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-172.jpg"; sourceTree = "<group>"; };
+		B44B34CCFD748EE0FECAA44D /* radical-112.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-112.jpg"; sourceTree = "<group>"; };
+		B69F5C84A286678661733EF1 /* radical-142.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-142.jpg"; sourceTree = "<group>"; };
+		B762F4EBB78C9A3AC7212C2E /* radical-008.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-008.jpg"; sourceTree = "<group>"; };
 		B7FF242B2B7FE18BF374EF37 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B90A04BFFEEC05EBAB69CA87 /* radical-135.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-135.jpg"; sourceTree = "<group>"; };
+		B921B35F72E2CCDE3E0934A7 /* radical-181.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-181.jpg"; sourceTree = "<group>"; };
+		B96D761E83D418DD7D169DC3 /* radical-210.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-210.jpg"; sourceTree = "<group>"; };
+		BB9DE98531766612624376FD /* radical-086.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-086.jpg"; sourceTree = "<group>"; };
+		BD77BC2F1B932A2C13B947D6 /* radical-193.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-193.jpg"; sourceTree = "<group>"; };
+		C08049A9FBD3AF5799AF46C4 /* radical-056.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-056.jpg"; sourceTree = "<group>"; };
+		C260BDE44E9241192CE6BAC1 /* radical-173.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-173.jpg"; sourceTree = "<group>"; };
+		C42B8BF8B408BAE09E058D2B /* radical-039.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-039.jpg"; sourceTree = "<group>"; };
 		C571039FB2BF1A681F5B3632 /* shapes.tsv */ = {isa = PBXFileReference; path = shapes.tsv; sourceTree = "<group>"; };
 		C68ECA5A1B48E9630CC992CC /* CharacterDatabase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterDatabase.swift; sourceTree = "<group>"; };
+		C6EAF9B65A48D12765FAFD72 /* radical-038.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-038.jpg"; sourceTree = "<group>"; };
+		C7383A82F22EBDA23004D617 /* radical-057.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-057.jpg"; sourceTree = "<group>"; };
+		C7421B7C5E7A2124D96F1201 /* radical-186.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-186.jpg"; sourceTree = "<group>"; };
+		C76E089A24056EB9C2163299 /* radical-003.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-003.jpg"; sourceTree = "<group>"; };
+		C8078A82C776D91241F4C9FA /* radical-016.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-016.jpg"; sourceTree = "<group>"; };
+		C97F4161F36E9C33F824DB7F /* radical-049.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-049.jpg"; sourceTree = "<group>"; };
+		C9F5CAF139456E102C97DBAF /* radical-201.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-201.jpg"; sourceTree = "<group>"; };
+		CA7114634903917A22013242 /* radical-198.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-198.jpg"; sourceTree = "<group>"; };
+		CAEE546531B3F5CA635FB5CD /* radical-168.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-168.jpg"; sourceTree = "<group>"; };
+		CBA737E8F08F34AEDEAD200C /* radical-148.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-148.jpg"; sourceTree = "<group>"; };
+		CBF2C98214ED7B89FCB0C3BA /* radical-134.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-134.jpg"; sourceTree = "<group>"; };
+		CC2E5EC7A80471D59D2E159A /* radical-153.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-153.jpg"; sourceTree = "<group>"; };
+		CE378F82B7D49215F2323239 /* radical-041.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-041.jpg"; sourceTree = "<group>"; };
+		CF52672EFF2F2F5DC4BDEE09 /* radical-162.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-162.jpg"; sourceTree = "<group>"; };
+		CF7DEBD9F3EA3352B833135A /* radical-098.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-098.jpg"; sourceTree = "<group>"; };
+		CF92FF7EB197922505BA5629 /* radical-157.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-157.jpg"; sourceTree = "<group>"; };
+		D08277508989A62DD1B46A1D /* radical-022.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-022.jpg"; sourceTree = "<group>"; };
+		D0884E33D1B855FF6EF9A95F /* radical-180.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-180.jpg"; sourceTree = "<group>"; };
 		D1B5474BB1EC03E5B8BD0A4D /* FlashCharsTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = FlashCharsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D1C937310D6DE7C327323219 /* radical-007.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-007.jpg"; sourceTree = "<group>"; };
+		D30C8396E54CC9F8AA695870 /* radical-117.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-117.jpg"; sourceTree = "<group>"; };
+		D3F0160F9B6AB2AC6FC83701 /* radical-043.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-043.jpg"; sourceTree = "<group>"; };
+		D4D7F233AD8ACCB89521642F /* radical-188.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-188.jpg"; sourceTree = "<group>"; };
+		D967A4F26720895C27EAABE7 /* radical-099.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-099.jpg"; sourceTree = "<group>"; };
+		D9C49E7B07FBEE600E548DAA /* radical-187.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-187.jpg"; sourceTree = "<group>"; };
+		DBAB9925A5640E2BA3CCA639 /* radical-097.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-097.jpg"; sourceTree = "<group>"; };
+		DC8C59D78B34197D63988E44 /* radical-015.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-015.jpg"; sourceTree = "<group>"; };
+		DCE9DFB9B3F1B39F34E1ADD1 /* radical-164.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-164.jpg"; sourceTree = "<group>"; };
+		DD1BA48A794D11D79C055390 /* radical-177.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-177.jpg"; sourceTree = "<group>"; };
+		DE08660CCF1DA4977EED478E /* radical-065.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-065.jpg"; sourceTree = "<group>"; };
+		DFA44CB5486DACAC8CDC4204 /* radical-088.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-088.jpg"; sourceTree = "<group>"; };
+		E20077648AD2EB0FB294BFC1 /* radical-021.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-021.jpg"; sourceTree = "<group>"; };
 		E23D8FECE4A1C62994706496 /* Segmentation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Segmentation.swift; sourceTree = "<group>"; };
+		E2F13F7831DE9BE09441D876 /* radical-116.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-116.jpg"; sourceTree = "<group>"; };
+		E30EF49D5B2A112E4F60592B /* radical-128.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-128.jpg"; sourceTree = "<group>"; };
+		E4D77D906D0B0B39C4CD5241 /* radical-030.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-030.jpg"; sourceTree = "<group>"; };
 		E6CAD1AA594FAFD69830630D /* ZhuyinTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZhuyinTests.swift; sourceTree = "<group>"; };
+		E8DF0070FA93D9A9A3BF5220 /* radical-159.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-159.jpg"; sourceTree = "<group>"; };
+		E9504E23D0753AF9539C0FA9 /* radical-206.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-206.jpg"; sourceTree = "<group>"; };
+		E9B3DA5DFD6219CC85A69C08 /* radical-079.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-079.jpg"; sourceTree = "<group>"; };
+		EA99ADA22BA5229DA6B523AF /* radical-150.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-150.jpg"; sourceTree = "<group>"; };
+		EBC69F9C055D1FE20A35590B /* radical-067.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-067.jpg"; sourceTree = "<group>"; };
 		EC030F922802A459C2611B28 /* Zhuyin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Zhuyin.swift; sourceTree = "<group>"; };
+		ECC049B0EA112C15A0F03D64 /* radical-010.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-010.jpg"; sourceTree = "<group>"; };
+		ECF4540E40B4495CBA7C387D /* radical-046.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-046.jpg"; sourceTree = "<group>"; };
 		EF07635E40A8B0670192DE9D /* PicturesUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PicturesUITests.swift; sourceTree = "<group>"; };
+		F1741B12430ECA1670709EE6 /* radical-178.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-178.jpg"; sourceTree = "<group>"; };
+		F19B337151EF5594038A406A /* radical-191.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-191.jpg"; sourceTree = "<group>"; };
+		F3FA32CBCAA5089E3FE434B0 /* radical-138.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-138.jpg"; sourceTree = "<group>"; };
+		F510E7F3A1D911BA110469CB /* radical-023.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-023.jpg"; sourceTree = "<group>"; };
+		F5947CE17E4EDFFBF3D1ECA9 /* radical-095.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-095.jpg"; sourceTree = "<group>"; };
+		F6B6E14A3B2DA247FD5854CE /* radical-014.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-014.jpg"; sourceTree = "<group>"; };
+		F7A0D7570EA4B3F4BC5C74D0 /* radical-107.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-107.jpg"; sourceTree = "<group>"; };
+		F89A4C4F80317BA419052A13 /* radical-070.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-070.jpg"; sourceTree = "<group>"; };
 		F8FB1C00964A43B4B750BAF0 /* DecomposeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DecomposeView.swift; sourceTree = "<group>"; };
+		FAEB5B586CF41D4E387FB679 /* radical-126.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-126.jpg"; sourceTree = "<group>"; };
+		FB28DAB580CA90CF729C9AE8 /* radical-028.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-028.jpg"; sourceTree = "<group>"; };
+		FB41EBA604EA89BD862A12C3 /* radical-025.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-025.jpg"; sourceTree = "<group>"; };
+		FB8C8A381696EF95BCBB1B96 /* radical-207.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-207.jpg"; sourceTree = "<group>"; };
 		FC472E56D7D12C4C55A1EA81 /* PicturesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PicturesView.swift; sourceTree = "<group>"; };
+		FD2DA8B95EE2C82FEF70BE7C /* radical-078.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-078.jpg"; sourceTree = "<group>"; };
+		FF4A01232052D97AB1DE8A1B /* radical-033.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-033.jpg"; sourceTree = "<group>"; };
+		FF698958251548934BA82035 /* radical-204.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-204.jpg"; sourceTree = "<group>"; };
+		FF81ADFDF03BB5C6D4476729 /* radical-006.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-006.jpg"; sourceTree = "<group>"; };
 		FFA025225A589FB213BA77F0 /* DecomposerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DecomposerTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -129,6 +557,7 @@
 				14C86D50562EE67AE91150F4 /* decomp.txt */,
 				5DE25173BBE93526FD7629AF /* radicals.json */,
 				C571039FB2BF1A681F5B3632 /* shapes.tsv */,
+				BF11691A01C6548A1E1FC878 /* RadicalPictures */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -219,6 +648,227 @@
 				E23D8FECE4A1C62994706496 /* Segmentation.swift */,
 			);
 			path = Camera;
+			sourceTree = "<group>";
+		};
+		BF11691A01C6548A1E1FC878 /* RadicalPictures */ = {
+			isa = PBXGroup;
+			children = (
+				6E4E578B6BA57F7B0A47E8FD /* radical-001.jpg */,
+				29D242729F482F8129D353BA /* radical-002.jpg */,
+				C76E089A24056EB9C2163299 /* radical-003.jpg */,
+				63DA1B3D59AE7E39FAC400EE /* radical-004.jpg */,
+				8FE3C5CF6ACDA45FF5801A49 /* radical-005.jpg */,
+				FF81ADFDF03BB5C6D4476729 /* radical-006.jpg */,
+				D1C937310D6DE7C327323219 /* radical-007.jpg */,
+				B762F4EBB78C9A3AC7212C2E /* radical-008.jpg */,
+				A1AD09CEC28BD00AD869F7D8 /* radical-009.jpg */,
+				ECC049B0EA112C15A0F03D64 /* radical-010.jpg */,
+				4EA0C8D169369BB939AE73A2 /* radical-011.jpg */,
+				88BD3C86712ABC0D08E8C0CC /* radical-012.jpg */,
+				64E712516679D27D3F8714BC /* radical-013.jpg */,
+				F6B6E14A3B2DA247FD5854CE /* radical-014.jpg */,
+				DC8C59D78B34197D63988E44 /* radical-015.jpg */,
+				C8078A82C776D91241F4C9FA /* radical-016.jpg */,
+				16F008ED5239A8A4D8BF398D /* radical-017.jpg */,
+				41FFECF213D68035E184FB95 /* radical-018.jpg */,
+				7310D874D2F7670B798CFF8E /* radical-019.jpg */,
+				1755445C5D4AE94BDC6AAEF5 /* radical-020.jpg */,
+				E20077648AD2EB0FB294BFC1 /* radical-021.jpg */,
+				D08277508989A62DD1B46A1D /* radical-022.jpg */,
+				F510E7F3A1D911BA110469CB /* radical-023.jpg */,
+				615D9FF3169FB275014CC8CC /* radical-024.jpg */,
+				FB41EBA604EA89BD862A12C3 /* radical-025.jpg */,
+				028157A53D0231D8A84F955A /* radical-026.jpg */,
+				637824D7E4D2C9120DE077A9 /* radical-027.jpg */,
+				FB28DAB580CA90CF729C9AE8 /* radical-028.jpg */,
+				0E8D7AFD67C31FE87523741F /* radical-029.jpg */,
+				E4D77D906D0B0B39C4CD5241 /* radical-030.jpg */,
+				A961CF68C25EF65A779B65DB /* radical-031.jpg */,
+				AE8B4CE1B741FD9BFC699C2B /* radical-032.jpg */,
+				FF4A01232052D97AB1DE8A1B /* radical-033.jpg */,
+				875C7A46EAD5A9FC1865613F /* radical-034.jpg */,
+				310B6929C4537091C8C6E21B /* radical-035.jpg */,
+				8A2895A5D8F45F76D9B681E1 /* radical-036.jpg */,
+				1A4163ADDEEE4F8821CE97A2 /* radical-037.jpg */,
+				C6EAF9B65A48D12765FAFD72 /* radical-038.jpg */,
+				C42B8BF8B408BAE09E058D2B /* radical-039.jpg */,
+				68947601AAEC1295487A8D1C /* radical-040.jpg */,
+				CE378F82B7D49215F2323239 /* radical-041.jpg */,
+				9CE3B284D8F18A3B8B129D45 /* radical-042.jpg */,
+				D3F0160F9B6AB2AC6FC83701 /* radical-043.jpg */,
+				8867B3AF067ED1AFDFF0FB2C /* radical-044.jpg */,
+				655259645D6960C97E10A099 /* radical-045.jpg */,
+				ECF4540E40B4495CBA7C387D /* radical-046.jpg */,
+				5FF22152D27BA0B7DF4E01F8 /* radical-047.jpg */,
+				1BD54AAD26B3B7456F87E88C /* radical-048.jpg */,
+				C97F4161F36E9C33F824DB7F /* radical-049.jpg */,
+				764E7E30B3B2EB0C5390AAC2 /* radical-050.jpg */,
+				107CE0F5FAD709C347052F66 /* radical-051.jpg */,
+				0A12FA9293DB906C346E1350 /* radical-052.jpg */,
+				969914BE417FB6E5FE48392F /* radical-053.jpg */,
+				2FC3E15838205B6FA05D5CD5 /* radical-054.jpg */,
+				789F0A5CC6846C9C185D3717 /* radical-055.jpg */,
+				C08049A9FBD3AF5799AF46C4 /* radical-056.jpg */,
+				C7383A82F22EBDA23004D617 /* radical-057.jpg */,
+				5B831EE1DBC642494A07F5C6 /* radical-058.jpg */,
+				01C7DE994BF731B471B09661 /* radical-059.jpg */,
+				36B8B281EFD537546647A7D5 /* radical-060.jpg */,
+				6FF879CD3B820A49B549A8C7 /* radical-061.jpg */,
+				A8A84C9050B88BB6C7388A86 /* radical-062.jpg */,
+				008D1987B8DDF7D6624588A2 /* radical-063.jpg */,
+				70C1547F7951A420113F60E4 /* radical-064.jpg */,
+				DE08660CCF1DA4977EED478E /* radical-065.jpg */,
+				61DD703DA8FD178FEC8E26A4 /* radical-066.jpg */,
+				EBC69F9C055D1FE20A35590B /* radical-067.jpg */,
+				22A60D34C8F0992B69E01696 /* radical-068.jpg */,
+				220A80170688ECFC35CCB962 /* radical-069.jpg */,
+				F89A4C4F80317BA419052A13 /* radical-070.jpg */,
+				361CB760A620D76902DB44FA /* radical-071.jpg */,
+				1E36AD90111212D325879C6D /* radical-072.jpg */,
+				76388A78203DC9E3BDF71895 /* radical-073.jpg */,
+				4B24FFEB5CCF2416C3B579F1 /* radical-074.jpg */,
+				2DBECACE47360043AFF897F3 /* radical-075.jpg */,
+				925B29090FFD9F9CB7ADFDDD /* radical-076.jpg */,
+				6F3B5EE9D028006E4F47B80F /* radical-077.jpg */,
+				FD2DA8B95EE2C82FEF70BE7C /* radical-078.jpg */,
+				E9B3DA5DFD6219CC85A69C08 /* radical-079.jpg */,
+				392E9BD92561873635872CA4 /* radical-080.jpg */,
+				8D39AA5878F2377973E9AAA5 /* radical-081.jpg */,
+				5BF0D80C9FA7A53EFE745DC9 /* radical-082.jpg */,
+				48875C13372F1A7CC1ABC5A6 /* radical-083.jpg */,
+				18227A0BF9F82E125D6A7888 /* radical-084.jpg */,
+				86E32350E65DE15BB96B02A2 /* radical-085.jpg */,
+				BB9DE98531766612624376FD /* radical-086.jpg */,
+				3AE47F783DBD43800F2B07BE /* radical-087.jpg */,
+				DFA44CB5486DACAC8CDC4204 /* radical-088.jpg */,
+				B3E29080452D1C1DA5A0D0FD /* radical-089.jpg */,
+				8B92FCAA7EA7A4B819C77FCE /* radical-090.jpg */,
+				8D1A0F57C8CDD8603C95C65C /* radical-091.jpg */,
+				01E86B4A70BB1148856632A5 /* radical-092.jpg */,
+				153269549D4565DBE340D194 /* radical-093.jpg */,
+				52F97B82447240BE40A25FE1 /* radical-094.jpg */,
+				F5947CE17E4EDFFBF3D1ECA9 /* radical-095.jpg */,
+				80E0DF664657FBDE6E430B25 /* radical-096.jpg */,
+				DBAB9925A5640E2BA3CCA639 /* radical-097.jpg */,
+				CF7DEBD9F3EA3352B833135A /* radical-098.jpg */,
+				D967A4F26720895C27EAABE7 /* radical-099.jpg */,
+				8DEF77B58E14408D036703C3 /* radical-100.jpg */,
+				2AB09424302BCA4A166CF5A0 /* radical-101.jpg */,
+				85D2828432CD1F1DF88B2637 /* radical-102.jpg */,
+				B1A5ED9615AE553748996959 /* radical-103.jpg */,
+				25B6CB5E2954EF640F184B5E /* radical-104.jpg */,
+				6B22E031B10F092B7DD391B5 /* radical-105.jpg */,
+				9B6298DBE5B025DE4287F731 /* radical-106.jpg */,
+				F7A0D7570EA4B3F4BC5C74D0 /* radical-107.jpg */,
+				7BB80494A5CEAE7BA0EE5CC9 /* radical-108.jpg */,
+				310921109E09A1F56392BD20 /* radical-109.jpg */,
+				633D0C1F49E5E77C4435287E /* radical-110.jpg */,
+				86DD2E451CB14D87AF76D967 /* radical-111.jpg */,
+				B44B34CCFD748EE0FECAA44D /* radical-112.jpg */,
+				21A609A654A7817740CF6875 /* radical-113.jpg */,
+				A889030B6A4BE0C1E2B678AA /* radical-114.jpg */,
+				185E76218344646C14849208 /* radical-115.jpg */,
+				E2F13F7831DE9BE09441D876 /* radical-116.jpg */,
+				D30C8396E54CC9F8AA695870 /* radical-117.jpg */,
+				1287A71CD11C65B9D75F5666 /* radical-118.jpg */,
+				45DCC9FEB6E79F4024073696 /* radical-119.jpg */,
+				1D69C36B7F6FAC39D0FA82D2 /* radical-120.jpg */,
+				A2EDD0B8B923CEB45BE76CB9 /* radical-121.jpg */,
+				51F25E5873FD3AA761DB6E71 /* radical-122.jpg */,
+				9147E8BCE05C43A565D646A9 /* radical-123.jpg */,
+				9E76C426ADA1B8E4532BFBFD /* radical-124.jpg */,
+				6822C90BC79E3733B3B17BBC /* radical-125.jpg */,
+				FAEB5B586CF41D4E387FB679 /* radical-126.jpg */,
+				03361A618BDE9EF6F755BFFE /* radical-127.jpg */,
+				E30EF49D5B2A112E4F60592B /* radical-128.jpg */,
+				3130FF72E20A73A559FB1271 /* radical-129.jpg */,
+				104E11FB33FB29D26D40EB54 /* radical-130.jpg */,
+				416B852AAB10E8CF75E0215E /* radical-131.jpg */,
+				38513F25CAD149175ACF2804 /* radical-132.jpg */,
+				61CF940E0101C0C2EA5BC693 /* radical-133.jpg */,
+				CBF2C98214ED7B89FCB0C3BA /* radical-134.jpg */,
+				B90A04BFFEEC05EBAB69CA87 /* radical-135.jpg */,
+				456FFCEDC5F73856AEB40210 /* radical-136.jpg */,
+				5E0B541434882A161A45DD64 /* radical-137.jpg */,
+				F3FA32CBCAA5089E3FE434B0 /* radical-138.jpg */,
+				7B73C4AC36DED6FE0236700A /* radical-139.jpg */,
+				685F05A5969638044EE07F7E /* radical-140.jpg */,
+				7E7DE804165897A5B9B821AF /* radical-141.jpg */,
+				B69F5C84A286678661733EF1 /* radical-142.jpg */,
+				904F7CE6B57B3A10370EE488 /* radical-143.jpg */,
+				7A81822BEBF0773836719C7F /* radical-144.jpg */,
+				694FA9749AAC68E9BE0A8AFB /* radical-145.jpg */,
+				000990631C37A6D8B58DEE1B /* radical-146.jpg */,
+				502D6D0B656E5EAD81B1298D /* radical-147.jpg */,
+				CBA737E8F08F34AEDEAD200C /* radical-148.jpg */,
+				0503A4E34A3B1CA51E3A4A51 /* radical-149.jpg */,
+				EA99ADA22BA5229DA6B523AF /* radical-150.jpg */,
+				0920215FC252FC286AEFCEF4 /* radical-151.jpg */,
+				399B946E479FD8819F8063DC /* radical-152.jpg */,
+				CC2E5EC7A80471D59D2E159A /* radical-153.jpg */,
+				AF17F5984B46BF3CABCA9568 /* radical-154.jpg */,
+				A2AA85FA09996F5BC0175552 /* radical-155.jpg */,
+				2860DC8EA250990C25D83791 /* radical-156.jpg */,
+				CF92FF7EB197922505BA5629 /* radical-157.jpg */,
+				4982FEA5CF37428CB94E77FF /* radical-158.jpg */,
+				E8DF0070FA93D9A9A3BF5220 /* radical-159.jpg */,
+				9115E48E2C59C4D3CD9C47BA /* radical-160.jpg */,
+				63AAC6C72738F69074CB6085 /* radical-161.jpg */,
+				CF52672EFF2F2F5DC4BDEE09 /* radical-162.jpg */,
+				8F1FB7B9386CA577D15CBF5A /* radical-163.jpg */,
+				DCE9DFB9B3F1B39F34E1ADD1 /* radical-164.jpg */,
+				A194E38895D242A89A1A54A3 /* radical-165.jpg */,
+				7AD73261EEA7BF4245D24E85 /* radical-166.jpg */,
+				437DDA94E644C8D7B6981A4F /* radical-167.jpg */,
+				CAEE546531B3F5CA635FB5CD /* radical-168.jpg */,
+				9EEECF14D7991D9037E8FF23 /* radical-169.jpg */,
+				83722DC7C38FC967963218EA /* radical-170.jpg */,
+				06470D4052EBD75BDB065898 /* radical-171.jpg */,
+				B43C899717DE4B3FB7A0E8D7 /* radical-172.jpg */,
+				C260BDE44E9241192CE6BAC1 /* radical-173.jpg */,
+				28888A0009B44CC7D3BE52AA /* radical-174.jpg */,
+				7BA7257F1C636C28FED28193 /* radical-175.jpg */,
+				A9B7C70D8F9862047776501A /* radical-176.jpg */,
+				DD1BA48A794D11D79C055390 /* radical-177.jpg */,
+				F1741B12430ECA1670709EE6 /* radical-178.jpg */,
+				63BA76FAEBCDBD1C77ACB8FB /* radical-179.jpg */,
+				D0884E33D1B855FF6EF9A95F /* radical-180.jpg */,
+				B921B35F72E2CCDE3E0934A7 /* radical-181.jpg */,
+				86F518D5CDB33E7E69499720 /* radical-182.jpg */,
+				36E62B1A853F45D91FA07CCF /* radical-183.jpg */,
+				2904A2220FDA8ECEC51DFD09 /* radical-184.jpg */,
+				082511139E59CDB277F8BA9B /* radical-185.jpg */,
+				C7421B7C5E7A2124D96F1201 /* radical-186.jpg */,
+				D9C49E7B07FBEE600E548DAA /* radical-187.jpg */,
+				D4D7F233AD8ACCB89521642F /* radical-188.jpg */,
+				AA5759F4901D664691F4CA5E /* radical-189.jpg */,
+				7EB3582821F5C1DF1337AC10 /* radical-190.jpg */,
+				F19B337151EF5594038A406A /* radical-191.jpg */,
+				4C6021ADBDE3C7EC2253ADCF /* radical-192.jpg */,
+				BD77BC2F1B932A2C13B947D6 /* radical-193.jpg */,
+				5ECE5F4120E0A4A46D2407D3 /* radical-194.jpg */,
+				7FF6521C99FCF56D195F1742 /* radical-195.jpg */,
+				A6168FC0AEA756023CF44133 /* radical-196.jpg */,
+				14B5454A59A033676F34307A /* radical-197.jpg */,
+				CA7114634903917A22013242 /* radical-198.jpg */,
+				102CEA82347D3E339DF23439 /* radical-199.jpg */,
+				0A535446B652B698526FC2AF /* radical-200.jpg */,
+				C9F5CAF139456E102C97DBAF /* radical-201.jpg */,
+				A1489D1BAC221315D8B061CB /* radical-202.jpg */,
+				1398F00F26B4AFD30182074E /* radical-203.jpg */,
+				FF698958251548934BA82035 /* radical-204.jpg */,
+				4FEFF3FED682A4361BFBD84D /* radical-205.jpg */,
+				E9504E23D0753AF9539C0FA9 /* radical-206.jpg */,
+				FB8C8A381696EF95BCBB1B96 /* radical-207.jpg */,
+				0A01D8A553C44E81C562FD30 /* radical-208.jpg */,
+				4C0FD8AB3471460FEB404AC9 /* radical-209.jpg */,
+				B96D761E83D418DD7D169DC3 /* radical-210.jpg */,
+				4721C5C6A1B2A2A3E3074304 /* radical-211.jpg */,
+				76DD8FA1906859C90CF92485 /* radical-212.jpg */,
+				2B62F253EF2037BE87BC9034 /* radical-213.jpg */,
+				0E7AC8D73895685E0D8AADBA /* radical-214.jpg */,
+			);
+			path = RadicalPictures;
 			sourceTree = "<group>";
 		};
 		ECDF61B76AFC851BDDC72163 = {
@@ -356,6 +1006,220 @@
 				9FC14FAA03B21883D7DAFCBC /* camera-labels.tsv in Resources */,
 				432E91DA868063900FF1485E /* chars.tsv in Resources */,
 				0D91292DE14EB566E3C087CF /* decomp.txt in Resources */,
+				7CE61CBDDFAA9C8155FEC493 /* radical-001.jpg in Resources */,
+				D1B1B87648F627EEADA39D43 /* radical-002.jpg in Resources */,
+				2B24BFFA5A8BD04DD47D8DDA /* radical-003.jpg in Resources */,
+				C0AFDD68FB3E73703DD98377 /* radical-004.jpg in Resources */,
+				975F41AAE8673B01C1C1F7AD /* radical-005.jpg in Resources */,
+				6986B87CF0CE023835713D45 /* radical-006.jpg in Resources */,
+				F37077E8852B21E2E91E21B0 /* radical-007.jpg in Resources */,
+				A4CC77399444B23E08D88A8D /* radical-008.jpg in Resources */,
+				F205562163698F223261CEF1 /* radical-009.jpg in Resources */,
+				C95B011EA4E4EC0BC000109D /* radical-010.jpg in Resources */,
+				F0AEF959B5A4EAAE0DEA3CB4 /* radical-011.jpg in Resources */,
+				9D12921684570EEA0EAFEAB6 /* radical-012.jpg in Resources */,
+				64A5E298D459D4437982A79C /* radical-013.jpg in Resources */,
+				EDEE43DF5BA815EAFA8597A4 /* radical-014.jpg in Resources */,
+				D620AE128CBEDE8CE294A418 /* radical-015.jpg in Resources */,
+				54B3C72B4F74F0688933541D /* radical-016.jpg in Resources */,
+				DB4641152ED81D1F25B9284B /* radical-017.jpg in Resources */,
+				D844F524454C6E0DA9FB7C71 /* radical-018.jpg in Resources */,
+				0F8C8F39AABCCDFE51709CB2 /* radical-019.jpg in Resources */,
+				715C5B368852549CE994F942 /* radical-020.jpg in Resources */,
+				B3BC1A156C274295BBA7C558 /* radical-021.jpg in Resources */,
+				6EFED297A223B4B6A7408F7F /* radical-022.jpg in Resources */,
+				C23A3726AAD3FA4568786E19 /* radical-023.jpg in Resources */,
+				CAFC4F6725A3A35351F74525 /* radical-024.jpg in Resources */,
+				C7012B9EF6C590F9C89BC218 /* radical-025.jpg in Resources */,
+				FAE727F1042B980E39AE224B /* radical-026.jpg in Resources */,
+				7F9A6C92104C846CB3EE55A5 /* radical-027.jpg in Resources */,
+				5020D82AF7A1C2A7200FB0BD /* radical-028.jpg in Resources */,
+				197ABEF5EF6CC4110299C3F6 /* radical-029.jpg in Resources */,
+				CAECEC4263CE5C8D26391EB6 /* radical-030.jpg in Resources */,
+				97A0A25ED47A802FC2C5EA51 /* radical-031.jpg in Resources */,
+				328C0FD7A48A9F6C429B131A /* radical-032.jpg in Resources */,
+				CA350A96CB48A1DEB5A200D4 /* radical-033.jpg in Resources */,
+				F0558278F765778923C998F0 /* radical-034.jpg in Resources */,
+				318942D4AD72FEEEA0D7C948 /* radical-035.jpg in Resources */,
+				DD78B24AA3335A6C1E16B693 /* radical-036.jpg in Resources */,
+				659DA0DF5102C9FE3C0E4E2E /* radical-037.jpg in Resources */,
+				36ED2403BA980E1A8D8863A2 /* radical-038.jpg in Resources */,
+				8B41ADF5369E3C249EBC7B40 /* radical-039.jpg in Resources */,
+				FFAE8FCFCF501F0B3A28F84A /* radical-040.jpg in Resources */,
+				B24C72B40B0261C13F3BA13F /* radical-041.jpg in Resources */,
+				A02577DB57C3118CE7F56DAB /* radical-042.jpg in Resources */,
+				B27D3E7AB635F72B5C2934DA /* radical-043.jpg in Resources */,
+				8BC20B26988D4883172E07B4 /* radical-044.jpg in Resources */,
+				7931E6A68C37EF0EFEADF3E8 /* radical-045.jpg in Resources */,
+				CD18AAC8C4683C2B37AC9AE8 /* radical-046.jpg in Resources */,
+				6FE74D054D23C6DFAB24DDFA /* radical-047.jpg in Resources */,
+				11EB4BA107B09078BD62DC0C /* radical-048.jpg in Resources */,
+				BB861FF4BDB3B46436588016 /* radical-049.jpg in Resources */,
+				660CF821EE9C85E74077B8FA /* radical-050.jpg in Resources */,
+				1AC92610DF57C7AA6600769C /* radical-051.jpg in Resources */,
+				5DE312B58F13DDD794BEF820 /* radical-052.jpg in Resources */,
+				4A1D05399337E43F07E0EA56 /* radical-053.jpg in Resources */,
+				2E140331D14D69AF42957F80 /* radical-054.jpg in Resources */,
+				BCCF83FF25B2AD6DA65FA3ED /* radical-055.jpg in Resources */,
+				99853E364FE1B5DAA0DC0F1B /* radical-056.jpg in Resources */,
+				B44E04361978C0BFB6F9B095 /* radical-057.jpg in Resources */,
+				2D07A959EA252E0E3FE0953F /* radical-058.jpg in Resources */,
+				9B117E9D16CF82FC04072EE2 /* radical-059.jpg in Resources */,
+				B0B3B8E5435CA71E31B11AD8 /* radical-060.jpg in Resources */,
+				958E5E53B89A7C1781F5DD30 /* radical-061.jpg in Resources */,
+				070AE3A0316E756CF59142CB /* radical-062.jpg in Resources */,
+				A1DFD90CE0087323FE307C53 /* radical-063.jpg in Resources */,
+				B33E2D41AD9489D5B39F13A3 /* radical-064.jpg in Resources */,
+				003C5B5CAC2C990D277D0AE4 /* radical-065.jpg in Resources */,
+				2F3EF9C714070D0BAACBEEA8 /* radical-066.jpg in Resources */,
+				35EFB8FDF8361DA6154607D6 /* radical-067.jpg in Resources */,
+				8F146EB337982147753D8BEE /* radical-068.jpg in Resources */,
+				8708AC3B67AEB01ADD56A04E /* radical-069.jpg in Resources */,
+				254608452052DCCDBBF63875 /* radical-070.jpg in Resources */,
+				4A7325AC45F701D423459EFC /* radical-071.jpg in Resources */,
+				EE9BB791DF714D0EDFD16670 /* radical-072.jpg in Resources */,
+				A44BDFEDD93BEBDA3E12C289 /* radical-073.jpg in Resources */,
+				72AB15497A3948F9D8B24934 /* radical-074.jpg in Resources */,
+				47259886121165650D7E7C31 /* radical-075.jpg in Resources */,
+				08584C676CF9686E7E52B8FC /* radical-076.jpg in Resources */,
+				96157BB336032EB0A24007C7 /* radical-077.jpg in Resources */,
+				A2D305029B81151B170EEB86 /* radical-078.jpg in Resources */,
+				355B7E528CF8F491FEFD75FE /* radical-079.jpg in Resources */,
+				F9C5815357B4815DB1CB4BFA /* radical-080.jpg in Resources */,
+				C40A4919B2A9623713F9E1C0 /* radical-081.jpg in Resources */,
+				5B4B8A9F7282D190D38185A1 /* radical-082.jpg in Resources */,
+				8582A7F0174481F4CCA640CB /* radical-083.jpg in Resources */,
+				0C732224148EBA51903CCED1 /* radical-084.jpg in Resources */,
+				1D8F920C03EDE93749DD9231 /* radical-085.jpg in Resources */,
+				22F7247F7BA062E62244DA52 /* radical-086.jpg in Resources */,
+				41D9EC638BE3763C40BBEF20 /* radical-087.jpg in Resources */,
+				C9FB2ABC7ABE45B17AE199A2 /* radical-088.jpg in Resources */,
+				200D124396B6D7D22C7C5E3D /* radical-089.jpg in Resources */,
+				0DDF832FEC4E337F9FBE47D3 /* radical-090.jpg in Resources */,
+				06FB1133E973B06FB56DC5C1 /* radical-091.jpg in Resources */,
+				3817096A29AB0B8562833DF3 /* radical-092.jpg in Resources */,
+				102882F5D69E50718638284D /* radical-093.jpg in Resources */,
+				5CBED6E2E7F83AB13768C566 /* radical-094.jpg in Resources */,
+				ACE26B4874E8C62E7ABB1CC7 /* radical-095.jpg in Resources */,
+				BDD949CAA466A3876B109540 /* radical-096.jpg in Resources */,
+				3C87F5FF503AC3A5EA31BAA5 /* radical-097.jpg in Resources */,
+				5E08885D4ABDAC17BE00D930 /* radical-098.jpg in Resources */,
+				E213768D2D10E12029070EEE /* radical-099.jpg in Resources */,
+				1513549B72A71CF6E3F474E5 /* radical-100.jpg in Resources */,
+				A23EEEEB7409D1C1CBAA25DE /* radical-101.jpg in Resources */,
+				434F1B6AB2D0816828A67E7A /* radical-102.jpg in Resources */,
+				AEF5E87D380064A09C78A29E /* radical-103.jpg in Resources */,
+				E3739FB91310BA45DA0F2245 /* radical-104.jpg in Resources */,
+				125052EAE9E198D7CFAE0C63 /* radical-105.jpg in Resources */,
+				68CED31331EACA1A085EA013 /* radical-106.jpg in Resources */,
+				49BEA2FDE2F3ADB58E41E7DE /* radical-107.jpg in Resources */,
+				683EBF114CCD7AE8E7C4F96D /* radical-108.jpg in Resources */,
+				CB9D18DD099366362C5196C4 /* radical-109.jpg in Resources */,
+				8D422CD8AD917276A2F1EBB2 /* radical-110.jpg in Resources */,
+				97A083453248E3302E87513C /* radical-111.jpg in Resources */,
+				2F892954323DA40EAB983D42 /* radical-112.jpg in Resources */,
+				A9243738D92F98160630863A /* radical-113.jpg in Resources */,
+				914383A47F32B54937A40B31 /* radical-114.jpg in Resources */,
+				B251BCE123CE73CB46C27F52 /* radical-115.jpg in Resources */,
+				BE31AE82A9B22CECE9376D79 /* radical-116.jpg in Resources */,
+				5BB3E18ADC4E762EE17274F4 /* radical-117.jpg in Resources */,
+				CE4235396F684080A2258C6D /* radical-118.jpg in Resources */,
+				6E7A919A38A6B69337B94673 /* radical-119.jpg in Resources */,
+				D91D2F248D3C814855378B73 /* radical-120.jpg in Resources */,
+				09B2F47416AF1209D29D5D29 /* radical-121.jpg in Resources */,
+				5966E8F0D9BEDC0284390D17 /* radical-122.jpg in Resources */,
+				F7F79E5F814AED21FDCE99D0 /* radical-123.jpg in Resources */,
+				51693B0EB64EA20E87F55DCD /* radical-124.jpg in Resources */,
+				1001C5226E7558C89A026657 /* radical-125.jpg in Resources */,
+				477C3A9F62AE8DF4BAB1EB7F /* radical-126.jpg in Resources */,
+				10DB68EB5993D0FC003D824C /* radical-127.jpg in Resources */,
+				AAD5D0C15F5605AFE71C5EC0 /* radical-128.jpg in Resources */,
+				D8FF1978F64911B37E736BA7 /* radical-129.jpg in Resources */,
+				CDE181FE49B963189A91CC3E /* radical-130.jpg in Resources */,
+				479CC04AAF93C6ECD3C2FCAD /* radical-131.jpg in Resources */,
+				F5FF18E292CD0FFFC6586DFF /* radical-132.jpg in Resources */,
+				CA8C2F224587D2DEEA2C75A5 /* radical-133.jpg in Resources */,
+				6B39FCD8BCA1F4E6D8B81EA3 /* radical-134.jpg in Resources */,
+				3658F02CFAC64F8B62E46FE4 /* radical-135.jpg in Resources */,
+				0A479C8BCA3FD4651536BEC3 /* radical-136.jpg in Resources */,
+				C6A4CF1C877D8B76E697F94F /* radical-137.jpg in Resources */,
+				ECA427A3823B620ED7951525 /* radical-138.jpg in Resources */,
+				9A9B56E8BCE2A3A6EC620F40 /* radical-139.jpg in Resources */,
+				C84637B6E6E7D79793D8AB82 /* radical-140.jpg in Resources */,
+				463498F1DEEE56A3AC0797AE /* radical-141.jpg in Resources */,
+				A03B050BC5E8609CD7959FDE /* radical-142.jpg in Resources */,
+				3F664C0DF6C2092BE3CFC4E8 /* radical-143.jpg in Resources */,
+				6EE762F176EE3DF77E50DA34 /* radical-144.jpg in Resources */,
+				2CB5A8678B4E32B5F55A42A2 /* radical-145.jpg in Resources */,
+				9E7F986DB94355E5246A4D23 /* radical-146.jpg in Resources */,
+				B5A4BD5E990B8EED84620990 /* radical-147.jpg in Resources */,
+				2A7FB11443CFD75EAE0C3318 /* radical-148.jpg in Resources */,
+				2CBDCA3CF9709152392FE4E5 /* radical-149.jpg in Resources */,
+				3A63EF94E35F60BF713D3970 /* radical-150.jpg in Resources */,
+				B0F058388BAFB5F57DB66F73 /* radical-151.jpg in Resources */,
+				7E5BA2743239362CF0FE2033 /* radical-152.jpg in Resources */,
+				E2DE50771D2CECA9B61AF390 /* radical-153.jpg in Resources */,
+				9FE28AEB33398E4E16773FD9 /* radical-154.jpg in Resources */,
+				558FAFF1AC5C63D014F1F3B3 /* radical-155.jpg in Resources */,
+				F1971493FB0600A995089048 /* radical-156.jpg in Resources */,
+				4026F2F441A6C7975AA4BE49 /* radical-157.jpg in Resources */,
+				C76AE5DB38B146200BF7AE0D /* radical-158.jpg in Resources */,
+				F003290EC1789C23E3E15CA4 /* radical-159.jpg in Resources */,
+				078FC2702D2C9CA1D3D981C3 /* radical-160.jpg in Resources */,
+				9F9446A88E41382D0AF7A81B /* radical-161.jpg in Resources */,
+				E6E5702B556219B30A1AB89F /* radical-162.jpg in Resources */,
+				7E6596828061E092DD22BDF6 /* radical-163.jpg in Resources */,
+				0AF0564ACEBDDBE85577C542 /* radical-164.jpg in Resources */,
+				E293CC7254657378C4A788B5 /* radical-165.jpg in Resources */,
+				F45E97402E627283C5792714 /* radical-166.jpg in Resources */,
+				89D599FFAC7A5CA82801B1AB /* radical-167.jpg in Resources */,
+				28730A2D9C7679ECBF1DC2DF /* radical-168.jpg in Resources */,
+				D4100A59252C27578D2FC482 /* radical-169.jpg in Resources */,
+				1267DC0D07A288DDC5A8411A /* radical-170.jpg in Resources */,
+				6E8885FE983BC738C95A4DA7 /* radical-171.jpg in Resources */,
+				48F4213B82298A0E9B22C6C7 /* radical-172.jpg in Resources */,
+				727633DE38EEF854BA2D278A /* radical-173.jpg in Resources */,
+				A51B4806B4678948476144AB /* radical-174.jpg in Resources */,
+				F1E376A46FB4D351A39F3C50 /* radical-175.jpg in Resources */,
+				F4101FE65CA8BB0496389286 /* radical-176.jpg in Resources */,
+				64BB00590E5401657C8157BC /* radical-177.jpg in Resources */,
+				932AD36F48EBAAC950066202 /* radical-178.jpg in Resources */,
+				3098E30289DC5AC93229FC43 /* radical-179.jpg in Resources */,
+				B50009E7D3D60F500818D664 /* radical-180.jpg in Resources */,
+				0BA4ADDCE23D7AE5147004FB /* radical-181.jpg in Resources */,
+				1E9D5113322D9327BA8AEE5A /* radical-182.jpg in Resources */,
+				E1698CAF6CE89EC358AA8912 /* radical-183.jpg in Resources */,
+				E49938D8CC798653FB0C33BC /* radical-184.jpg in Resources */,
+				152B01E760BDA27200751FF9 /* radical-185.jpg in Resources */,
+				A232BA371043B98389A7FFDA /* radical-186.jpg in Resources */,
+				EEDEB1F2F5B8F8E7426E1B41 /* radical-187.jpg in Resources */,
+				C63B5F1A10AB2B494C59FA55 /* radical-188.jpg in Resources */,
+				EE5E48F98495F229237AAFB3 /* radical-189.jpg in Resources */,
+				6001AC1788E5DBDD56AE9FD1 /* radical-190.jpg in Resources */,
+				0006DDBEB686B661EB8B5F43 /* radical-191.jpg in Resources */,
+				2E44D471F4CBA77740477064 /* radical-192.jpg in Resources */,
+				800AF41BAD7C62906A5D3CEC /* radical-193.jpg in Resources */,
+				ECD07B1B9EA4F049A26C063F /* radical-194.jpg in Resources */,
+				D0CE7327AC88B2228588768D /* radical-195.jpg in Resources */,
+				424A7D1468FDD5A1223476B0 /* radical-196.jpg in Resources */,
+				162D11B03BA8700568992415 /* radical-197.jpg in Resources */,
+				A66F7A63312FB5A32708FC6E /* radical-198.jpg in Resources */,
+				24EE26BC005C878F26637649 /* radical-199.jpg in Resources */,
+				B52DA737AE6B22CE32FAFB9D /* radical-200.jpg in Resources */,
+				615F6D161E9AA32710DF358A /* radical-201.jpg in Resources */,
+				9B64E49766C6185E608144B7 /* radical-202.jpg in Resources */,
+				3D3E0DF39276E35192DF47F1 /* radical-203.jpg in Resources */,
+				210589BCF3E0A0F4B00295A3 /* radical-204.jpg in Resources */,
+				4EFF1D1610E677C11673DBDA /* radical-205.jpg in Resources */,
+				6443586B8A498CAF7477D2C4 /* radical-206.jpg in Resources */,
+				612A196ABC20A8067A42B5A1 /* radical-207.jpg in Resources */,
+				38B15E857E02720851AC49EB /* radical-208.jpg in Resources */,
+				7CE19B1799D181AF657CF37D /* radical-209.jpg in Resources */,
+				3A2A71E2B157F9A118ECAA25 /* radical-210.jpg in Resources */,
+				05B54D0CD2502E0A8017DADB /* radical-211.jpg in Resources */,
+				BF555B8A7D03F675C6503D8A /* radical-212.jpg in Resources */,
+				2635934CFC37EE2A71DDA62D /* radical-213.jpg in Resources */,
+				28394C278DCECE84BBBA3165 /* radical-214.jpg in Resources */,
 				C669D1C08E51845F8FA4441C /* radicals.json in Resources */,
 				D39CDD2F0316F18EEBC6DDAF /* shapes.tsv in Resources */,
 			);

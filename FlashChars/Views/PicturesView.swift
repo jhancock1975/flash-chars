@@ -51,8 +51,7 @@ struct PicturesView: View {
         .onAppear {
             GlyphMatcher.prewarm()
             if drill == nil, !RadicalStore.all.isEmpty {
-                drill = PictureDrill(pinned: RadicalStore.radical(number: UserDefaults.standard.integer(forKey: "uiTestRadical")),
-                                     timeLimit: limit)
+                drill = PictureDrill(pinned: Self.pinnedForUITests(), timeLimit: limit)
                 if !clockRuns { drill?.pause() }
             }
         }
@@ -72,6 +71,14 @@ struct PicturesView: View {
     }
 
     private var limit: TimeInterval? { timerEnabled ? TimeInterval(timerSeconds) : nil }
+
+    /// `-uiTestPictures 85,86,75` puts those cards first; `-uiTestRadical 75` just the one.
+    private static func pinnedForUITests() -> [Radical] {
+        let defaults = UserDefaults.standard
+        let list = defaults.string(forKey: "uiTestPictures")?.split(separator: ",").compactMap { Int($0) }
+            ?? [defaults.integer(forKey: "uiTestRadical")]
+        return list.compactMap(RadicalStore.radical(number:))
+    }
 }
 
 private struct PictureCard: View {

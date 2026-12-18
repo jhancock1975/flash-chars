@@ -10,11 +10,11 @@ struct PictureDrillTests {
     let t0 = Date(timeIntervalSinceReferenceDate: 1_000_000)
 
     func drill(limit: TimeInterval? = nil, pinned: Radical? = nil) -> PictureDrill {
-        PictureDrill(radicals: [木, 水, 火], pinned: pinned, timeLimit: limit, now: t0, shuffle: { $0 })
+        PictureDrill(radicals: [木, 水, 火], pinned: pinned.map { [$0] } ?? [], timeLimit: limit, now: t0, shuffle: { $0 })
     }
 
     @Test func deckHasEveryRadicalOnceAndPinnedGoesFirst() {
-        let d = PictureDrill(pinned: 水)
+        let d = PictureDrill(pinned: [水])
         #expect(d.deck.count == 214 && Set(d.deck.map(\.number)).count == 214)
         #expect(d.current == 水)
     }

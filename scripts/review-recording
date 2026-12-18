@@ -12,7 +12,7 @@ mkdir -p "$(dirname "$OUT")"
 xcodebuild build-for-testing -project FlashChars.xcodeproj -scheme FlashChars \
     -destination "id=$DEVICE" -allowProvisioningUpdates -derivedDataPath "$DD" -quiet
 xcrun devicectl device capture screenrecording --device "$DEVICE" --destination "$OUT" \
-    --duration 120 &
+    --duration 200 &
 REC=$!
 sleep 5
 TEST_RUNNER_REVIEW_DEMO=1 xcodebuild test-without-building -project FlashChars.xcodeproj \

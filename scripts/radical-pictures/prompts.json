@@ -20,8 +20,8 @@
  {
   "number": 4,
   "char": "丿",
-  "subject": "a streaking comet",
-  "prompt": "A single comet with a long glowing tail sweeping diagonally across a night sky."
+  "subject": "a slanted stick",
+  "prompt": "A single long wooden stick leaning diagonally from lower right to upper left, a plain straight slanted pole, nothing else in the scene."
  },
  {
   "number": 5,
@@ -75,7 +75,7 @@
   "number": 13,
   "char": "冂",
   "subject": "a wide empty frame",
-  "prompt": "A wide open rectangular wooden frame, like a city boundary wall outline, standing empty on grass."
+  "prompt": "A wide open doorway-sized wooden gate frame standing in a green field, seen from the front, with a clear wide opening and a blue sky visible through it. No writing."
  },
  {
   "number": 14,
@@ -212,14 +212,14 @@
  {
   "number": 36,
   "char": "夕",
-  "subject": "a crescent moon at dusk",
-  "prompt": "A crescent evening moon rising over a dusk-colored landscape."
+  "subject": "a crescent moon over hills at dusk",
+  "prompt": "A thin crescent moon rising over soft rolling hills at dusk, purple and orange evening sky, the scene fills the whole picture to the edges."
  },
  {
   "number": 37,
   "char": "大",
   "subject": "a big person with arms wide",
-  "prompt": "A cartoon person standing with arms and legs spread wide to look big."
+  "prompt": "A happy child standing with both arms stretched wide apart and legs apart in a big X shape, face visible, simple clothes, full body."
  },
  {
   "number": 38,
@@ -243,7 +243,7 @@
   "number": 41,
   "char": "寸",
   "subject": "a hand measuring an inch",
-  "prompt": "A hand pinching thumb and finger together to show a very short length of one inch."
+  "prompt": "A hand holding a short wooden ruler-like stick against a small thumb-width length, thumb and forefinger pinching a very short gap. No numbers or markings with digits on it."
  },
  {
   "number": 42,
@@ -255,7 +255,7 @@
   "number": 43,
   "char": "尢",
   "subject": "a lame person walking",
-  "prompt": "A person with a bent leg walking with a cane."
+  "prompt": "A single small wilted flower with a drooping bent stem and limp petals, shown alone."
  },
  {
   "number": 44,
@@ -333,7 +333,7 @@
   "number": 56,
   "char": "弋",
   "subject": "a shooting arrow on a string",
-  "prompt": "A wooden dart with a string attached, stuck upright."
+  "prompt": "A small butterfly net held up with a butterfly caught inside it, only the net and the butterfly, no people, no writing."
  },
  {
   "number": 57,
@@ -393,7 +393,7 @@
   "number": 66,
   "char": "攴",
   "subject": "an open scroll",
-  "prompt": "A scholar's unrolled blank scroll lying beside an ink brush and inkstone."
+  "prompt": "A hand gently tapping a small drum with one finger, light tap, only a hand and a small round drum. No writing."
  },
  {
   "number": 67,
@@ -423,19 +423,19 @@
   "number": 71,
   "char": "无",
   "subject": "a person with nothing",
-  "prompt": "An empty open pair of hands showing nothing in them, a shrugging person."
+  "prompt": "An empty open cardboard box seen from slightly above, completely empty inside, nothing in it. No symbols, no writing."
  },
  {
   "number": 72,
   "char": "日",
-  "subject": "a person speaking",
-  "prompt": "A person speaking, with curved sound waves coming from the open mouth."
+  "subject": "the sun",
+  "prompt": "A big bright round yellow sun with short rays in a blue sky, shown alone. No face."
  },
  {
   "number": 73,
   "char": "曰",
-  "subject": "a person speaking",
-  "prompt": "A person's open mouth with a speech bubble containing nothing."
+  "subject": "a child talking",
+  "prompt": "A child talking, mouth open, with a clearly outlined empty round speech balloon above the head drawn with a thick dark outline, nothing inside the balloon, no letters."
  },
  {
   "number": 74,
@@ -524,8 +524,8 @@
  {
   "number": 88,
   "char": "父",
-  "subject": "a father",
-  "prompt": "A friendly cartoon father holding a stick, standing with his child."
+  "subject": "a father and child",
+  "prompt": "A smiling father holding hands with his small child, both standing together, warm and friendly. No sticks."
  },
  {
   "number": 89,
@@ -567,7 +567,7 @@
   "number": 95,
   "char": "玄",
   "subject": "a dark mysterious spiral",
-  "prompt": "A deep dark purple swirling spiral of mystery, like deep water."
+  "prompt": "A deep round well seen from above looking straight down into dark water far below, stone rim around it, no spiral, no text."
  },
  {
   "number": 96,
@@ -615,7 +615,7 @@
   "number": 103,
   "char": "疋",
   "subject": "a foot and a bolt of cloth",
-  "prompt": "A rolled bolt of fabric standing upright next to a foot."
+  "prompt": "A single roll of blue fabric (bolt of cloth) standing upright on a plain background, with its loose end unrolled a little. Nothing else, no foot, no legs."
  },
  {
   "number": 104,
@@ -632,8 +632,8 @@
  {
   "number": 106,
   "char": "白",
-  "subject": "a white swan feather",
-  "prompt": "A bright pure white feather."
+  "subject": "a white snowman",
+  "prompt": "A bright white snowman on a soft light-blue background, clearly outlined, shown alone, no writing."
  },
  {
   "number": 107,
@@ -663,7 +663,7 @@
   "number": 111,
   "char": "矢",
   "subject": "an arrow",
-  "prompt": "A single wooden arrow with feather fletching, alone on a plain background."
+  "prompt": "A single straight arrow with a clear pointed metal arrowhead and feathered tail, lying diagonally across the frame, shown alone."
  },
  {
   "number": 112,
@@ -681,7 +681,7 @@
   "number": 114,
   "char": "禸",
   "subject": "a rump with a tail",
-  "prompt": "A rear view of an animal with a short tail."
+  "prompt": "A hen seen from behind showing its rounded rump and tail feathers, simple and clear."
  },
  {
   "number": 115,
@@ -753,7 +753,7 @@
   "number": 126,
   "char": "而",
   "subject": "a beard",
-  "prompt": "A man's soft wispy beard and whiskers, close up."
+  "prompt": "Two simple objects, a red apple and a yellow banana, joined side by side touching each other on a plain table. No writing."
  },
  {
   "number": 127,
@@ -783,19 +783,19 @@
   "number": 131,
   "char": "臣",
   "subject": "an official in a hat",
-  "prompt": "A dignified official in a robe and tall hat, bowing."
+  "prompt": "A child dressed as a royal minister in a simple red robe bowing politely with hands together in front, friendly face, Chinese-style hat."
  },
  {
   "number": 132,
   "char": "自",
   "subject": "a nose pointing to self",
-  "prompt": "A person's finger pointing at their own nose."
+  "prompt": "A smiling child pointing with a finger to his own nose, face and upper body visible."
  },
  {
   "number": 133,
   "char": "至",
   "subject": "an arrow arriving at the ground",
-  "prompt": "A bird arrow landing in the ground, arrived at its target."
+  "prompt": "A small bird landing on a branch, arriving, wings spread, with a clear destination nest; single bird only, no arrows."
  },
  {
   "number": 134,
@@ -813,7 +813,7 @@
   "number": 136,
   "char": "舛",
   "subject": "two feet stepping opposite",
-  "prompt": "Two feet pointing in opposite directions, as if turning away."
+  "prompt": "Two children standing back to back facing opposite directions, each looking away from the other, simple clothes."
  },
  {
   "number": 137,
@@ -825,7 +825,7 @@
   "number": 138,
   "char": "艮",
   "subject": "a person looking back",
-  "prompt": "A person turned and looking back over their shoulder, stubborn."
+  "prompt": "A child standing stubbornly still and looking back over the shoulder with arms crossed, full body, simple clothes."
  },
  {
   "number": 139,
@@ -944,8 +944,8 @@
  {
   "number": 158,
   "char": "身",
-  "subject": "a body torso",
-  "prompt": "A human body torso, with a pregnant belly in profile."
+  "subject": "a child's whole body",
+  "prompt": "A smiling child standing facing forward, fully dressed in a t-shirt and shorts, full body visible, showing head, torso and legs."
  },
  {
   "number": 159,
@@ -1005,7 +1005,7 @@
   "number": 168,
   "char": "長",
   "subject": "a long haired old man",
-  "prompt": "A person with extremely long flowing hair, tall."
+  "prompt": "A very long wooden pole or very long train of linked train carts stretching across the whole width of the picture, clearly long, shown from the side. No people."
  },
  {
   "number": 169,
@@ -1125,7 +1125,7 @@
   "number": 188,
   "char": "骨",
   "subject": "a bone",
-  "prompt": "A large white bone and a skeleton hand."
+  "prompt": "A white skeleton bone (single large dog bone) drawn with a clear dark-brown outline on a soft light-blue background."
  },
  {
   "number": 189,
@@ -1196,8 +1196,8 @@
  {
   "number": 200,
   "char": "麻",
-  "subject": "hemp plants",
-  "prompt": "Tall green hemp plants with spreading leaves in a field."
+  "subject": "flax rope and twine",
+  "prompt": "A bundle of pale tan flax or hemp rope coiled together beside a ball of twine. Rope and fibre only, no leaves, no plants."
  },
  {
   "number": 201,
@@ -1214,8 +1214,8 @@
  {
   "number": 203,
   "char": "黑",
-  "subject": "black color",
-  "prompt": "A black cat on a dark background."
+  "subject": "a black crow",
+  "prompt": "A glossy black crow standing on a bare branch, plain off-white background around it."
  },
  {
   "number": 204,
