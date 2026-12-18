@@ -19,6 +19,16 @@ final class Store {
     /// A result or error to show the user.
     private(set) var message: String?
 
+    #if DEBUG
+    /// What StoreKit returned, for UI tests to report when a device behaves differently.
+    private(set) var debugLog: [String] = []
+    #endif
+    private func note(_ line: String) {
+        #if DEBUG
+        debugLog.append(line)
+        #endif
+    }
+
     private let clock: @Sendable () -> Date
     private var forced: Entitlement?
 
@@ -89,15 +99,19 @@ final class Store {
         }
         var unlocked = false
         var trialStart: Date?
-        for await result in Transaction.currentEntitlements {
-            guard case .verified(let transaction) = result, transaction.revocationDate == nil else { continue }
-            switch transaction.productID {
-            case Self.unlockID: unlocked = true
-            case Self.trialID: trialStart = min(trialStart ?? transaction.purchaseDate, transaction.purchaseDate)
-            default: break
+        // Each product's latest transaction, not Transaction.currentEntitlements: on a device
+        // under a StoreKit test session that list stayed empty right after a successful purchase.
+        for id in [Self.unlockID, Self.trialID] {
+            guard let result = await Transaction.latest(for: id) else { continue }
+            switch result {
+            case .verified(let t): note("latest verified \(t.productID) \(t.purchaseDate)")
+            case .unverified(let t, let error): note("latest UNVERIFIED \(t.productID): \(error)")
             }
+            guard case .verified(let transaction) = result, transaction.revocationDate == nil else { continue }
+            if id == Self.unlockID { unlocked = true } else { trialStart = transaction.originalPurchaseDate }
         }
         entitlement = Entitlement.evaluate(unlocked: unlocked, trialPurchasedAt: trialStart, now: now)
+        note("refresh -> \(String(describing: entitlement)) at \(now)")
     }
 
     func startTrial() async {
@@ -131,7 +145,9 @@ final class Store {
         defer { isWorking = false }
         message = nil
         do {
-            switch try await product.purchase() {
+            let result = try await product.purchase()
+            note("purchase \(product.id) -> \(result)")
+            switch result {
             case .success(let verification):
                 switch verification {
                 case .verified(let transaction):

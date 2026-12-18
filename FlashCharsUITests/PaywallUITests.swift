@@ -42,7 +42,9 @@ final class PaywallUITests: XCTestCase {
         let start = app.buttons["paywall-start-trial"]
         XCTAssertTrue(start.waitForExistence(timeout: 15))
         start.tap()
-        XCTAssertTrue(app.tabBars.firstMatch.waitForExistence(timeout: 10))
+        let opened = app.tabBars.firstMatch.waitForExistence(timeout: 10)
+        let debug = app.descendants(matching: .any)["paywall-debug"]
+        XCTAssertTrue(opened, "StoreKit said: \(debug.exists ? debug.label : "-")")
         openSettings(app)
         let status = app.staticTexts["settings-trial-status"]
         XCTAssertTrue(status.waitForExistence(timeout: 5))

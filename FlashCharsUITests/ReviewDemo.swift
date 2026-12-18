@@ -163,7 +163,7 @@ final class ReviewDemo: XCTestCase {
         // Camera: label what the camera sees; tap a label to break the word down.
         // On a phone the first visit asks for camera access.
         open(app, "Camera")
-        let allow = XCUIApplication(bundleIdentifier: "com.apple.springboard").buttons["Allow"]
+        let allow = XCUIApplication(bundleIdentifier: "com.apple.springboard").buttons["Allow"].firstMatch
         if allow.waitForExistence(timeout: 4) { pause(); allow.tap() }
         let chip = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'camera-label-'")).firstMatch
         if chip.waitForExistence(timeout: 20) {

@@ -29,6 +29,12 @@ struct PaywallView: View {
                         .multilineTextAlignment(.center)
                         .accessibilityIdentifier("paywall-message")
                 }
+                #if DEBUG
+                Color.clear.frame(width: 1, height: 1)
+                    .accessibilityElement()
+                    .accessibilityLabel(store.debugLog.joined(separator: " | "))
+                    .accessibilityIdentifier("paywall-debug")
+                #endif
             }
             .padding(.horizontal, 24)
             .padding(.bottom, 32)
