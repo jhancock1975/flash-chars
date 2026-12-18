@@ -21,6 +21,8 @@ struct FlashCharsApp: App {
 }
 
 enum Settings {
+    static let privacyPolicyURL = URL(string: "https://flashchars.com/privacy.html")!
+
     static let timerEnabledKey = "timerEnabled"
     static let timerSecondsKey = "timerSeconds"
     static let defaultTimerSeconds = 10
