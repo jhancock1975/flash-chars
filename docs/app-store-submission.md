@@ -10,8 +10,10 @@ Project facts:
 - `IPHONEOS_DEPLOYMENT_TARGET = 18.0` (nothing here needs iOS 26 APIs, so the
   installed base is not cut down the way pockterm's 26.5 target cut it)
 - `GENERATE_INFOPLIST_FILE = YES`; Info.plist keys are `INFOPLIST_KEY_*` build settings
-- Device family `1` (iPhone only; iPads run it in compatibility mode, so no
-  iPad screenshots are required)
+- Device family `1,2` (iPhone and iPad, all four iPad orientations), so the
+  store needs a 13" iPad screenshot set as well as the 6.9" iPhone set
+- `NSCameraUsageDescription` for the Camera tab; the photo button uses the system
+  picker, which needs no photo library permission
 - The Xcode project is generated from `project.yml` by `xcodegen generate`.
   The generated `FlashChars.xcodeproj` is committed too, so Xcode alone can open it.
 
@@ -65,9 +67,9 @@ Project facts:
 5. **Pricing**: free, or set a price.
 6. **App Privacy**: Data Not Collected; privacy policy URL above.
 7. Metadata from `docs/app-store-metadata.md`.
-8. Screenshots: 6.9" iPhone (1320×2868). Capture on the iPhone 17 Pro Max
-   simulator with `xcrun simctl io booted screenshot`. (No iPad set is needed
-   while the device family is iPhone only.)
+8. Screenshots: 6.9" iPhone (1320×2868) and 13" iPad (2064×2752), both from
+   `CAMERA_IMAGE=$PWD/scripts/store-camera-street.jpg scripts/store-screenshots`.
+   Upload them as the `APP_IPHONE_67` and `APP_IPAD_PRO_3GEN_129` sets.
 
 ## 4. Build, upload, submit
 
