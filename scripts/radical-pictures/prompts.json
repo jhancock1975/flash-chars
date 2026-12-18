@@ -1,0 +1,1286 @@
+[
+ {
+  "number": 1,
+  "char": "一",
+  "subject": "a single red apple",
+  "prompt": "One single shiny red apple sitting alone in the center of an empty table."
+ },
+ {
+  "number": 2,
+  "char": "丨",
+  "subject": "a tall bamboo pole",
+  "prompt": "A single tall, perfectly straight bamboo pole standing vertically from bottom to top of the frame."
+ },
+ {
+  "number": 3,
+  "char": "丶",
+  "subject": "a drop of ink",
+  "prompt": "A single round drop of black ink falling onto a sheet of white paper, leaving one small dot."
+ },
+ {
+  "number": 4,
+  "char": "丿",
+  "subject": "a streaking comet",
+  "prompt": "A single comet with a long glowing tail sweeping diagonally across a night sky."
+ },
+ {
+  "number": 5,
+  "char": "乙",
+  "subject": "a swallow in flight",
+  "prompt": "A small swallow bird curving through the air in a graceful swoop."
+ },
+ {
+  "number": 6,
+  "char": "亅",
+  "subject": "a fishing hook",
+  "prompt": "A single curved metal fishing hook hanging on a short line, shown alone."
+ },
+ {
+  "number": 7,
+  "char": "二",
+  "subject": "two eggs",
+  "prompt": "Exactly two brown eggs sitting side by side on a plain surface."
+ },
+ {
+  "number": 8,
+  "char": "亠",
+  "subject": "a lid on a pot",
+  "prompt": "A round cooking pot with its lid lifted slightly above it, showing the top cover and a knob."
+ },
+ {
+  "number": 9,
+  "char": "人",
+  "subject": "a standing person",
+  "prompt": "A friendly cartoon adult person in side view, standing and walking, simple clothing."
+ },
+ {
+  "number": 10,
+  "char": "儿",
+  "subject": "a walking person's legs",
+  "prompt": "A pair of long legs in trousers striding mid-walk, seen from the side."
+ },
+ {
+  "number": 11,
+  "char": "入",
+  "subject": "a person entering a door",
+  "prompt": "A small person walking inward through an open doorway into a house."
+ },
+ {
+  "number": 12,
+  "char": "八",
+  "subject": "eight pebbles dividing",
+  "prompt": "Eight smooth pebbles arranged in two groups of four, fanning apart left and right."
+ },
+ {
+  "number": 13,
+  "char": "冂",
+  "subject": "a wide empty frame",
+  "prompt": "A wide open rectangular wooden frame, like a city boundary wall outline, standing empty on grass."
+ },
+ {
+  "number": 14,
+  "char": "冖",
+  "subject": "a cloth over a box",
+  "prompt": "A cloth draped over a wooden box so that it is completely covered."
+ },
+ {
+  "number": 15,
+  "char": "冫",
+  "subject": "a block of ice",
+  "prompt": "A clear, cracked block of ice with frost and sparkling ice crystals."
+ },
+ {
+  "number": 16,
+  "char": "几",
+  "subject": "a small low table",
+  "prompt": "A small low wooden tea table with short legs, shown alone."
+ },
+ {
+  "number": 17,
+  "char": "凵",
+  "subject": "an open pit container",
+  "prompt": "A wide open-topped ceramic bowl shaped receptacle, empty and seen slightly from above."
+ },
+ {
+  "number": 18,
+  "char": "刀",
+  "subject": "a kitchen knife",
+  "prompt": "A single Chinese kitchen knife with wooden handle lying on a cutting board, shown alone."
+ },
+ {
+  "number": 19,
+  "char": "力",
+  "subject": "a strong flexing arm",
+  "prompt": "A cartoon arm flexing a big muscle to show power."
+ },
+ {
+  "number": 20,
+  "char": "勹",
+  "subject": "a person wrapping a bundle",
+  "prompt": "A person bending over to wrap and hug a bundle of cloth in their arms."
+ },
+ {
+  "number": 21,
+  "char": "匕",
+  "subject": "a ladle spoon",
+  "prompt": "A single long wooden ladle spoon, shown alone."
+ },
+ {
+  "number": 22,
+  "char": "匚",
+  "subject": "an open box",
+  "prompt": "An open empty wooden box on its side with the lid off."
+ },
+ {
+  "number": 23,
+  "char": "匸",
+  "subject": "a person hiding behind a screen",
+  "prompt": "A cartoon person crouching hidden behind a folding screen, only the head peeking out."
+ },
+ {
+  "number": 24,
+  "char": "十",
+  "subject": "ten fingers",
+  "prompt": "Two open hands held up showing ten fingers."
+ },
+ {
+  "number": 25,
+  "char": "卜",
+  "subject": "a cracked turtle shell",
+  "prompt": "An ancient cracked tortoise shell used for fortune telling, with fine crack lines radiating from the heat, shown alone."
+ },
+ {
+  "number": 26,
+  "char": "卩",
+  "subject": "a stamp seal",
+  "prompt": "A carved stone seal stamp with a handle pressing red ink paste, shown alone with no markings visible."
+ },
+ {
+  "number": 27,
+  "char": "厂",
+  "subject": "a rocky cliff",
+  "prompt": "A steep rocky cliff face with an overhanging ledge."
+ },
+ {
+  "number": 28,
+  "char": "厶",
+  "subject": "a person keeping a secret",
+  "prompt": "A cartoon person cupping a hand to their mouth, whispering a secret with a finger over the lips."
+ },
+ {
+  "number": 29,
+  "char": "又",
+  "subject": "a hand reaching again",
+  "prompt": "A single open hand reaching out to grab something again and again, with repeating faint hand outlines."
+ },
+ {
+  "number": 30,
+  "char": "口",
+  "subject": "an open mouth",
+  "prompt": "A large open smiling human mouth with teeth and tongue, close up."
+ },
+ {
+  "number": 31,
+  "char": "囗",
+  "subject": "a walled enclosure",
+  "prompt": "A square courtyard surrounded on all sides by a high stone wall, seen from above."
+ },
+ {
+  "number": 32,
+  "char": "土",
+  "subject": "a mound of soil",
+  "prompt": "A heap of dark rich soil with a small seedling growing in it."
+ },
+ {
+  "number": 33,
+  "char": "士",
+  "subject": "a scholar in robes",
+  "prompt": "A dignified scholar in a long robe holding a scroll, standing upright."
+ },
+ {
+  "number": 34,
+  "char": "夂",
+  "subject": "a person walking downward",
+  "prompt": "A foot stepping slowly down a staircase from above, the leading foot descending."
+ },
+ {
+  "number": 35,
+  "char": "夊",
+  "subject": "a snail crawling slowly",
+  "prompt": "A snail crawling slowly along a path, showing slow movement."
+ },
+ {
+  "number": 36,
+  "char": "夕",
+  "subject": "a crescent moon at dusk",
+  "prompt": "A crescent evening moon rising over a dusk-colored landscape."
+ },
+ {
+  "number": 37,
+  "char": "大",
+  "subject": "a big person with arms wide",
+  "prompt": "A cartoon person standing with arms and legs spread wide to look big."
+ },
+ {
+  "number": 38,
+  "char": "女",
+  "subject": "a woman",
+  "prompt": "A friendly cartoon woman in a long traditional dress, kneeling with hands folded."
+ },
+ {
+  "number": 39,
+  "char": "子",
+  "subject": "a baby child",
+  "prompt": "A happy smiling baby child with chubby cheeks, in a swaddle."
+ },
+ {
+  "number": 40,
+  "char": "宀",
+  "subject": "a house roof",
+  "prompt": "A traditional tiled house roof with eaves, seen from the front."
+ },
+ {
+  "number": 41,
+  "char": "寸",
+  "subject": "a hand measuring an inch",
+  "prompt": "A hand pinching thumb and finger together to show a very short length of one inch."
+ },
+ {
+  "number": 42,
+  "char": "小",
+  "subject": "a tiny pile of sand",
+  "prompt": "A tiny pile of small sand grains in three small heaps, showing smallness."
+ },
+ {
+  "number": 43,
+  "char": "尢",
+  "subject": "a lame person walking",
+  "prompt": "A person with a bent leg walking with a cane."
+ },
+ {
+  "number": 44,
+  "char": "尸",
+  "subject": "a lying sleeping body",
+  "prompt": "A person lying stiffly on their back asleep under a blanket."
+ },
+ {
+  "number": 45,
+  "char": "屮",
+  "subject": "a sprouting seedling",
+  "prompt": "A tiny green sprout just emerging from the earth with two small leaves."
+ },
+ {
+  "number": 46,
+  "char": "山",
+  "subject": "a mountain",
+  "prompt": "Three jagged mountain peaks with snow tops."
+ },
+ {
+  "number": 47,
+  "char": "巛",
+  "subject": "a flowing river",
+  "prompt": "A wide winding river flowing between green banks, seen from above."
+ },
+ {
+  "number": 48,
+  "char": "工",
+  "subject": "a carpenter's square",
+  "prompt": "A carpenter's right angle square tool with a hammer next to it, as for work."
+ },
+ {
+  "number": 49,
+  "char": "己",
+  "subject": "a person pointing to themselves",
+  "prompt": "A cartoon person pointing a thumb at their own chest."
+ },
+ {
+  "number": 50,
+  "char": "巾",
+  "subject": "a cloth towel",
+  "prompt": "A folded cloth towel hanging over a bar."
+ },
+ {
+  "number": 51,
+  "char": "干",
+  "subject": "a shield",
+  "prompt": "A round wooden shield standing alone on a plain background."
+ },
+ {
+  "number": 52,
+  "char": "幺",
+  "subject": "a spool of thread",
+  "prompt": "A tiny spool of fine silk thread with a short loose end."
+ },
+ {
+  "number": 53,
+  "char": "广",
+  "subject": "a house on a cliff",
+  "prompt": "A small house built under a rocky cliff overhang."
+ },
+ {
+  "number": 54,
+  "char": "廴",
+  "subject": "a long stride",
+  "prompt": "A person taking one long stride on a road, one leg far forward."
+ },
+ {
+  "number": 55,
+  "char": "廾",
+  "subject": "two hands",
+  "prompt": "Two hands raised together side by side, palms up."
+ },
+ {
+  "number": 56,
+  "char": "弋",
+  "subject": "a shooting arrow on a string",
+  "prompt": "A wooden dart with a string attached, stuck upright."
+ },
+ {
+  "number": 57,
+  "char": "弓",
+  "subject": "a bow",
+  "prompt": "A single wooden archery bow strung, shown alone."
+ },
+ {
+  "number": 58,
+  "char": "彐",
+  "subject": "a pig's snout",
+  "prompt": "A close view of a pig's pink snout, with two nostrils."
+ },
+ {
+  "number": 59,
+  "char": "彡",
+  "subject": "long flowing hair",
+  "prompt": "Strands of long flowing silky hair in three streaks."
+ },
+ {
+  "number": 60,
+  "char": "彳",
+  "subject": "footprints on a path",
+  "prompt": "A line of three footprints on a sandy trail, showing steps."
+ },
+ {
+  "number": 61,
+  "char": "心",
+  "subject": "a heart",
+  "prompt": "A realistic cartoon human heart shape in red, with a gentle glow."
+ },
+ {
+  "number": 62,
+  "char": "戈",
+  "subject": "a halberd",
+  "prompt": "A single ancient halberd with long wooden shaft, alone on a plain background."
+ },
+ {
+  "number": 63,
+  "char": "戶",
+  "subject": "a door",
+  "prompt": "A single wooden single-leaf door with a round handle, closed."
+ },
+ {
+  "number": 64,
+  "char": "手",
+  "subject": "a hand",
+  "prompt": "An open human hand with five fingers, palm facing the viewer."
+ },
+ {
+  "number": 65,
+  "char": "支",
+  "subject": "a hand with a branch",
+  "prompt": "A hand holding a thin tree branch."
+ },
+ {
+  "number": 66,
+  "char": "攴",
+  "subject": "an open scroll",
+  "prompt": "A scholar's unrolled blank scroll lying beside an ink brush and inkstone."
+ },
+ {
+  "number": 67,
+  "char": "文",
+  "subject": "an open book of literature",
+  "prompt": "A scholar's open book with blank decorated pages and an ink brush."
+ },
+ {
+  "number": 68,
+  "char": "斗",
+  "subject": "a ladle dipper",
+  "prompt": "A long-handled wooden dipper scoop measuring grain."
+ },
+ {
+  "number": 69,
+  "char": "斤",
+  "subject": "an axe",
+  "prompt": "A single wood-chopping axe stuck in a chopping block, shown alone."
+ },
+ {
+  "number": 70,
+  "char": "方",
+  "subject": "a square courtyard",
+  "prompt": "A perfectly square stone-paved courtyard seen from above, with equal sides."
+ },
+ {
+  "number": 71,
+  "char": "无",
+  "subject": "a person with nothing",
+  "prompt": "An empty open pair of hands showing nothing in them, a shrugging person."
+ },
+ {
+  "number": 72,
+  "char": "日",
+  "subject": "a person speaking",
+  "prompt": "A person speaking, with curved sound waves coming from the open mouth."
+ },
+ {
+  "number": 73,
+  "char": "曰",
+  "subject": "a person speaking",
+  "prompt": "A person's open mouth with a speech bubble containing nothing."
+ },
+ {
+  "number": 74,
+  "char": "月",
+  "subject": "the moon",
+  "prompt": "A round full moon in a night sky with stars."
+ },
+ {
+  "number": 75,
+  "char": "木",
+  "subject": "a tree",
+  "prompt": "A single tall tree with spreading branches, green leaves and visible roots."
+ },
+ {
+  "number": 76,
+  "char": "欠",
+  "subject": "a yawning person",
+  "prompt": "A person yawning with open mouth, tired and lacking energy."
+ },
+ {
+  "number": 77,
+  "char": "止",
+  "subject": "a footprint stopping",
+  "prompt": "A single bare foot planted firmly on the ground beside a stop-like pause."
+ },
+ {
+  "number": 78,
+  "char": "歹",
+  "subject": "a dead branch",
+  "prompt": "A withered, dry, leafless dead tree branch against a pale sky."
+ },
+ {
+  "number": 79,
+  "char": "殳",
+  "subject": "a wooden mallet",
+  "prompt": "A heavy wooden mallet with a long handle, alone."
+ },
+ {
+  "number": 80,
+  "char": "毋",
+  "subject": "a hand saying no",
+  "prompt": "A hand held up in a firm stop gesture, palm outward."
+ },
+ {
+  "number": 81,
+  "char": "比",
+  "subject": "two people side by side",
+  "prompt": "Two cartoon people standing side by side, close together, comparing heights."
+ },
+ {
+  "number": 82,
+  "char": "毛",
+  "subject": "a tuft of animal fur",
+  "prompt": "A soft tuft of brown animal fur and a single feather."
+ },
+ {
+  "number": 83,
+  "char": "氏",
+  "subject": "a family clan banner",
+  "prompt": "A tribal family banner hanging on a pole with plain emblem."
+ },
+ {
+  "number": 84,
+  "char": "气",
+  "subject": "rising steam",
+  "prompt": "Curling white steam rising from a hot cup."
+ },
+ {
+  "number": 85,
+  "char": "水",
+  "subject": "flowing water",
+  "prompt": "A stream of clear blue water flowing and splashing over rocks."
+ },
+ {
+  "number": 86,
+  "char": "火",
+  "subject": "a flame",
+  "prompt": "A bright orange campfire flame burning on logs."
+ },
+ {
+  "number": 87,
+  "char": "爪",
+  "subject": "a claw",
+  "prompt": "A bird of prey's talon gripping a branch, with claw curled."
+ },
+ {
+  "number": 88,
+  "char": "父",
+  "subject": "a father",
+  "prompt": "A friendly cartoon father holding a stick, standing with his child."
+ },
+ {
+  "number": 89,
+  "char": "爻",
+  "subject": "crossed divination sticks",
+  "prompt": "Many thin crossed bamboo sticks scattered on a table for fortune telling."
+ },
+ {
+  "number": 90,
+  "char": "爿",
+  "subject": "half a split log",
+  "prompt": "A log split in half lengthwise, showing the wood grain."
+ },
+ {
+  "number": 91,
+  "char": "片",
+  "subject": "a thin slice of wood",
+  "prompt": "A single thin slice of wood plank, flat, alone."
+ },
+ {
+  "number": 92,
+  "char": "牙",
+  "subject": "a tooth",
+  "prompt": "A large clean white molar tooth with roots."
+ },
+ {
+  "number": 93,
+  "char": "牛",
+  "subject": "a cow",
+  "prompt": "A friendly cow standing in a green field, with horns."
+ },
+ {
+  "number": 94,
+  "char": "犬",
+  "subject": "a dog",
+  "prompt": "A friendly cartoon dog sitting with floppy ears and wagging tail."
+ },
+ {
+  "number": 95,
+  "char": "玄",
+  "subject": "a dark mysterious spiral",
+  "prompt": "A deep dark purple swirling spiral of mystery, like deep water."
+ },
+ {
+  "number": 96,
+  "char": "玉",
+  "subject": "a jade stone",
+  "prompt": "A polished green jade gemstone pendant."
+ },
+ {
+  "number": 97,
+  "char": "瓜",
+  "subject": "a melon",
+  "prompt": "A ripe green melon growing on a vine with a curly tendril."
+ },
+ {
+  "number": 98,
+  "char": "瓦",
+  "subject": "a clay roof tile",
+  "prompt": "A curved clay roof tile and a clay pot."
+ },
+ {
+  "number": 99,
+  "char": "甘",
+  "subject": "a sweet candy",
+  "prompt": "A small sweet piece of candy with an open mouth tasting it."
+ },
+ {
+  "number": 100,
+  "char": "生",
+  "subject": "a growing sprout of life",
+  "prompt": "A green plant sprouting from the soil, growing, with new leaves."
+ },
+ {
+  "number": 101,
+  "char": "用",
+  "subject": "a toolbox in use",
+  "prompt": "A toolbox open with hammer and pliers ready for use on a workbench."
+ },
+ {
+  "number": 102,
+  "char": "田",
+  "subject": "a rice field",
+  "prompt": "A square rice field divided into plots, seen from above, with green crops."
+ },
+ {
+  "number": 103,
+  "char": "疋",
+  "subject": "a foot and a bolt of cloth",
+  "prompt": "A rolled bolt of fabric standing upright next to a foot."
+ },
+ {
+  "number": 104,
+  "char": "疒",
+  "subject": "a sick person in bed",
+  "prompt": "A person lying sick in bed with a thermometer and an ice pack on forehead."
+ },
+ {
+  "number": 105,
+  "char": "癶",
+  "subject": "two feet walking apart",
+  "prompt": "Two bare feet walking apart in opposite directions."
+ },
+ {
+  "number": 106,
+  "char": "白",
+  "subject": "a white swan feather",
+  "prompt": "A bright pure white feather."
+ },
+ {
+  "number": 107,
+  "char": "皮",
+  "subject": "a patch of animal hide",
+  "prompt": "A piece of animal skin pelt stretched flat."
+ },
+ {
+  "number": 108,
+  "char": "皿",
+  "subject": "a shallow dish",
+  "prompt": "A shallow wide ceramic dish, empty, seen from the side."
+ },
+ {
+  "number": 109,
+  "char": "目",
+  "subject": "an eye",
+  "prompt": "A large human eye, open, with long lashes and a brown iris."
+ },
+ {
+  "number": 110,
+  "char": "矛",
+  "subject": "a spear",
+  "prompt": "A single long spear alone on a plain background."
+ },
+ {
+  "number": 111,
+  "char": "矢",
+  "subject": "an arrow",
+  "prompt": "A single wooden arrow with feather fletching, alone on a plain background."
+ },
+ {
+  "number": 112,
+  "char": "石",
+  "subject": "a stone rock",
+  "prompt": "A big gray boulder rock on the ground."
+ },
+ {
+  "number": 113,
+  "char": "示",
+  "subject": "an altar table",
+  "prompt": "A stone altar table with incense burner and offerings."
+ },
+ {
+  "number": 114,
+  "char": "禸",
+  "subject": "a rump with a tail",
+  "prompt": "A rear view of an animal with a short tail."
+ },
+ {
+  "number": 115,
+  "char": "禾",
+  "subject": "a stalk of grain",
+  "prompt": "A single golden stalk of rice with heavy drooping grain."
+ },
+ {
+  "number": 116,
+  "char": "穴",
+  "subject": "a cave",
+  "prompt": "A dark cave opening in a hillside."
+ },
+ {
+  "number": 117,
+  "char": "立",
+  "subject": "a person standing",
+  "prompt": "A person standing upright on the ground with arms at sides."
+ },
+ {
+  "number": 118,
+  "char": "竹",
+  "subject": "a bamboo",
+  "prompt": "A grove of green bamboo stalks with leaves."
+ },
+ {
+  "number": 119,
+  "char": "米",
+  "subject": "rice",
+  "prompt": "A bowl of white cooked rice with scattered raw rice grains."
+ },
+ {
+  "number": 120,
+  "char": "糸",
+  "subject": "silk thread",
+  "prompt": "A skein of shiny colored silk thread."
+ },
+ {
+  "number": 121,
+  "char": "缶",
+  "subject": "a clay jar",
+  "prompt": "A large earthen clay jar with narrow neck, alone."
+ },
+ {
+  "number": 122,
+  "char": "网",
+  "subject": "a fishing net",
+  "prompt": "A fishing net draped and spread out, with floats."
+ },
+ {
+  "number": 123,
+  "char": "羊",
+  "subject": "a sheep",
+  "prompt": "A fluffy white sheep with curled horns on grass."
+ },
+ {
+  "number": 124,
+  "char": "羽",
+  "subject": "a feather",
+  "prompt": "A pair of bird wings with long colorful feathers."
+ },
+ {
+  "number": 125,
+  "char": "老",
+  "subject": "an old person",
+  "prompt": "A kindly elderly person with white hair and a walking cane."
+ },
+ {
+  "number": 126,
+  "char": "而",
+  "subject": "a beard",
+  "prompt": "A man's soft wispy beard and whiskers, close up."
+ },
+ {
+  "number": 127,
+  "char": "耒",
+  "subject": "a plow",
+  "prompt": "A wooden farm plow with a long handle turning the soil."
+ },
+ {
+  "number": 128,
+  "char": "耳",
+  "subject": "an ear",
+  "prompt": "A large human ear, close up, in profile."
+ },
+ {
+  "number": 129,
+  "char": "聿",
+  "subject": "a writing brush",
+  "prompt": "A calligraphy writing brush held in a hand, with ink."
+ },
+ {
+  "number": 130,
+  "char": "肉",
+  "subject": "a piece of meat",
+  "prompt": "A fresh slice of cooked meat roast on a plate."
+ },
+ {
+  "number": 131,
+  "char": "臣",
+  "subject": "an official in a hat",
+  "prompt": "A dignified official in a robe and tall hat, bowing."
+ },
+ {
+  "number": 132,
+  "char": "自",
+  "subject": "a nose pointing to self",
+  "prompt": "A person's finger pointing at their own nose."
+ },
+ {
+  "number": 133,
+  "char": "至",
+  "subject": "an arrow arriving at the ground",
+  "prompt": "A bird arrow landing in the ground, arrived at its target."
+ },
+ {
+  "number": 134,
+  "char": "臼",
+  "subject": "a stone mortar",
+  "prompt": "A stone mortar bowl with a pestle for grinding grain."
+ },
+ {
+  "number": 135,
+  "char": "舌",
+  "subject": "a tongue",
+  "prompt": "A person sticking out their tongue, close up on mouth."
+ },
+ {
+  "number": 136,
+  "char": "舛",
+  "subject": "two feet stepping opposite",
+  "prompt": "Two feet pointing in opposite directions, as if turning away."
+ },
+ {
+  "number": 137,
+  "char": "舟",
+  "subject": "a boat",
+  "prompt": "A wooden boat sailing on blue water."
+ },
+ {
+  "number": 138,
+  "char": "艮",
+  "subject": "a person looking back",
+  "prompt": "A person turned and looking back over their shoulder, stubborn."
+ },
+ {
+  "number": 139,
+  "char": "色",
+  "subject": "a colorful palette",
+  "prompt": "A painter's palette with different bright color blobs."
+ },
+ {
+  "number": 140,
+  "char": "艸",
+  "subject": "grass",
+  "prompt": "A patch of green blades of grass with small flowers."
+ },
+ {
+  "number": 141,
+  "char": "虍",
+  "subject": "a tiger",
+  "prompt": "A striped tiger with fierce yet friendly face."
+ },
+ {
+  "number": 142,
+  "char": "虫",
+  "subject": "an insect",
+  "prompt": "A cute friendly caterpillar and beetle on a leaf."
+ },
+ {
+  "number": 143,
+  "char": "血",
+  "subject": "a bowl of red liquid",
+  "prompt": "A shallow ceremonial bowl filled with bright red liquid on a table."
+ },
+ {
+  "number": 144,
+  "char": "行",
+  "subject": "a crossroads street",
+  "prompt": "A crossroads of two streets with a pedestrian going along."
+ },
+ {
+  "number": 145,
+  "char": "衣",
+  "subject": "a piece of clothing",
+  "prompt": "A traditional folded robe with sleeves."
+ },
+ {
+  "number": 146,
+  "char": "襾",
+  "subject": "a lid over a basket",
+  "prompt": "A woven basket with a wide flat lid cover."
+ },
+ {
+  "number": 147,
+  "char": "見",
+  "subject": "an eye seeing",
+  "prompt": "A person looking through a telescope seeing far."
+ },
+ {
+  "number": 148,
+  "char": "角",
+  "subject": "an animal horn",
+  "prompt": "A curved animal horn, like a ram's, alone."
+ },
+ {
+  "number": 149,
+  "char": "言",
+  "subject": "a person speaking words",
+  "prompt": "A person speaking aloud with sound waves from their open mouth."
+ },
+ {
+  "number": 150,
+  "char": "谷",
+  "subject": "a mountain valley",
+  "prompt": "A deep green valley with a stream between two mountains."
+ },
+ {
+  "number": 151,
+  "char": "豆",
+  "subject": "a bean",
+  "prompt": "A pod of fresh green beans split open, with beans."
+ },
+ {
+  "number": 152,
+  "char": "豕",
+  "subject": "a pig",
+  "prompt": "A pink farm pig standing in a muddy pen."
+ },
+ {
+  "number": 153,
+  "char": "豸",
+  "subject": "a tiger-like big cat",
+  "prompt": "A sleek spotted big cat crouching, ready to pounce."
+ },
+ {
+  "number": 154,
+  "char": "貝",
+  "subject": "a sea shell",
+  "prompt": "A pretty spiral seashell and shiny pearl."
+ },
+ {
+  "number": 155,
+  "char": "赤",
+  "subject": "a red tomato",
+  "prompt": "A bright red ripe tomato, entirely vivid red, with a green stem."
+ },
+ {
+  "number": 156,
+  "char": "走",
+  "subject": "a running person",
+  "prompt": "A person running fast with arms swinging."
+ },
+ {
+  "number": 157,
+  "char": "足",
+  "subject": "a foot",
+  "prompt": "A bare human foot, side view."
+ },
+ {
+  "number": 158,
+  "char": "身",
+  "subject": "a body torso",
+  "prompt": "A human body torso, with a pregnant belly in profile."
+ },
+ {
+  "number": 159,
+  "char": "車",
+  "subject": "a cart",
+  "prompt": "A wooden two-wheeled cart pulled with a rope."
+ },
+ {
+  "number": 160,
+  "char": "辛",
+  "subject": "a spicy chili pepper",
+  "prompt": "A hot red chili pepper with green stem, steaming."
+ },
+ {
+  "number": 161,
+  "char": "辰",
+  "subject": "a morning rooster",
+  "prompt": "A rooster crowing at early dawn sunrise."
+ },
+ {
+  "number": 162,
+  "char": "辵",
+  "subject": "a person walking on a road",
+  "prompt": "A person walking on a long winding road."
+ },
+ {
+  "number": 163,
+  "char": "邑",
+  "subject": "a walled city",
+  "prompt": "A walled city with gate towers and rooftops."
+ },
+ {
+  "number": 164,
+  "char": "酉",
+  "subject": "a wine jar",
+  "prompt": "A clay wine jar with stopper and pouring cup."
+ },
+ {
+  "number": 165,
+  "char": "釆",
+  "subject": "an animal paw print",
+  "prompt": "A wild animal pawprint pressed in mud, with a hand picking it out."
+ },
+ {
+  "number": 166,
+  "char": "里",
+  "subject": "a village lane",
+  "prompt": "A quiet village lane with houses along a path and farmland."
+ },
+ {
+  "number": 167,
+  "char": "金",
+  "subject": "gold bars",
+  "prompt": "A stack of shiny gold bars and nuggets."
+ },
+ {
+  "number": 168,
+  "char": "長",
+  "subject": "a long haired old man",
+  "prompt": "A person with extremely long flowing hair, tall."
+ },
+ {
+  "number": 169,
+  "char": "門",
+  "subject": "a gate",
+  "prompt": "A pair of wooden double doors of a gate, open."
+ },
+ {
+  "number": 170,
+  "char": "阜",
+  "subject": "a hill mound",
+  "prompt": "A grassy earth mound hill with steps up."
+ },
+ {
+  "number": 171,
+  "char": "隶",
+  "subject": "a hand catching a tail",
+  "prompt": "A hand catching the tail of a running animal."
+ },
+ {
+  "number": 172,
+  "char": "隹",
+  "subject": "a sparrow",
+  "prompt": "A small plump sparrow perched on a branch with a short tail."
+ },
+ {
+  "number": 173,
+  "char": "雨",
+  "subject": "rain",
+  "prompt": "Rain clouds with raindrops falling."
+ },
+ {
+  "number": 174,
+  "char": "靑",
+  "subject": "a blue-green feather",
+  "prompt": "A single iridescent blue-green peacock feather."
+ },
+ {
+  "number": 175,
+  "char": "非",
+  "subject": "two wings opposing",
+  "prompt": "Two bird wings spread apart facing opposite directions, opposing each other."
+ },
+ {
+  "number": 176,
+  "char": "面",
+  "subject": "a human face",
+  "prompt": "A smiling face, front view, with eyes, nose and mouth."
+ },
+ {
+  "number": 177,
+  "char": "革",
+  "subject": "tanned leather",
+  "prompt": "A tanned brown leather hide with stitching."
+ },
+ {
+  "number": 178,
+  "char": "韋",
+  "subject": "tanned leather straps",
+  "prompt": "Wrapped leather straps tied around a bundle."
+ },
+ {
+  "number": 179,
+  "char": "韭",
+  "subject": "leeks",
+  "prompt": "A bunch of green leeks with white bases."
+ },
+ {
+  "number": 180,
+  "char": "音",
+  "subject": "a drum making sound",
+  "prompt": "A drum being struck with sound waves rippling outward."
+ },
+ {
+  "number": 181,
+  "char": "頁",
+  "subject": "a page of paper",
+  "prompt": "A single sheet of paper with a bent corner."
+ },
+ {
+  "number": 182,
+  "char": "風",
+  "subject": "wind",
+  "prompt": "Wind blowing leaves and bending trees."
+ },
+ {
+  "number": 183,
+  "char": "飛",
+  "subject": "a flying bird",
+  "prompt": "A bird flying with outstretched wings."
+ },
+ {
+  "number": 184,
+  "char": "食",
+  "subject": "food on a plate",
+  "prompt": "A plate with rice, vegetables and a bowl for a meal."
+ },
+ {
+  "number": 185,
+  "char": "首",
+  "subject": "a head",
+  "prompt": "A person's head with hair, in profile."
+ },
+ {
+  "number": 186,
+  "char": "香",
+  "subject": "fragrant incense",
+  "prompt": "A stick of incense burning with fragrant smoke curling."
+ },
+ {
+  "number": 187,
+  "char": "馬",
+  "subject": "a horse",
+  "prompt": "A galloping horse with flowing mane."
+ },
+ {
+  "number": 188,
+  "char": "骨",
+  "subject": "a bone",
+  "prompt": "A large white bone and a skeleton hand."
+ },
+ {
+  "number": 189,
+  "char": "高",
+  "subject": "a tall tower",
+  "prompt": "A very tall pagoda tower with many levels."
+ },
+ {
+  "number": 190,
+  "char": "髟",
+  "subject": "long hair ornament",
+  "prompt": "Long hanging strands of hair and a hairpin."
+ },
+ {
+  "number": 191,
+  "char": "鬥",
+  "subject": "two fighters",
+  "prompt": "Two cartoon rams butting heads in a friendly contest."
+ },
+ {
+  "number": 192,
+  "char": "鬯",
+  "subject": "an ancient wine vessel",
+  "prompt": "An ornate ancient bronze wine vessel with a handle and three legs."
+ },
+ {
+  "number": 193,
+  "char": "鬲",
+  "subject": "a three-legged cauldron",
+  "prompt": "A small three-hollow-legged cooking pot on a stove."
+ },
+ {
+  "number": 194,
+  "char": "鬼",
+  "subject": "a friendly ghost",
+  "prompt": "A friendly cartoon ghost in a white sheet, smiling."
+ },
+ {
+  "number": 195,
+  "char": "魚",
+  "subject": "a fish",
+  "prompt": "A goldfish swimming in clear water."
+ },
+ {
+  "number": 196,
+  "char": "鳥",
+  "subject": "a long-tailed songbird",
+  "prompt": "A long-tailed songbird perched on a branch with colorful plumage."
+ },
+ {
+  "number": 197,
+  "char": "鹵",
+  "subject": "rock salt",
+  "prompt": "A pile of rock salt crystals in a salt pan."
+ },
+ {
+  "number": 198,
+  "char": "鹿",
+  "subject": "a deer",
+  "prompt": "A deer with antlers standing in a forest."
+ },
+ {
+  "number": 199,
+  "char": "麥",
+  "subject": "wheat",
+  "prompt": "A bundle of golden wheat ears."
+ },
+ {
+  "number": 200,
+  "char": "麻",
+  "subject": "hemp plants",
+  "prompt": "Tall green hemp plants with spreading leaves in a field."
+ },
+ {
+  "number": 201,
+  "char": "黃",
+  "subject": "yellow color",
+  "prompt": "A field of bright yellow flowers."
+ },
+ {
+  "number": 202,
+  "char": "黍",
+  "subject": "millet",
+  "prompt": "A hanging head of golden millet grain."
+ },
+ {
+  "number": 203,
+  "char": "黑",
+  "subject": "black color",
+  "prompt": "A black cat on a dark background."
+ },
+ {
+  "number": 204,
+  "char": "黹",
+  "subject": "embroidered cloth",
+  "prompt": "A piece of embroidered cloth with a needle and thread."
+ },
+ {
+  "number": 205,
+  "char": "黽",
+  "subject": "a frog",
+  "prompt": "A green frog sitting on a lily pad."
+ },
+ {
+  "number": 206,
+  "char": "鼎",
+  "subject": "a bronze cauldron",
+  "prompt": "A large ancient bronze three-legged cauldron."
+ },
+ {
+  "number": 207,
+  "char": "鼓",
+  "subject": "a drum",
+  "prompt": "A big round red drum with two drumsticks."
+ },
+ {
+  "number": 208,
+  "char": "鼠",
+  "subject": "a rat",
+  "prompt": "A small gray mouse with whiskers holding a piece of cheese."
+ },
+ {
+  "number": 209,
+  "char": "鼻",
+  "subject": "a nose",
+  "prompt": "A large human nose, close up in front view."
+ },
+ {
+  "number": 210,
+  "char": "齊",
+  "subject": "neatly even rows",
+  "prompt": "Rows of rice stalks planted in perfectly even lines."
+ },
+ {
+  "number": 211,
+  "char": "齒",
+  "subject": "teeth",
+  "prompt": "A wide smile showing neat rows of teeth."
+ },
+ {
+  "number": 212,
+  "char": "龍",
+  "subject": "a dragon",
+  "prompt": "A friendly Chinese dragon winding through clouds."
+ },
+ {
+  "number": 213,
+  "char": "龜",
+  "subject": "a turtle",
+  "prompt": "A turtle with domed shell walking."
+ },
+ {
+  "number": 214,
+  "char": "龠",
+  "subject": "a panpipe flute",
+  "prompt": "A set of bamboo panpipes of graduated lengths tied together."
+ }
+]

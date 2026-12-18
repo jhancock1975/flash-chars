@@ -281,6 +281,14 @@ private struct RadicalPicture: View {
         Group {
             if let image = Self.load(radical.number) {
                 Image(uiImage: image).resizable().scaledToFit().frame(maxWidth: .infinity, maxHeight: .infinity)
+                    // Abstract radicals (一 "one" as one apple) need the word to make sense.
+                    .overlay(alignment: .bottom) {
+                        Text(radical.shortMeaning)
+                            .font(.headline)
+                            .padding(.horizontal, 12).padding(.vertical, 6)
+                            .background(.thinMaterial, in: .capsule)
+                            .padding(10)
+                    }
             } else {
                 VStack(spacing: 10) {
                     Image(systemName: "photo.artframe").font(.system(size: 56)).foregroundStyle(.secondary)
