@@ -9,7 +9,7 @@ settings:
     DEVELOPMENT_TEAM: 5H22F8M69N
     SWIFT_VERSION: "6.0"
     MARKETING_VERSION: "1.0"
-    CURRENT_PROJECT_VERSION: "2"
+    CURRENT_PROJECT_VERSION: "3"
     IPHONEOS_DEPLOYMENT_TARGET: "18.0"
 targets:
   FlashChars:
@@ -17,6 +17,8 @@ targets:
     platform: iOS
     sources:
       - path: FlashChars
+        excludes:
+          - Store/FlashChars.storekit
     settings:
       base:
         PRODUCT_NAME: FlashChars
@@ -49,7 +51,10 @@ targets:
   FlashCharsUITests:
     type: bundle.ui-testing
     platform: iOS
-    sources: [FlashCharsUITests]
+    sources:
+      - FlashCharsUITests
+      - path: FlashChars/Store/FlashChars.storekit
+        buildPhase: resources
     dependencies:
       - target: FlashChars
     settings:
@@ -64,5 +69,8 @@ schemes:
         FlashChars: all
         FlashCharsTests: [test]
         FlashCharsUITests: [test]
+    run:
+      storeKitConfiguration: FlashChars/Store/FlashChars.storekit
     test:
       targets: [FlashCharsTests, FlashCharsUITests]
+      storeKitConfiguration: FlashChars/Store/FlashChars.storekit

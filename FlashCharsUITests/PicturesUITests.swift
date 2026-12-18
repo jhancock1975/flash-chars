@@ -8,7 +8,7 @@ final class PicturesUITests: XCTestCase {
 
     private func launch(_ args: [String] = []) -> XCUIApplication {
         let app = XCUIApplication()
-        app.launchArguments = ["-uiTestRadical", "75", "-uiTestResetSettings", "YES"] + args
+        app.launchArguments = ["-uiTestEntitlement", "unlocked", "-uiTestRadical", "75", "-uiTestResetSettings", "YES"] + args
         app.launch()
         app.tabBars.buttons["Pictures"].tap()
         XCTAssertTrue(app.descendants(matching: .any)["pictures-card"].waitForExistence(timeout: 5))

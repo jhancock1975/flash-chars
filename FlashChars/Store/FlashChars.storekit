@@ -1,0 +1,41 @@
+{
+  "identifier" : "7C1F0A52-3B1E-4E0B-9F0D-5A1A1C2B3D4E",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "0.0",
+      "familyShareable" : false,
+      "internalID" : "6848800001",
+      "localizations" : [
+        {
+          "description" : "Use every feature free for 3 days.",
+          "displayName" : "3-day Trial",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "flashchars.trial.3day",
+      "referenceName" : "3-day Trial",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "1.00",
+      "familyShareable" : true,
+      "internalID" : "6848800002",
+      "localizations" : [
+        {
+          "description" : "Unlock every feature for good.",
+          "displayName" : "Unlock Flash Chars",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "flashchars.unlock",
+      "referenceName" : "Unlock",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_storefront" : "USA"
+  },
+  "subscriptionGroups" : [],
+  "version" : { "major" : 3, "minor" : 0 }
+}

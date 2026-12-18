@@ -1,3 +1,4 @@
+import StoreKitTest
 import XCTest
 
 /// A paced walk through every feature, for the screen recording App Review asks for.
@@ -36,12 +37,34 @@ final class ReviewDemo: XCTestCase {
         pause(0.4)
     }
 
-    func testWalkthrough() {
-        UIPasteboard.general.string = "我愛台灣"
+    func testWalkthrough() throws {
+        // A fresh App Store account: the trial starts through the real purchase sheet.
+        let session = try SKTestSession(configurationFileNamed: "FlashChars")
+        session.resetToDefaultState()
+        session.clearTransactions()
+        session.disableDialogs = false
+
         let app = XCUIApplication()
         app.launchArguments = ["-uiTestRadical", "75", "-uiTestResetSettings", "YES",
                                "-uiTestPictures", "85,86,75"]  // Practice: 木. Pictures: 水, 火, 木.
         app.launch()
+        let start = app.buttons["paywall-start-trial"]
+        // The test store can miss the very first request after an install; the paywall offers Retry.
+        for _ in 0..<4 where !start.waitForExistence(timeout: 8) {
+            if app.buttons["paywall-retry"].exists { app.buttons["paywall-retry"].tap() }
+        }
+        XCTAssertTrue(start.exists)
+        pause(3)
+        start.tap()
+        let springboard = XCUIApplication(bundleIdentifier: "com.apple.springboard")
+        let purchase = springboard.buttons["Purchase"]
+        XCTAssertTrue(purchase.waitForExistence(timeout: 10))
+        pause(2)
+        purchase.tap()
+        let ok = springboard.buttons["OK"]
+        XCTAssertTrue(ok.waitForExistence(timeout: 10))
+        pause(1.5)
+        ok.tap()
         XCTAssertTrue(app.staticTexts["practice-radical"].waitForExistence(timeout: 10))
         pause(2)
 
@@ -125,11 +148,14 @@ final class ReviewDemo: XCTestCase {
         field.typeText("\n")
         pause(4)
 
-        // Paste a phrase.
+        // A whole phrase.
         app.buttons["Clear"].tap()
         pause()
-        app.buttons["Paste"].tap()
+        // Typed, not pasted: Paste would show whatever is on the phone's clipboard.
+        field.tap()
+        field.typeText("我愛台灣")
         XCTAssertTrue(app.staticTexts["decompose-root"].waitForExistence(timeout: 10))
+        field.typeText("\n")
         pause(3)
         app.swipeUp()
         pause(2.5)
@@ -159,6 +185,9 @@ final class ReviewDemo: XCTestCase {
         pause(0.6)
         stepper.buttons.element(boundBy: 1).tap()
         pause(2)
+        XCTAssertTrue(app.staticTexts["settings-trial-status"].label.contains("left"))
+        app.swipeDown()
+        pause(3)
         open(app, "Practice")
         XCTAssertTrue(app.staticTexts["practice-countdown"].waitForExistence(timeout: 3))
         pause(3)

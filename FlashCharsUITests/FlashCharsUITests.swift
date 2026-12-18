@@ -7,7 +7,7 @@ final class FlashCharsUITests: XCTestCase {
     private func launch(_ args: [String] = []) -> XCUIApplication {
         let app = XCUIApplication()
         // 木 (radical 75, ㄇㄨˋ) every time, timer off unless a test turns it on.
-        app.launchArguments = ["-uiTestRadical", "75", "-uiTestResetSettings", "YES"] + args
+        app.launchArguments = ["-uiTestEntitlement", "unlocked", "-uiTestRadical", "75", "-uiTestResetSettings", "YES"] + args
         app.launch()
         return app
     }

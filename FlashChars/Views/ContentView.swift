@@ -2,8 +2,27 @@ import SwiftUI
 
 struct ContentView: View {
     @State private var router = AppRouter()
+    @State private var store = Store()
+    @Environment(\.scenePhase) private var scenePhase
 
     var body: some View {
+        Group {
+            switch store.entitlement {
+            case nil:
+                ProgressView()
+            case .notStarted?, .expired?:
+                PaywallView()
+            case .trial?, .unlocked?:
+                tabs
+            }
+        }
+        .environment(store)
+        .onChange(of: scenePhase) { _, phase in
+            if phase == .active { Task { await store.refresh() } }
+        }
+    }
+
+    private var tabs: some View {
         TabView(selection: $router.screen) {
             Tab("Practice", systemImage: "rectangle.on.rectangle.angled", value: .practice) {
                 PracticeView(isOnScreen: router.screen == .practice)

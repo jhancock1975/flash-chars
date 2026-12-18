@@ -11,7 +11,7 @@ final class CameraUITests: XCTestCase {
             throw XCTSkip("CAMERA_UITEST_IMAGE not set")
         }
         let app = XCUIApplication()
-        app.launchArguments = ["-uiTestCameraImage", path, "-uiTestResetSettings", "YES"]
+        app.launchArguments = ["-uiTestEntitlement", "unlocked", "-uiTestCameraImage", path, "-uiTestResetSettings", "YES"]
         if UIDevice.current.userInterfaceIdiom == .pad { XCUIDevice.shared.orientation = .landscapeLeft }
         app.launch()
         let tab = app.tabBars.buttons["Camera"]
