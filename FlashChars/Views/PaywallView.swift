@@ -73,6 +73,7 @@ struct PaywallView: View {
                     .buttonStyle(.borderedProminent)
                     .accessibilityIdentifier("paywall-retry")
                 restoreButton
+                privacyLink
             }
         case .ready:
             if let price = store.displayPrice { purchaseControls(price: price) }
@@ -106,6 +107,7 @@ struct PaywallView: View {
             .controlSize(.large)
             .accessibilityIdentifier("paywall-unlock")
             restoreButton
+            privacyLink
         }
         .disabled(store.isWorking)
     }
@@ -114,5 +116,11 @@ struct PaywallView: View {
         Button("Restore Purchases") { Task { await store.restore() } }
             .disabled(store.isWorking)
             .accessibilityIdentifier("paywall-restore")
+    }
+
+    private var privacyLink: some View {
+        Link("Privacy Policy", destination: Settings.privacyPolicyURL)
+            .font(.footnote)
+            .accessibilityIdentifier("paywall-privacy")
     }
 }

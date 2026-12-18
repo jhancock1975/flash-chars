@@ -34,6 +34,7 @@ final class PaywallUITests: XCTestCase {
         XCTAssertTrue(disclosure.label.contains("$1.00"))
         XCTAssertTrue(app.buttons["paywall-start-trial"].exists)
         XCTAssertTrue(app.buttons["paywall-unlock"].label.contains("$1.00"))
+        XCTAssertTrue(app.descendants(matching: .any)["paywall-privacy"].exists, "privacy policy link on the paywall")
         XCTAssertFalse(app.tabBars.firstMatch.exists)
     }
 
@@ -59,6 +60,9 @@ final class PaywallUITests: XCTestCase {
         XCTAssertTrue(app.tabBars.firstMatch.waitForExistence(timeout: 10))
         openSettings(app)
         XCTAssertTrue(app.staticTexts["settings-trial-status"].label.contains("Unlocked"))
+        let privacy = app.descendants(matching: .any)["settings-privacy"]
+        for _ in 0..<5 where !privacy.isHittable { app.swipeUp() }
+        XCTAssertTrue(privacy.exists, "privacy policy link in Settings")
     }
 
     func testExpiredShowsTheEndedPaywall() {
@@ -68,6 +72,7 @@ final class PaywallUITests: XCTestCase {
         XCTAssertTrue(app.buttons["paywall-unlock"].waitForExistence(timeout: 15))
         XCTAssertTrue(app.staticTexts["paywall-disclosure"].label.contains("one-time $1.00"))
         XCTAssertTrue(app.buttons["paywall-restore"].exists)
+        XCTAssertTrue(app.descendants(matching: .any)["paywall-privacy"].exists, "privacy policy link after the trial ends")
         XCTAssertFalse(app.buttons["paywall-start-trial"].exists)
         XCTAssertFalse(app.tabBars.firstMatch.exists)
     }
