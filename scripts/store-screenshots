@@ -1,6 +1,8 @@
 #!/bin/bash
 # Capture App Store screenshots into build/store-screenshots/<device>/:
-# 6.9" iPhone (1320x2868) and 13" iPad (2064x2752).
+# 6.9" iPhone (1320x2868) and 13" iPad (2064x2752), on simulators of their own:
+#   xcrun simctl create "FlashChars Shots iPhone" "iPhone 17 Pro Max"
+#   xcrun simctl create "FlashChars Shots iPad" "iPad Pro 13-inch (M5)"
 #   CAMERA_IMAGE=$PWD/scripts/store-camera-street.jpg scripts/store-screenshots [iphone|ipad]
 # The Camera shot needs CAMERA_IMAGE; the street scene there was made with Z-Image-Turbo.
 set -euo pipefail
@@ -32,6 +34,6 @@ PY
     xcrun simctl status_bar "$udid" clear
     xcrun simctl shutdown "$udid"
 }
-[[ "${1:-iphone}" == ipad ]] || shoot "${IPHONE:-iPhone 17 Pro Max}" iphone
-[[ "${1:-ipad}" == iphone ]] || shoot "${IPAD:-iPad Pro 13-inch (M5)}" ipad
+[[ "${1:-iphone}" == ipad ]] || shoot "${IPHONE:-FlashChars Shots iPhone}" iphone
+[[ "${1:-ipad}" == iphone ]] || shoot "${IPAD:-FlashChars Shots iPad}" ipad
 for f in "$OUT"/*/*.png; do echo "$f $(sips -g pixelWidth -g pixelHeight "$f" | awk '/pixel/{printf "%s ", $2}')"; done

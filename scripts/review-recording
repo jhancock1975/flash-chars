@@ -11,8 +11,12 @@ DD=build/dd-device
 mkdir -p "$(dirname "$OUT")"
 xcodebuild build-for-testing -project FlashChars.xcodeproj -scheme FlashChars \
     -destination "id=$DEVICE" -allowProvisioningUpdates -derivedDataPath "$DD" -quiet
+# Warm-up, not recorded: the StoreKit test store can fail the first request after an install.
+xcodebuild test-without-building -project FlashChars.xcodeproj -scheme FlashChars \
+    -destination "id=$DEVICE" -derivedDataPath "$DD" \
+    -only-testing:FlashCharsUITests/PaywallUITests/testFreshInstallShowsPaywallWithDisclosure -quiet || true
 xcrun devicectl device capture screenrecording --device "$DEVICE" --destination "$OUT" \
-    --duration 200 &
+    --duration 240 &
 REC=$!
 sleep 5
 TEST_RUNNER_REVIEW_DEMO=1 xcodebuild test-without-building -project FlashChars.xcodeproj \

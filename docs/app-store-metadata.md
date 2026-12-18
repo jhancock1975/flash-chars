@@ -37,7 +37,10 @@ BREAK CHARACTERS DOWN
 - Parts with no character of their own are named the way teachers name them,
   such as 愛字頭, the top of 愛
 
-Works on iPhone and iPad, fully offline. No account, no ads, no tracking. Open source under the Apache 2.0 licence.
+FREE FOR 3 DAYS
+Try everything free for 3 days, then unlock Flash Chars for good with one purchase. No subscription.
+
+Works on iPhone and iPad, and works offline once the trial has started. No account, no ads, no tracking. Open source under the Apache 2.0 licence.
 
 ## Keywords (max 100)
 chinese,radicals,zhuyin,bopomofo,traditional,hanzi,kanji,flashcards,taiwan,mandarin,部首,注音
@@ -58,7 +61,11 @@ Education (secondary: Reference)
 2026 John Hancock
 
 ## Price
-$1.00 one-time purchase (US base price; Apple sets the other regions). The Paid
-Apps Agreement, bank account and W-9 were completed on 2026-12-17.
+Free download. Two non-consumable in-app purchases:
+- `flashchars.trial.3day` "3-day Trial", $0, the Guideline 3.1.1 time-based trial
+  (3 days from the transaction's purchase date)
+- `flashchars.unlock` "Unlock Flash Chars", $1.00 (proceeds $0.85), unlocks for good
+When the trial ends without the unlock, the app shows only the paywall.
+The Paid Apps Agreement, bank account and W-9 were completed on 2026-12-17.
 Available in every territory except mainland China, which needs a security
 assessment and AIGC filing first.

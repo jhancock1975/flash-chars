@@ -1,3 +1,4 @@
+import StoreKitTest
 import XCTest
 
 /// App Store screenshots. Skipped in normal runs; scripts/store-screenshots runs it
@@ -12,7 +13,7 @@ final class StoreScreenshots: XCTestCase {
 
     private func launch(radical: Int, _ args: [String] = []) -> XCUIApplication {
         let app = XCUIApplication()
-        app.launchArguments = ["-uiTestRadical", "\(radical)", "-uiTestResetSettings", "YES"] + args
+        app.launchArguments = ["-uiTestEntitlement", "unlocked", "-uiTestRadical", "\(radical)", "-uiTestResetSettings", "YES"] + args
         app.launch()
         return app
     }
@@ -28,6 +29,23 @@ final class StoreScreenshots: XCTestCase {
         a.name = name
         a.lifetime = .keepAlways
         add(a)
+    }
+
+    /// Products must load for the price to show, so this runs against a StoreKit test session.
+    func test0Paywall() throws {
+        let session = try SKTestSession(configurationFileNamed: "FlashChars")
+        session.resetToDefaultState(); session.clearTransactions(); session.disableDialogs = true
+        let app = XCUIApplication()
+        app.launchArguments = ["-uiTestResetSettings", "YES"]    // the cleared session means no trial yet
+        app.launch()
+        // A freshly booted simulator's store can miss the first request; the paywall offers Retry.
+        let disclosure = app.staticTexts["paywall-disclosure"]
+        for _ in 0..<4 where !disclosure.waitForExistence(timeout: 8) {
+            if app.buttons["paywall-retry"].exists { app.buttons["paywall-retry"].tap() }
+        }
+        XCTAssertTrue(disclosure.exists)
+        XCTAssertTrue(app.buttons["paywall-start-trial"].waitForExistence(timeout: 5))
+        save(app, "0-paywall")
     }
 
     func test1Practice() {

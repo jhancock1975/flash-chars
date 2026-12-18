@@ -7,9 +7,12 @@ struct SettingsView: View {
     @AppStorage(Settings.picturesTimerEnabledKey) private var picturesTimerEnabled = false
     @AppStorage(Settings.picturesTimerSecondsKey) private var picturesTimerSeconds = Settings.defaultTimerSeconds
 
+    @Environment(Store.self) private var store
+
     var body: some View {
         NavigationStack {
             Form {
+                trialSection
                 Section {
                     Toggle("Timed mode", isOn: $timerEnabled)
                         .accessibilityIdentifier("settings-timer-toggle")
@@ -49,6 +52,38 @@ struct SettingsView: View {
                 }
             }
             .navigationTitle("Settings")
+        }
+    }
+
+    @ViewBuilder private var trialSection: some View {
+        switch store.entitlement {
+        case .unlocked?:
+            Section {
+                Label("Unlocked \u{2014} thank you", systemImage: "checkmark.seal")
+                    .accessibilityIdentifier("settings-trial-status")
+            }
+        case .trial(let end)?:
+            Section {
+                Text("Free trial: \(Entitlement.timeLeft(until: end, now: store.now))")
+                    .accessibilityIdentifier("settings-trial-status")
+                Button(store.displayPrice.map { "Unlock for \($0)" } ?? "Unlock") {
+                    Task { await store.buyUnlock() }
+                }
+                .disabled(store.unlock == nil || store.isWorking)
+                .accessibilityIdentifier("settings-unlock")
+                Button("Restore Purchases") { Task { await store.restore() } }
+                    .disabled(store.isWorking)
+                    .accessibilityIdentifier("settings-restore")
+                if let message = store.message {
+                    Text(message).font(.footnote).foregroundStyle(.red)
+                }
+            } header: {
+                Text("Flash Chars")
+            } footer: {
+                Text("When the trial ends the app locks until you unlock it. One payment, no subscription.")
+            }
+        default:
+            EmptyView()
         }
     }
 }
