@@ -7,7 +7,7 @@ Flash Chars: Radicals & Zhuyin
 Learn the 214 radicals
 
 ## Promotional text (max 170)
-Drill all 214 Kangxi radicals in traditional characters, answering in zhuyin. Paste any character to see what it is made of. Free and open source.
+Drill all 214 Kangxi radicals in traditional characters, answering in zhuyin. Paste any character to see what it is made of. Open source.
 
 ## Description (max 4000)
 Flash Chars helps you learn the building blocks of traditional Chinese characters.
@@ -45,7 +45,7 @@ Education (secondary: Reference)
 2026 John Hancock
 
 ## Price
-Free. (A $1.00 price was set first, then dropped before submission rather than
-sign the Paid Apps Agreement; the $1.00 point exists if that changes.)
+$1.00 one-time purchase (US base price; Apple sets the other regions). The Paid
+Apps Agreement, bank account and W-9 were completed on 2026-12-17.
 Available in every territory except mainland China, which needs a security
 assessment and AIGC filing first.

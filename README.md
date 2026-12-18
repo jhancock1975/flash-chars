@@ -66,3 +66,12 @@ See [`docs/app-store-submission.md`](docs/app-store-submission.md) and
 
 Apache License 2.0; see [`LICENSE`](LICENSE). Bundled data is under its own terms;
 see [`NOTICE`](NOTICE).
+
+## Camera tab
+
+The Camera tab segments the live camera (or a photo) with Apple's Core ML build of
+DETR-ResNet50 (`FlashChars/Models/`, Apache 2.0, see NOTICE) and labels each region in
+Traditional Chinese. `FlashChars/Resources/camera-labels.tsv` is hand-written (English
+class name, Chinese, zhuyin) and is not generated; `CameraLabelTests` checks every
+character and reading against the character database. Nothing leaves the device.
+For UI tests, `-uiTestCameraImage /path.jpg` labels that image instead of the camera.

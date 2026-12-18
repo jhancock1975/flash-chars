@@ -1,7 +1,8 @@
 import XCTest
 
 /// App Store screenshots. Skipped in normal runs; scripts/store-screenshots runs it
-/// on the 6.9" iPhone 17 Pro Max simulator and saves the PNGs.
+/// on the 6.9" iPhone and the 13" iPad simulators and saves the PNGs. The Camera shot
+/// labels the photo in STORE_CAMERA_IMAGE, since the simulator has no camera.
 @MainActor
 final class StoreScreenshots: XCTestCase {
     override func setUp() async throws {
@@ -14,6 +15,12 @@ final class StoreScreenshots: XCTestCase {
         app.launchArguments = ["-uiTestRadical", "\(radical)", "-uiTestResetSettings", "YES"] + args
         app.launch()
         return app
+    }
+
+    /// iPhone has a tab bar; iPad's tabs sit along the top as plain buttons.
+    private func open(_ app: XCUIApplication, _ tab: String) {
+        let bar = app.tabBars.buttons[tab]
+        (bar.exists ? bar : app.buttons[tab].firstMatch).tap()
     }
 
     private func save(_ app: XCUIApplication, _ name: String) {
@@ -44,25 +51,52 @@ final class StoreScreenshots: XCTestCase {
         save(app, "3-timed")
     }
 
-    func test4BreakDown() {
+    func test4Pictures() {
+        let app = launch(radical: 75)                  // 木, a tree
+        open(app, "Pictures")
+        XCTAssertTrue(app.descendants(matching: .any)["pictures-card"].waitForExistence(timeout: 5))
+        let picker = app.segmentedControls["pictures-mode"]
+        XCTAssertTrue(picker.waitForExistence(timeout: 2))
+        picker.buttons["Pinyin"].tap()
+        let field = app.textFields["pictures-pinyin"]
+        XCTAssertTrue(field.waitForExistence(timeout: 2))
+        field.tap()
+        field.typeText("mu4\n")
+        XCTAssertTrue(app.staticTexts["pictures-outcome"].waitForExistence(timeout: 3))
+        save(app, "4-pictures")
+    }
+
+    func test5Camera() throws {
+        guard let path = ProcessInfo.processInfo.environment["STORE_CAMERA_IMAGE"], !path.isEmpty else {
+            throw XCTSkip("STORE_CAMERA_IMAGE not set")
+        }
+        let app = launch(radical: 1, ["-uiTestCameraImage", path])
+        open(app, "Camera")
+        let chip = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'camera-label-'")).firstMatch
+        XCTAssertTrue(chip.waitForExistence(timeout: 30))
+        sleep(1)
+        save(app, "5-camera")
+    }
+
+    func test6BreakDown() {
         let app = launch(radical: 1)
-        app.tabBars.buttons["Break Down"].tap()
+        open(app, "Break Down")
         let field = app.textFields["decompose-input"]
         XCTAssertTrue(field.waitForExistence(timeout: 5))
         field.tap()
         field.typeText("學\n")
         XCTAssertTrue(app.staticTexts["decompose-root"].waitForExistence(timeout: 10))
-        save(app, "4-breakdown")
+        save(app, "6-breakdown")
     }
 
-    func test5Phrase() {
+    func test7Phrase() {
         let app = launch(radical: 1)
-        app.tabBars.buttons["Break Down"].tap()
+        open(app, "Break Down")
         let field = app.textFields["decompose-input"]
         XCTAssertTrue(field.waitForExistence(timeout: 5))
         field.tap()
         field.typeText("語言\n")
         XCTAssertTrue(app.staticTexts["decompose-root"].waitForExistence(timeout: 10))
-        save(app, "5-phrase")
+        save(app, "7-phrase")
     }
 }

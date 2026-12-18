@@ -17,10 +17,30 @@ final class ReviewDemo: XCTestCase {
         for k in keys { app.buttons["key-\(k)"].tap(); pause(0.5) }
     }
 
+    /// iPhone has a tab bar; iPad's tabs sit along the top as plain buttons.
+    private func open(_ app: XCUIApplication, _ tab: String) {
+        let bar = app.tabBars.buttons[tab]
+        (bar.exists ? bar : app.buttons[tab].firstMatch).tap()
+    }
+
+    /// One straight stroke in a square centred on the (wide) canvas, in unit coordinates,
+    /// so the character keeps its proportions.
+    private func stroke(_ canvas: XCUIElement, _ from: (Double, Double), _ to: (Double, Double)) {
+        let f = canvas.frame
+        let side = min(f.width, f.height) * 0.9
+        let origin = canvas.coordinate(withNormalizedOffset: .zero)
+        func point(_ p: (Double, Double)) -> XCUICoordinate {
+            origin.withOffset(CGVector(dx: (f.width - side) / 2 + p.0 * side, dy: (f.height - side) / 2 + p.1 * side))
+        }
+        point(from).press(forDuration: 0.05, thenDragTo: point(to))
+        pause(0.4)
+    }
+
     func testWalkthrough() {
         UIPasteboard.general.string = "我愛台灣"
         let app = XCUIApplication()
-        app.launchArguments = ["-uiTestRadical", "75", "-uiTestResetSettings", "YES"]  // 木 first
+        app.launchArguments = ["-uiTestRadical", "75", "-uiTestResetSettings", "YES",
+                               "-uiTestPictures", "85,86,75"]  // Practice: 木. Pictures: 水, 火, 木.
         app.launch()
         XCTAssertTrue(app.staticTexts["practice-radical"].waitForExistence(timeout: 10))
         pause(2)
@@ -52,8 +72,50 @@ final class ReviewDemo: XCTestCase {
         app.buttons["practice-next"].tap()
         pause(1.5)
 
+        // Pictures: name what the picture shows, three ways.
+        open(app, "Pictures")
+        let card = app.descendants(matching: .any)["pictures-card"]
+        XCTAssertTrue(card.waitForExistence(timeout: 5))
+        pause(2)
+        tapKeys(app, ["ㄕ", "ㄨ", "ㄟ", "ˇ"])                 // 水, water
+        app.buttons["pictures-check"].tap()
+        XCTAssertTrue(app.staticTexts["pictures-outcome"].waitForExistence(timeout: 3))
+        XCTAssertTrue(app.staticTexts["pictures-outcome"].label.contains("Correct"))
+        pause(2.5)
+        card.swipeLeft()                                   // 火, fire
+        pause(1.5)
+        let mode = app.segmentedControls["pictures-mode"]
+        mode.buttons["Pinyin"].tap()
+        let pinyin = app.textFields["pictures-pinyin"]
+        XCTAssertTrue(pinyin.waitForExistence(timeout: 2))
+        pinyin.tap()
+        pinyin.typeText("huo3")
+        pause()
+        pinyin.typeText("\n")
+        XCTAssertTrue(app.staticTexts["pictures-outcome"].waitForExistence(timeout: 3))
+        XCTAssertTrue(app.staticTexts["pictures-outcome"].label.contains("Correct"))
+        pause(2.5)
+        app.buttons["pictures-next"].tap()                 // 木, tree: trace it
+        pause(1.5)
+        mode.buttons["Write"].tap()
+        let canvas = app.descendants(matching: .any)["pictures-canvas"]
+        XCTAssertTrue(canvas.waitForExistence(timeout: 2))
+        pause()
+        stroke(canvas, (0.15, 0.35), (0.85, 0.35))
+        stroke(canvas, (0.5, 0.1), (0.5, 0.92))
+        stroke(canvas, (0.48, 0.38), (0.15, 0.78))
+        stroke(canvas, (0.52, 0.38), (0.85, 0.78))
+        app.buttons["pictures-check"].tap()
+        XCTAssertTrue(app.staticTexts["pictures-outcome"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["pictures-outcome"].label.contains("Correct"), "the traced 木")
+        pause(3)
+        card.swipeLeft()
+        pause(1.5)
+        card.swipeLeft()
+        pause(1.5)
+
         // Break Down: type a character.
-        app.tabBars.buttons["Break Down"].tap()
+        open(app, "Break Down")
         let field = app.textFields["decompose-input"]
         XCTAssertTrue(field.waitForExistence(timeout: 5))
         pause()
@@ -72,8 +134,21 @@ final class ReviewDemo: XCTestCase {
         app.swipeUp()
         pause(2.5)
 
+        // Camera: label what the camera sees; tap a label to break the word down.
+        // On a phone the first visit asks for camera access.
+        open(app, "Camera")
+        let allow = XCUIApplication(bundleIdentifier: "com.apple.springboard").buttons["Allow"]
+        if allow.waitForExistence(timeout: 4) { pause(); allow.tap() }
+        let chip = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'camera-label-'")).firstMatch
+        if chip.waitForExistence(timeout: 20) {
+            pause(4)
+            chip.tap()
+            XCTAssertTrue(app.descendants(matching: .any)["decompose-root"].waitForExistence(timeout: 5))
+            pause(3.5)
+        }
+
         // Settings: timed mode and seconds per radical.
-        app.tabBars.buttons["Settings"].tap()
+        open(app, "Settings")
         pause(2)
         let toggle = app.switches["settings-timer-toggle"]
         XCTAssertTrue(toggle.waitForExistence(timeout: 2))
@@ -84,7 +159,7 @@ final class ReviewDemo: XCTestCase {
         pause(0.6)
         stepper.buttons.element(boundBy: 1).tap()
         pause(2)
-        app.tabBars.buttons["Practice"].tap()
+        open(app, "Practice")
         XCTAssertTrue(app.staticTexts["practice-countdown"].waitForExistence(timeout: 3))
         pause(3)
     }

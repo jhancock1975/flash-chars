@@ -103,9 +103,13 @@ Each new upload of the same version needs a higher `CURRENT_PROJECT_VERSION`.
 - App record 6848726398 created in App Store Connect: "Flash Chars: Radicals & Zhuyin", SKU `flashchars`.
 - Build 1.0 (1) uploaded with `xcrun altool`; metadata, the age rating (all "none", 4+), categories,
   screenshots (`scripts/store-screenshots`), review notes and contact set through the API.
-- Free; available everywhere but mainland China.
+- $1.00 one-time purchase; available everywhere but mainland China.
 - App Privacy: Data Not Collected (published in the web UI).
 - Privacy policy and support at https://flashchars.com (`site/`, `scripts/deploy-site`).
 - Submitted for review 2026-12-17, released automatically on approval.
-- To charge later: sign the Paid Apps Agreement and add banking and tax details
-  (App Store Connect → Business), then set a price under Pricing and Availability.
+- Paid Apps Agreement, bank account and W-9 completed 2026-12-17; price set to $1.00
+  through the API (`appPriceSchedules`, US base territory).
+- App Review answered 1.0 (1) with Guideline 2.1 "Information Needed": a screen recording
+  on a physical device plus written answers about purpose, setup, external services,
+  regional differences, licensed material and in-app purchases. The recording is made
+  with `scripts/review-recording`; the answers go in the reply and in the review notes.

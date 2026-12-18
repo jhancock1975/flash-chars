@@ -1,28 +1,30 @@
 import SwiftUI
 
 struct DecomposeView: View {
-    @State private var text = ""
+    @Environment(AppRouter.self) private var router
     @State private var db: CharacterDatabase?
     @FocusState private var focused: Bool
 
     var body: some View {
+        @Bindable var router = router
+        let text = router.breakDownText
         NavigationStack {
             List {
                 Section {
                     HStack {
-                        TextField("Type or paste a character", text: $text)
+                        TextField("Type or paste a character", text: $router.breakDownText)
                             .font(.title2)
                             .focused($focused)
                             .submitLabel(.done)
                             .autocorrectionDisabled()
                             .accessibilityIdentifier("decompose-input")
                         if !text.isEmpty {
-                            Button { text = "" } label: { Image(systemName: "xmark.circle.fill") }
+                            Button { router.breakDownText = "" } label: { Image(systemName: "xmark.circle.fill") }
                                 .buttonStyle(.plain).foregroundStyle(.secondary)
                                 .accessibilityLabel("Clear")
                         }
                         PasteButton(payloadType: String.self) { strings in
-                            if let s = strings.first { text = s }
+                            if let s = strings.first { router.breakDownText = s }
                         }
                         .labelStyle(.iconOnly)
                         .buttonBorderShape(.capsule)

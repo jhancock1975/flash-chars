@@ -17,3 +17,13 @@ Unicode Character Database: Unihan and CJKRadicals.txt
   Copyright (c) 1991-2026 Unicode, Inc.
   Unicode License v3, reproduced in LICENSES/Unicode-3.0.txt.
   Readings are converted from pinyin to zhuyin by scripts/build_data.py.
+
+DETR (Meta, Apache 2.0); Core ML conversion by Apple (Apache 2.0)
+  FlashChars/Models/DETRResnet50SemanticSegmentationF16P8.mlpackage, from
+  https://huggingface.co/apple/coreml-detr-semantic-segmentation, used by the
+  Camera tab to segment what the camera sees. Runs on the device.
+
+Radical pictures (FlashChars/Resources/RadicalPictures/)
+  Generated for this project with Z-Image-Turbo (Tongyi-MAI, Apache 2.0),
+  https://huggingface.co/Tongyi-MAI/Z-Image-Turbo, run locally through mflux,
+  from the prompts in scripts/radical-pictures/prompts.json.

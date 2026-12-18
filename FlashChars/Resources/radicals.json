@@ -5,6 +5,9 @@
   "zhuyin": [
    "ㄧ"
   ],
+  "pinyin": [
+   "yī"
+  ],
   "meaning": "one; a, an; alone"
  },
  {
@@ -12,6 +15,9 @@
   "char": "丨",
   "zhuyin": [
    "ㄍㄨㄣˇ"
+  ],
+  "pinyin": [
+   "gǔn"
   ],
   "meaning": "(same as 〡 HANGZHOU NUMERAL ONE) number one; line"
  },
@@ -21,6 +27,9 @@
   "zhuyin": [
    "ㄓㄨˇ"
   ],
+  "pinyin": [
+   "zhǔ"
+  ],
   "meaning": "dot"
  },
  {
@@ -28,6 +37,9 @@
   "char": "丿",
   "zhuyin": [
    "ㄆㄧㄝˇ"
+  ],
+  "pinyin": [
+   "piě"
   ],
   "meaning": "line"
  },
@@ -37,6 +49,9 @@
   "zhuyin": [
    "ㄧˇ"
   ],
+  "pinyin": [
+   "yǐ"
+  ],
   "meaning": "second; 2nd heavenly stem"
  },
  {
@@ -44,6 +59,9 @@
   "char": "亅",
   "zhuyin": [
    "ㄐㄩㄝˊ"
+  ],
+  "pinyin": [
+   "jué"
   ],
   "meaning": "hook"
  },
@@ -53,6 +71,9 @@
   "zhuyin": [
    "ㄦˋ"
   ],
+  "pinyin": [
+   "èr"
+  ],
   "meaning": "two; twice"
  },
  {
@@ -60,6 +81,9 @@
   "char": "亠",
   "zhuyin": [
    "ㄊㄡˊ"
+  ],
+  "pinyin": [
+   "tóu"
   ],
   "meaning": "head"
  },
@@ -69,13 +93,22 @@
   "zhuyin": [
    "ㄖㄣˊ"
   ],
-  "meaning": "man; people; mankind; someone else"
+  "pinyin": [
+   "rén"
+  ],
+  "meaning": "man; people; mankind; someone else",
+  "variants": [
+   "亻"
+  ]
  },
  {
   "number": 10,
   "char": "儿",
   "zhuyin": [
    "ㄖㄣˊ"
+  ],
+  "pinyin": [
+   "rén"
   ],
   "meaning": "legs; walking man"
  },
@@ -85,6 +118,9 @@
   "zhuyin": [
    "ㄖㄨˋ"
   ],
+  "pinyin": [
+   "rù"
+  ],
   "meaning": "enter, come in(to), join"
  },
  {
@@ -92,6 +128,9 @@
   "char": "八",
   "zhuyin": [
    "ㄅㄚ"
+  ],
+  "pinyin": [
+   "bā"
   ],
   "meaning": "eight; all around, all sides"
  },
@@ -101,6 +140,9 @@
   "zhuyin": [
    "ㄐㄩㄥ"
   ],
+  "pinyin": [
+   "jiōng"
+  ],
   "meaning": "wide"
  },
  {
@@ -108,6 +150,9 @@
   "char": "冖",
   "zhuyin": [
    "ㄇㄧˋ"
+  ],
+  "pinyin": [
+   "mì"
   ],
   "meaning": "cover"
  },
@@ -117,6 +162,9 @@
   "zhuyin": [
    "ㄅㄧㄥ"
   ],
+  "pinyin": [
+   "bīng"
+  ],
   "meaning": "ice"
  },
  {
@@ -124,6 +172,9 @@
   "char": "几",
   "zhuyin": [
    "ㄐㄧ"
+  ],
+  "pinyin": [
+   "jī"
   ],
   "meaning": "small table"
  },
@@ -134,6 +185,10 @@
    "ㄎㄢˇ",
    "ㄑㄧㄢˇ"
   ],
+  "pinyin": [
+   "kǎn",
+   "qiǎn"
+  ],
   "meaning": "receptacle"
  },
  {
@@ -142,13 +197,22 @@
   "zhuyin": [
    "ㄉㄠ"
   ],
-  "meaning": "knife; old coin; measure"
+  "pinyin": [
+   "dāo"
+  ],
+  "meaning": "knife; old coin; measure",
+  "variants": [
+   "刂"
+  ]
  },
  {
   "number": 19,
   "char": "力",
   "zhuyin": [
    "ㄌㄧˋ"
+  ],
+  "pinyin": [
+   "lì"
   ],
   "meaning": "power, capability, influence"
  },
@@ -158,6 +222,9 @@
   "zhuyin": [
    "ㄅㄠ"
   ],
+  "pinyin": [
+   "bāo"
+  ],
   "meaning": "wrap"
  },
  {
@@ -165,6 +232,9 @@
   "char": "匕",
   "zhuyin": [
    "ㄅㄧˇ"
+  ],
+  "pinyin": [
+   "bǐ"
   ],
   "meaning": "spoon, ladle; knife, dirk"
  },
@@ -174,6 +244,9 @@
   "zhuyin": [
    "ㄈㄤ"
   ],
+  "pinyin": [
+   "fāng"
+  ],
   "meaning": "box"
  },
  {
@@ -181,6 +254,9 @@
   "char": "匸",
   "zhuyin": [
    "ㄒㄧˋ"
+  ],
+  "pinyin": [
+   "xì"
   ],
   "meaning": "box"
  },
@@ -190,6 +266,9 @@
   "zhuyin": [
    "ㄕˊ"
   ],
+  "pinyin": [
+   "shí"
+  ],
   "meaning": "ten, tenth; complete; perfect"
  },
  {
@@ -197,6 +276,9 @@
   "char": "卜",
   "zhuyin": [
    "ㄅㄨˇ"
+  ],
+  "pinyin": [
+   "bǔ"
   ],
   "meaning": "fortune telling; prophesy"
  },
@@ -206,6 +288,9 @@
   "zhuyin": [
    "ㄐㄧㄝˊ"
   ],
+  "pinyin": [
+   "jié"
+  ],
   "meaning": "seal"
  },
  {
@@ -213,6 +298,9 @@
   "char": "厂",
   "zhuyin": [
    "ㄏㄢˇ"
+  ],
+  "pinyin": [
+   "hǎn"
   ],
   "meaning": "cliff"
  },
@@ -222,6 +310,9 @@
   "zhuyin": [
    "ㄙ"
   ],
+  "pinyin": [
+   "sī"
+  ],
   "meaning": "private, secret"
  },
  {
@@ -229,6 +320,9 @@
   "char": "又",
   "zhuyin": [
    "ㄧㄡˋ"
+  ],
+  "pinyin": [
+   "yòu"
   ],
   "meaning": "and, also, again, in addition"
  },
@@ -238,6 +332,9 @@
   "zhuyin": [
    "ㄎㄡˇ"
   ],
+  "pinyin": [
+   "kǒu"
+  ],
   "meaning": "mouth; open end; entrance, gate"
  },
  {
@@ -245,6 +342,9 @@
   "char": "囗",
   "zhuyin": [
    "ㄨㄟˊ"
+  ],
+  "pinyin": [
+   "wéi"
   ],
   "meaning": "erect, proud; upright; bald"
  },
@@ -254,6 +354,9 @@
   "zhuyin": [
    "ㄊㄨˇ"
   ],
+  "pinyin": [
+   "tǔ"
+  ],
   "meaning": "soil, earth; items made of earth"
  },
  {
@@ -261,6 +364,9 @@
   "char": "士",
   "zhuyin": [
    "ㄕˋ"
+  ],
+  "pinyin": [
+   "shì"
   ],
   "meaning": "scholar, gentleman; soldier"
  },
@@ -270,6 +376,9 @@
   "zhuyin": [
    "ㄓˇ"
   ],
+  "pinyin": [
+   "zhǐ"
+  ],
   "meaning": "go"
  },
  {
@@ -277,6 +386,9 @@
   "char": "夊",
   "zhuyin": [
    "ㄙㄨㄟ"
+  ],
+  "pinyin": [
+   "suī"
   ],
   "meaning": "go slowly"
  },
@@ -287,6 +399,10 @@
    "ㄒㄧˋ",
    "ㄒㄧ"
   ],
+  "pinyin": [
+   "xì",
+   "xī"
+  ],
   "meaning": "evening, night, dusk; slanted"
  },
  {
@@ -294,6 +410,9 @@
   "char": "大",
   "zhuyin": [
    "ㄉㄚˋ"
+  ],
+  "pinyin": [
+   "dà"
   ],
   "meaning": "big, great, vast, large, high"
  },
@@ -303,6 +422,9 @@
   "zhuyin": [
    "ㄋㄩˇ"
   ],
+  "pinyin": [
+   "nǚ"
+  ],
   "meaning": "woman, girl; feminine; 10th lunar mansion, determinative star ε Aquarii (Albali)"
  },
  {
@@ -310,6 +432,9 @@
   "char": "子",
   "zhuyin": [
    "ㄗˇ"
+  ],
+  "pinyin": [
+   "zǐ"
   ],
   "meaning": "offspring, child; fruit, seed of; first earthly branch"
  },
@@ -319,6 +444,9 @@
   "zhuyin": [
    "ㄇㄧㄢˊ"
   ],
+  "pinyin": [
+   "mián"
+  ],
   "meaning": "roof"
  },
  {
@@ -326,6 +454,9 @@
   "char": "寸",
   "zhuyin": [
    "ㄘㄨㄣˋ"
+  ],
+  "pinyin": [
+   "cùn"
   ],
   "meaning": "inch; small, tiny"
  },
@@ -335,6 +466,9 @@
   "zhuyin": [
    "ㄒㄧㄠˇ"
   ],
+  "pinyin": [
+   "xiǎo"
+  ],
   "meaning": "small, tiny, insignificant"
  },
  {
@@ -342,6 +476,9 @@
   "char": "尢",
   "zhuyin": [
    "ㄨㄤ"
+  ],
+  "pinyin": [
+   "wāng"
   ],
   "meaning": "weak"
  },
@@ -351,6 +488,9 @@
   "zhuyin": [
    "ㄕ"
   ],
+  "pinyin": [
+   "shī"
+  ],
   "meaning": "corpse; to impersonate the dead; to preside"
  },
  {
@@ -358,6 +498,9 @@
   "char": "屮",
   "zhuyin": [
    "ㄔㄜˋ"
+  ],
+  "pinyin": [
+   "chè"
   ],
   "meaning": "sprout"
  },
@@ -367,6 +510,9 @@
   "zhuyin": [
    "ㄕㄢ"
   ],
+  "pinyin": [
+   "shān"
+  ],
   "meaning": "mountain, hill, peak"
  },
  {
@@ -374,6 +520,9 @@
   "char": "巛",
   "zhuyin": [
    "ㄔㄨㄢ"
+  ],
+  "pinyin": [
+   "chuān"
   ],
   "meaning": "river"
  },
@@ -383,6 +532,9 @@
   "zhuyin": [
    "ㄍㄨㄥ"
   ],
+  "pinyin": [
+   "gōng"
+  ],
   "meaning": "labor, work; worker, laborer"
  },
  {
@@ -390,6 +542,9 @@
   "char": "己",
   "zhuyin": [
    "ㄐㄧˇ"
+  ],
+  "pinyin": [
+   "jǐ"
   ],
   "meaning": "self, oneself; personal, private; 6th heavenly stem"
  },
@@ -399,6 +554,9 @@
   "zhuyin": [
    "ㄐㄧㄣ"
   ],
+  "pinyin": [
+   "jīn"
+  ],
   "meaning": "kerchief; towel; turban"
  },
  {
@@ -406,6 +564,9 @@
   "char": "干",
   "zhuyin": [
    "ㄍㄢ"
+  ],
+  "pinyin": [
+   "gān"
   ],
   "meaning": "shield; to oppose"
  },
@@ -415,6 +576,9 @@
   "zhuyin": [
    "ㄧㄠ"
   ],
+  "pinyin": [
+   "yāo"
+  ],
   "meaning": "one; tiny, small"
  },
  {
@@ -422,6 +586,9 @@
   "char": "广",
   "zhuyin": [
    "ㄧㄢˇ"
+  ],
+  "pinyin": [
+   "yǎn"
   ],
   "meaning": "shelter, house on a cliff"
  },
@@ -431,6 +598,9 @@
   "zhuyin": [
    "ㄧㄣˇ"
   ],
+  "pinyin": [
+   "yǐn"
+  ],
   "meaning": "go"
  },
  {
@@ -438,6 +608,9 @@
   "char": "廾",
   "zhuyin": [
    "ㄍㄨㄥˇ"
+  ],
+  "pinyin": [
+   "gǒng"
   ],
   "meaning": "two hands"
  },
@@ -447,6 +620,9 @@
   "zhuyin": [
    "ㄧˋ"
   ],
+  "pinyin": [
+   "yì"
+  ],
   "meaning": "catch, arrest; shoot with bow"
  },
  {
@@ -454,6 +630,9 @@
   "char": "弓",
   "zhuyin": [
    "ㄍㄨㄥ"
+  ],
+  "pinyin": [
+   "gōng"
   ],
   "meaning": "bow; curved, arched"
  },
@@ -463,6 +642,9 @@
   "zhuyin": [
    "ㄐㄧˋ"
   ],
+  "pinyin": [
+   "jì"
+  ],
   "meaning": "snout"
  },
  {
@@ -470,6 +652,9 @@
   "char": "彡",
   "zhuyin": [
    "ㄕㄢ"
+  ],
+  "pinyin": [
+   "shān"
   ],
   "meaning": "hair"
  },
@@ -480,6 +665,10 @@
    "ㄔ",
    "ㄔˋ"
   ],
+  "pinyin": [
+   "chī",
+   "chì"
+  ],
   "meaning": "step with left foot; rad. no 60"
  },
  {
@@ -488,13 +677,22 @@
   "zhuyin": [
    "ㄒㄧㄣ"
   ],
-  "meaning": "heart; mind, intelligence; soul; 5th lunar mansion, determinative star α Scorpii (Antares)"
+  "pinyin": [
+   "xīn"
+  ],
+  "meaning": "heart; mind, intelligence; soul; 5th lunar mansion, determinative star α Scorpii (Antares)",
+  "variants": [
+   "忄"
+  ]
  },
  {
   "number": 62,
   "char": "戈",
   "zhuyin": [
    "ㄍㄜ"
+  ],
+  "pinyin": [
+   "gē"
   ],
   "meaning": "halberd, spear, lance"
  },
@@ -504,6 +702,9 @@
   "zhuyin": [
    "ㄏㄨˋ"
   ],
+  "pinyin": [
+   "hù"
+  ],
   "meaning": "door; family, household"
  },
  {
@@ -512,13 +713,22 @@
   "zhuyin": [
    "ㄕㄡˇ"
   ],
-  "meaning": "hand"
+  "pinyin": [
+   "shǒu"
+  ],
+  "meaning": "hand",
+  "variants": [
+   "扌"
+  ]
  },
  {
   "number": 65,
   "char": "支",
   "zhuyin": [
    "ㄓ"
+  ],
+  "pinyin": [
+   "zhī"
   ],
   "meaning": "disperse, pay; support; branch"
  },
@@ -528,13 +738,22 @@
   "zhuyin": [
    "ㄆㄨ"
   ],
-  "meaning": "rap, tap lightly"
+  "pinyin": [
+   "pū"
+  ],
+  "meaning": "rap, tap lightly",
+  "variants": [
+   "攵"
+  ]
  },
  {
   "number": 67,
   "char": "文",
   "zhuyin": [
    "ㄨㄣˊ"
+  ],
+  "pinyin": [
+   "wén"
   ],
   "meaning": "literature, culture, writing"
  },
@@ -544,6 +763,9 @@
   "zhuyin": [
    "ㄉㄡˇ"
   ],
+  "pinyin": [
+   "dǒu"
+  ],
   "meaning": "a dipper; unit of volume (ten 升 or litres); 8th lunar mansion, determinative star φ Sagittarii"
  },
  {
@@ -551,6 +773,9 @@
   "char": "斤",
   "zhuyin": [
    "ㄐㄧㄣ"
+  ],
+  "pinyin": [
+   "jīn"
   ],
   "meaning": "a catty (approximately 600 g); an axe; keen, shrewd"
  },
@@ -560,6 +785,9 @@
   "zhuyin": [
    "ㄈㄤ"
   ],
+  "pinyin": [
+   "fāng"
+  ],
   "meaning": "a square, rectangle; a region; local"
  },
  {
@@ -567,6 +795,9 @@
   "char": "无",
   "zhuyin": [
    "ㄨˊ"
+  ],
+  "pinyin": [
+   "wú"
   ],
   "meaning": "negative, no, not"
  },
@@ -576,6 +807,9 @@
   "zhuyin": [
    "ㄖˋ"
   ],
+  "pinyin": [
+   "rì"
+  ],
   "meaning": "sun; day; daytime"
  },
  {
@@ -583,6 +817,9 @@
   "char": "曰",
   "zhuyin": [
    "ㄩㄝ"
+  ],
+  "pinyin": [
+   "yuē"
   ],
   "meaning": "say"
  },
@@ -592,6 +829,9 @@
   "zhuyin": [
    "ㄩㄝˋ"
   ],
+  "pinyin": [
+   "yuè"
+  ],
   "meaning": "moon; month"
  },
  {
@@ -599,6 +839,9 @@
   "char": "木",
   "zhuyin": [
    "ㄇㄨˋ"
+  ],
+  "pinyin": [
+   "mù"
   ],
   "meaning": "tree; wood, lumber; wooden"
  },
@@ -608,6 +851,9 @@
   "zhuyin": [
    "ㄑㄧㄢˋ"
   ],
+  "pinyin": [
+   "qiàn"
+  ],
   "meaning": "owe, lack, be deficient"
  },
  {
@@ -615,6 +861,9 @@
   "char": "止",
   "zhuyin": [
    "ㄓˇ"
+  ],
+  "pinyin": [
+   "zhǐ"
   ],
   "meaning": "stop, halt, desist; detain"
  },
@@ -624,6 +873,9 @@
   "zhuyin": [
    "ㄉㄞˇ"
   ],
+  "pinyin": [
+   "dǎi"
+  ],
   "meaning": "bad, vicious, depraved, wicked"
  },
  {
@@ -631,6 +883,9 @@
   "char": "殳",
   "zhuyin": [
    "ㄕㄨ"
+  ],
+  "pinyin": [
+   "shū"
   ],
   "meaning": "name of old weapon; kill"
  },
@@ -640,6 +895,9 @@
   "zhuyin": [
    "ㄨˊ"
   ],
+  "pinyin": [
+   "wú"
+  ],
   "meaning": "do not; not; surname"
  },
  {
@@ -647,6 +905,9 @@
   "char": "比",
   "zhuyin": [
    "ㄅㄧˇ"
+  ],
+  "pinyin": [
+   "bǐ"
   ],
   "meaning": "to compare, liken; comparison; than; hexagram ䷇"
  },
@@ -656,6 +917,9 @@
   "zhuyin": [
    "ㄇㄠˊ"
   ],
+  "pinyin": [
+   "máo"
+  ],
   "meaning": "hair, fur, feathers; coarse"
  },
  {
@@ -663,6 +927,9 @@
   "char": "氏",
   "zhuyin": [
    "ㄕˋ"
+  ],
+  "pinyin": [
+   "shì"
   ],
   "meaning": "clan, family; mister"
  },
@@ -672,6 +939,9 @@
   "zhuyin": [
    "ㄑㄧˋ"
   ],
+  "pinyin": [
+   "qì"
+  ],
   "meaning": "steam, vapor"
  },
  {
@@ -680,7 +950,13 @@
   "zhuyin": [
    "ㄕㄨㄟˇ"
   ],
-  "meaning": "water, liquid, lotion, juice"
+  "pinyin": [
+   "shuǐ"
+  ],
+  "meaning": "water, liquid, lotion, juice",
+  "variants": [
+   "氵"
+  ]
  },
  {
   "number": 86,
@@ -688,13 +964,22 @@
   "zhuyin": [
    "ㄏㄨㄛˇ"
   ],
-  "meaning": "fire, flame; burn; anger, rage"
+  "pinyin": [
+   "huǒ"
+  ],
+  "meaning": "fire, flame; burn; anger, rage",
+  "variants": [
+   "灬"
+  ]
  },
  {
   "number": 87,
   "char": "爪",
   "zhuyin": [
    "ㄓㄠˇ"
+  ],
+  "pinyin": [
+   "zhǎo"
   ],
   "meaning": "claw, nail, talon; animal feet"
  },
@@ -704,6 +989,9 @@
   "zhuyin": [
    "ㄈㄨˋ"
   ],
+  "pinyin": [
+   "fù"
+  ],
   "meaning": "father"
  },
  {
@@ -711,6 +999,9 @@
   "char": "爻",
   "zhuyin": [
    "ㄧㄠˊ"
+  ],
+  "pinyin": [
+   "yáo"
   ],
   "meaning": "diagrams for divination"
  },
@@ -721,6 +1012,10 @@
    "ㄑㄧㄤˊ",
    "ㄆㄢˊ"
   ],
+  "pinyin": [
+   "qiáng",
+   "pán"
+  ],
   "meaning": "half of tree trunk"
  },
  {
@@ -728,6 +1023,9 @@
   "char": "片",
   "zhuyin": [
    "ㄆㄧㄢˋ"
+  ],
+  "pinyin": [
+   "piàn"
   ],
   "meaning": "slice, splinter, strip"
  },
@@ -737,6 +1035,9 @@
   "zhuyin": [
    "ㄧㄚˊ"
   ],
+  "pinyin": [
+   "yá"
+  ],
   "meaning": "tooth, molars, teeth; serrated"
  },
  {
@@ -744,6 +1045,9 @@
   "char": "牛",
   "zhuyin": [
    "ㄋㄧㄡˊ"
+  ],
+  "pinyin": [
+   "niú"
   ],
   "meaning": "cow, ox, bull; 9th lunar mansion, determinative star β Capricorni (Dabih)"
  },
@@ -753,13 +1057,22 @@
   "zhuyin": [
    "ㄑㄩㄢˇ"
   ],
-  "meaning": "dog; radical number 94"
+  "pinyin": [
+   "quǎn"
+  ],
+  "meaning": "dog; radical number 94",
+  "variants": [
+   "犭"
+  ]
  },
  {
   "number": 95,
   "char": "玄",
   "zhuyin": [
    "ㄒㄩㄢˊ"
+  ],
+  "pinyin": [
+   "xuán"
   ],
   "meaning": "deep, profound, abstruse"
  },
@@ -769,13 +1082,22 @@
   "zhuyin": [
    "ㄩˋ"
   ],
-  "meaning": "jade, precious stone, gem"
+  "pinyin": [
+   "yù"
+  ],
+  "meaning": "jade, precious stone, gem",
+  "variants": [
+   "王"
+  ]
  },
  {
   "number": 97,
   "char": "瓜",
   "zhuyin": [
    "ㄍㄨㄚ"
+  ],
+  "pinyin": [
+   "guā"
   ],
   "meaning": "melon, gourd, cucumber"
  },
@@ -785,6 +1107,9 @@
   "zhuyin": [
    "ㄨㄚˇ"
   ],
+  "pinyin": [
+   "wǎ"
+  ],
   "meaning": "tile; earthenware pottery; girl"
  },
  {
@@ -792,6 +1117,9 @@
   "char": "甘",
   "zhuyin": [
    "ㄍㄢ"
+  ],
+  "pinyin": [
+   "gān"
   ],
   "meaning": "sweetness; sweet, tasty"
  },
@@ -801,6 +1129,9 @@
   "zhuyin": [
    "ㄕㄥ"
   ],
+  "pinyin": [
+   "shēng"
+  ],
   "meaning": "life, living, lifetime; birth"
  },
  {
@@ -808,6 +1139,9 @@
   "char": "用",
   "zhuyin": [
    "ㄩㄥˋ"
+  ],
+  "pinyin": [
+   "yòng"
   ],
   "meaning": "use, employ, apply, operate; use"
  },
@@ -817,6 +1151,9 @@
   "zhuyin": [
    "ㄊㄧㄢˊ"
   ],
+  "pinyin": [
+   "tián"
+  ],
   "meaning": "field, arable land, cultivated"
  },
  {
@@ -824,6 +1161,9 @@
   "char": "疋",
   "zhuyin": [
    "ㄆㄧˇ"
+  ],
+  "pinyin": [
+   "pǐ"
   ],
   "meaning": "roll, bolt of cloth; foot"
  },
@@ -834,6 +1174,10 @@
    "ㄔㄨㄤˊ",
    "ㄋㄜˋ"
   ],
+  "pinyin": [
+   "chuáng",
+   "nè"
+  ],
   "meaning": "sick"
  },
  {
@@ -841,6 +1185,9 @@
   "char": "癶",
   "zhuyin": [
    "ㄅㄛ"
+  ],
+  "pinyin": [
+   "bō"
   ],
   "meaning": "legs"
  },
@@ -850,6 +1197,9 @@
   "zhuyin": [
    "ㄅㄞˊ"
   ],
+  "pinyin": [
+   "bái"
+  ],
   "meaning": "white; pure, unblemished; bright"
  },
  {
@@ -857,6 +1207,9 @@
   "char": "皮",
   "zhuyin": [
    "ㄆㄧˊ"
+  ],
+  "pinyin": [
+   "pí"
   ],
   "meaning": "skin, hide, fur, feather; outer"
  },
@@ -866,6 +1219,9 @@
   "zhuyin": [
    "ㄇㄧㄣˇ"
   ],
+  "pinyin": [
+   "mǐn"
+  ],
   "meaning": "shallow container; rad. no. 108"
  },
  {
@@ -873,6 +1229,9 @@
   "char": "目",
   "zhuyin": [
    "ㄇㄨˋ"
+  ],
+  "pinyin": [
+   "mù"
   ],
   "meaning": "eye; look, see; division, topic"
  },
@@ -882,6 +1241,9 @@
   "zhuyin": [
    "ㄇㄠˊ"
   ],
+  "pinyin": [
+   "máo"
+  ],
   "meaning": "spear, lance"
  },
  {
@@ -889,6 +1251,9 @@
   "char": "矢",
   "zhuyin": [
    "ㄕˇ"
+  ],
+  "pinyin": [
+   "shǐ"
   ],
   "meaning": "arrow, dart; vow, swear"
  },
@@ -898,6 +1263,9 @@
   "zhuyin": [
    "ㄕˊ"
   ],
+  "pinyin": [
+   "shí"
+  ],
   "meaning": "stone, rock, mineral"
  },
  {
@@ -906,13 +1274,22 @@
   "zhuyin": [
    "ㄕˋ"
   ],
-  "meaning": "show, manifest; demonstrate"
+  "pinyin": [
+   "shì"
+  ],
+  "meaning": "show, manifest; demonstrate",
+  "variants": [
+   "礻"
+  ]
  },
  {
   "number": 114,
   "char": "禸",
   "zhuyin": [
    "ㄖㄡˊ"
+  ],
+  "pinyin": [
+   "róu"
   ],
   "meaning": "rump"
  },
@@ -921,6 +1298,9 @@
   "char": "禾",
   "zhuyin": [
    "ㄏㄜˊ"
+  ],
+  "pinyin": [
+   "hé"
   ],
   "meaning": "grain still on stalk; rice plant"
  },
@@ -931,6 +1311,10 @@
    "ㄒㄩㄝˋ",
    "ㄒㄩㄝˊ"
   ],
+  "pinyin": [
+   "xuè",
+   "xué"
+  ],
   "meaning": "cave, den, hole"
  },
  {
@@ -938,6 +1322,9 @@
   "char": "立",
   "zhuyin": [
    "ㄌㄧˋ"
+  ],
+  "pinyin": [
+   "lì"
   ],
   "meaning": "stand; let stand; establish, set"
  },
@@ -947,6 +1334,9 @@
   "zhuyin": [
    "ㄓㄨˊ"
   ],
+  "pinyin": [
+   "zhú"
+  ],
   "meaning": "bamboo; flute"
  },
  {
@@ -954,6 +1344,9 @@
   "char": "米",
   "zhuyin": [
    "ㄇㄧˇ"
+  ],
+  "pinyin": [
+   "mǐ"
   ],
   "meaning": "hulled or husked uncooked rice"
  },
@@ -963,13 +1356,22 @@
   "zhuyin": [
    "ㄇㄧˋ"
   ],
-  "meaning": "silk"
+  "pinyin": [
+   "mì"
+  ],
+  "meaning": "silk",
+  "variants": [
+   "糹"
+  ]
  },
  {
   "number": 121,
   "char": "缶",
   "zhuyin": [
    "ㄈㄡˇ"
+  ],
+  "pinyin": [
+   "fǒu"
   ],
   "meaning": "earthen crock or jar"
  },
@@ -979,13 +1381,22 @@
   "zhuyin": [
    "ㄨㄤˇ"
   ],
-  "meaning": "net; network"
+  "pinyin": [
+   "wǎng"
+  ],
+  "meaning": "net; network",
+  "variants": [
+   "罒"
+  ]
  },
  {
   "number": 123,
   "char": "羊",
   "zhuyin": [
    "ㄧㄤˊ"
+  ],
+  "pinyin": [
+   "yáng"
   ],
   "meaning": "sheep, goat"
  },
@@ -995,6 +1406,9 @@
   "zhuyin": [
    "ㄩˇ"
   ],
+  "pinyin": [
+   "yǔ"
+  ],
   "meaning": "feather, plume; wings"
  },
  {
@@ -1003,13 +1417,22 @@
   "zhuyin": [
    "ㄌㄠˇ"
   ],
-  "meaning": "old, aged; experienced"
+  "pinyin": [
+   "lǎo"
+  ],
+  "meaning": "old, aged; experienced",
+  "variants": [
+   "耂"
+  ]
  },
  {
   "number": 126,
   "char": "而",
   "zhuyin": [
    "ㄦˊ"
+  ],
+  "pinyin": [
+   "ér"
   ],
   "meaning": "and; and then; and yet; but"
  },
@@ -1019,6 +1442,9 @@
   "zhuyin": [
    "ㄌㄟˇ"
   ],
+  "pinyin": [
+   "lěi"
+  ],
   "meaning": "handle of plow; plow"
  },
  {
@@ -1026,6 +1452,9 @@
   "char": "耳",
   "zhuyin": [
    "ㄦˇ"
+  ],
+  "pinyin": [
+   "ěr"
   ],
   "meaning": "ear; merely, only; handle"
  },
@@ -1035,6 +1464,9 @@
   "zhuyin": [
    "ㄩˋ"
   ],
+  "pinyin": [
+   "yù"
+  ],
   "meaning": "writing brush, pencil; thereupon"
  },
  {
@@ -1043,13 +1475,22 @@
   "zhuyin": [
    "ㄖㄡˋ"
   ],
-  "meaning": "flesh; meat"
+  "pinyin": [
+   "ròu"
+  ],
+  "meaning": "flesh; meat",
+  "variants": [
+   "月"
+  ]
  },
  {
   "number": 131,
   "char": "臣",
   "zhuyin": [
    "ㄔㄣˊ"
+  ],
+  "pinyin": [
+   "chén"
   ],
   "meaning": "minister, statesman, official"
  },
@@ -1059,6 +1500,9 @@
   "zhuyin": [
    "ㄗˋ"
   ],
+  "pinyin": [
+   "zì"
+  ],
   "meaning": "self, private, personal; from"
  },
  {
@@ -1066,6 +1510,9 @@
   "char": "至",
   "zhuyin": [
    "ㄓˋ"
+  ],
+  "pinyin": [
+   "zhì"
   ],
   "meaning": "reach, arrive; extremely, very"
  },
@@ -1075,6 +1522,9 @@
   "zhuyin": [
    "ㄐㄧㄡˋ"
   ],
+  "pinyin": [
+   "jiù"
+  ],
   "meaning": "mortar; bone joint socket; Kangzi"
  },
  {
@@ -1082,6 +1532,9 @@
   "char": "舌",
   "zhuyin": [
    "ㄕㄜˊ"
+  ],
+  "pinyin": [
+   "shé"
   ],
   "meaning": "tongue; clapper of bell"
  },
@@ -1091,6 +1544,9 @@
   "zhuyin": [
    "ㄔㄨㄢˇ"
   ],
+  "pinyin": [
+   "chuǎn"
+  ],
   "meaning": "oppose, deviate, be contrary to"
  },
  {
@@ -1098,6 +1554,9 @@
   "char": "舟",
   "zhuyin": [
    "ㄓㄡ"
+  ],
+  "pinyin": [
+   "zhōu"
   ],
   "meaning": "boat, ship"
  },
@@ -1108,6 +1567,10 @@
    "ㄍㄣˋ",
    "ㄍㄣˇ"
   ],
+  "pinyin": [
+   "gèn",
+   "gěn"
+  ],
   "meaning": "trigram ☶; hexagram ䷳"
  },
  {
@@ -1115,6 +1578,9 @@
   "char": "色",
   "zhuyin": [
    "ㄙㄜˋ"
+  ],
+  "pinyin": [
+   "sè"
   ],
   "meaning": "color, tint, hue, shade; form, body; beauty, desire for beauty"
  },
@@ -1124,13 +1590,22 @@
   "zhuyin": [
    "ㄘㄠˇ"
   ],
-  "meaning": "grass"
+  "pinyin": [
+   "cǎo"
+  ],
+  "meaning": "grass",
+  "variants": [
+   "艹"
+  ]
  },
  {
   "number": 141,
   "char": "虍",
   "zhuyin": [
    "ㄏㄨ"
+  ],
+  "pinyin": [
+   "hū"
   ],
   "meaning": "tiger"
  },
@@ -1141,6 +1616,10 @@
    "ㄏㄨㄟˇ",
    "ㄔㄨㄥˊ"
   ],
+  "pinyin": [
+   "huǐ",
+   "chóng"
+  ],
   "meaning": "insects, worms"
  },
  {
@@ -1150,6 +1629,10 @@
    "ㄒㄧㄝˇ",
    "ㄒㄩㄝˋ"
   ],
+  "pinyin": [
+   "xiě",
+   "xuè"
+  ],
   "meaning": "blood"
  },
  {
@@ -1157,6 +1640,9 @@
   "char": "行",
   "zhuyin": [
    "ㄒㄧㄥˊ"
+  ],
+  "pinyin": [
+   "xíng"
   ],
   "meaning": "go; walk; move, travel; circulate"
  },
@@ -1166,13 +1652,22 @@
   "zhuyin": [
    "ㄧ"
   ],
-  "meaning": "clothes, clothing; cover, skin"
+  "pinyin": [
+   "yī"
+  ],
+  "meaning": "clothes, clothing; cover, skin",
+  "variants": [
+   "衤"
+  ]
  },
  {
   "number": 146,
   "char": "襾",
   "zhuyin": [
    "ㄧㄚˋ"
+  ],
+  "pinyin": [
+   "yà"
   ],
   "meaning": "cover"
  },
@@ -1182,6 +1677,9 @@
   "zhuyin": [
    "ㄐㄧㄢˋ"
   ],
+  "pinyin": [
+   "jiàn"
+  ],
   "meaning": "see, observe, behold; perceive"
  },
  {
@@ -1189,6 +1687,9 @@
   "char": "角",
   "zhuyin": [
    "ㄐㄧㄠˇ"
+  ],
+  "pinyin": [
+   "jiǎo"
   ],
   "meaning": "horn; angle, corner; point; 1st lunar mansion, determinative star Spica"
  },
@@ -1198,13 +1699,22 @@
   "zhuyin": [
    "ㄧㄢˊ"
   ],
-  "meaning": "words, speech; speak, say"
+  "pinyin": [
+   "yán"
+  ],
+  "meaning": "words, speech; speak, say",
+  "variants": [
+   "訁"
+  ]
  },
  {
   "number": 150,
   "char": "谷",
   "zhuyin": [
    "ㄍㄨˇ"
+  ],
+  "pinyin": [
+   "gǔ"
   ],
   "meaning": "valley, gorge, ravine"
  },
@@ -1214,6 +1724,9 @@
   "zhuyin": [
    "ㄉㄡˋ"
   ],
+  "pinyin": [
+   "dòu"
+  ],
   "meaning": "beans, peas; bean-shaped"
  },
  {
@@ -1221,6 +1734,9 @@
   "char": "豕",
   "zhuyin": [
    "ㄕˇ"
+  ],
+  "pinyin": [
+   "shǐ"
   ],
   "meaning": "a pig, boar"
  },
@@ -1230,6 +1746,9 @@
   "zhuyin": [
    "ㄓˋ"
   ],
+  "pinyin": [
+   "zhì"
+  ],
   "meaning": "legless insect-like animal, worm"
  },
  {
@@ -1237,6 +1756,9 @@
   "char": "貝",
   "zhuyin": [
    "ㄅㄟˋ"
+  ],
+  "pinyin": [
+   "bèi"
   ],
   "meaning": "sea shell; money, currency"
  },
@@ -1246,6 +1768,9 @@
   "zhuyin": [
    "ㄔˋ"
   ],
+  "pinyin": [
+   "chì"
+  ],
   "meaning": "red; bare"
  },
  {
@@ -1253,6 +1778,9 @@
   "char": "走",
   "zhuyin": [
    "ㄗㄡˇ"
+  ],
+  "pinyin": [
+   "zǒu"
   ],
   "meaning": "walk, go on foot; run; leave"
  },
@@ -1262,6 +1790,9 @@
   "zhuyin": [
    "ㄗㄨˊ"
   ],
+  "pinyin": [
+   "zú"
+  ],
   "meaning": "foot; attain, satisfy, enough"
  },
  {
@@ -1269,6 +1800,9 @@
   "char": "身",
   "zhuyin": [
    "ㄕㄣ"
+  ],
+  "pinyin": [
+   "shēn"
   ],
   "meaning": "body; trunk, hull"
  },
@@ -1278,6 +1812,9 @@
   "zhuyin": [
    "ㄔㄜ"
   ],
+  "pinyin": [
+   "chē"
+  ],
   "meaning": "cart, vehicle; carry in a cart"
  },
  {
@@ -1285,6 +1822,9 @@
   "char": "辛",
   "zhuyin": [
    "ㄒㄧㄣ"
+  ],
+  "pinyin": [
+   "xīn"
   ],
   "meaning": "bitter; toilsome, laborious; 8th heavenly stem"
  },
@@ -1294,6 +1834,9 @@
   "zhuyin": [
    "ㄔㄣˊ"
   ],
+  "pinyin": [
+   "chén"
+  ],
   "meaning": "early morning; fifth earthly branch"
  },
  {
@@ -1302,7 +1845,13 @@
   "zhuyin": [
    "ㄔㄨㄛˋ"
   ],
-  "meaning": "walk; walking"
+  "pinyin": [
+   "chuò"
+  ],
+  "meaning": "walk; walking",
+  "variants": [
+   "辶"
+  ]
  },
  {
   "number": 163,
@@ -1310,13 +1859,22 @@
   "zhuyin": [
    "ㄧˋ"
   ],
-  "meaning": "area; district; city; state"
+  "pinyin": [
+   "yì"
+  ],
+  "meaning": "area; district; city; state",
+  "variants": [
+   "阝"
+  ]
  },
  {
   "number": 164,
   "char": "酉",
   "zhuyin": [
    "ㄧㄡˇ"
+  ],
+  "pinyin": [
+   "yǒu"
   ],
   "meaning": "a wine vessel; tenth earthly branch"
  },
@@ -1326,6 +1884,9 @@
   "zhuyin": [
    "ㄅㄧㄢˋ"
   ],
+  "pinyin": [
+   "biàn"
+  ],
   "meaning": "distinguish"
  },
  {
@@ -1333,6 +1894,9 @@
   "char": "里",
   "zhuyin": [
    "ㄌㄧˇ"
+  ],
+  "pinyin": [
+   "lǐ"
   ],
   "meaning": "unit of distance; village; lane"
  },
@@ -1342,7 +1906,13 @@
   "zhuyin": [
    "ㄐㄧㄣ"
   ],
-  "meaning": "gold; metals in general; money"
+  "pinyin": [
+   "jīn"
+  ],
+  "meaning": "gold; metals in general; money",
+  "variants": [
+   "釒"
+  ]
  },
  {
   "number": 168,
@@ -1350,6 +1920,10 @@
   "zhuyin": [
    "ㄔㄤˊ",
    "ㄓㄤˇ"
+  ],
+  "pinyin": [
+   "cháng",
+   "zhǎng"
   ],
   "meaning": "long; length; excel in; leader"
  },
@@ -1359,6 +1933,9 @@
   "zhuyin": [
    "ㄇㄣˊ"
   ],
+  "pinyin": [
+   "mén"
+  ],
   "meaning": "gate, door, entrance, opening"
  },
  {
@@ -1367,13 +1944,22 @@
   "zhuyin": [
    "ㄈㄨˋ"
   ],
-  "meaning": "mound; abundant, ample, numerous"
+  "pinyin": [
+   "fù"
+  ],
+  "meaning": "mound; abundant, ample, numerous",
+  "variants": [
+   "阝"
+  ]
  },
  {
   "number": 171,
   "char": "隶",
   "zhuyin": [
    "ㄉㄞˋ"
+  ],
+  "pinyin": [
+   "dài"
   ],
   "meaning": "subservient; servant"
  },
@@ -1383,6 +1969,9 @@
   "zhuyin": [
    "ㄓㄨㄟ"
   ],
+  "pinyin": [
+   "zhuī"
+  ],
   "meaning": "short-tailed bird"
  },
  {
@@ -1390,6 +1979,9 @@
   "char": "雨",
   "zhuyin": [
    "ㄩˇ"
+  ],
+  "pinyin": [
+   "yǔ"
   ],
   "meaning": "rain; rainy"
  },
@@ -1399,6 +1991,9 @@
   "zhuyin": [
    "ㄑㄧㄥ"
   ],
+  "pinyin": [
+   "qīng"
+  ],
   "meaning": "blue, green; young"
  },
  {
@@ -1406,6 +2001,9 @@
   "char": "非",
   "zhuyin": [
    "ㄈㄟ"
+  ],
+  "pinyin": [
+   "fēi"
   ],
   "meaning": "not, negative, non-; oppose"
  },
@@ -1415,6 +2013,9 @@
   "zhuyin": [
    "ㄇㄧㄢˋ"
   ],
+  "pinyin": [
+   "miàn"
+  ],
   "meaning": "face; surface; plane; side, dimension"
  },
  {
@@ -1422,6 +2023,9 @@
   "char": "革",
   "zhuyin": [
    "ㄍㄜˊ"
+  ],
+  "pinyin": [
+   "gé"
   ],
   "meaning": "leather, animal hides; hexagram ䷰"
  },
@@ -1431,6 +2035,9 @@
   "zhuyin": [
    "ㄨㄟˊ"
   ],
+  "pinyin": [
+   "wéi"
+  ],
   "meaning": "tanned leather; surname"
  },
  {
@@ -1438,6 +2045,9 @@
   "char": "韭",
   "zhuyin": [
    "ㄐㄧㄡˇ"
+  ],
+  "pinyin": [
+   "jiǔ"
   ],
   "meaning": "scallion, leek"
  },
@@ -1447,6 +2057,9 @@
   "zhuyin": [
    "ㄧㄣ"
   ],
+  "pinyin": [
+   "yīn"
+  ],
   "meaning": "sound, tone, pitch, pronunciation"
  },
  {
@@ -1454,6 +2067,9 @@
   "char": "頁",
   "zhuyin": [
    "ㄧㄝˋ"
+  ],
+  "pinyin": [
+   "yè"
   ],
   "meaning": "page, sheet, leaf"
  },
@@ -1463,6 +2079,9 @@
   "zhuyin": [
    "ㄈㄥ"
   ],
+  "pinyin": [
+   "fēng"
+  ],
   "meaning": "wind; air; manners, atmosphere"
  },
  {
@@ -1470,6 +2089,9 @@
   "char": "飛",
   "zhuyin": [
    "ㄈㄟ"
+  ],
+  "pinyin": [
+   "fēi"
   ],
   "meaning": "fly; go quickly; dart; high"
  },
@@ -1479,13 +2101,22 @@
   "zhuyin": [
    "ㄕˊ"
   ],
-  "meaning": "eat; meal; food"
+  "pinyin": [
+   "shí"
+  ],
+  "meaning": "eat; meal; food",
+  "variants": [
+   "飠"
+  ]
  },
  {
   "number": 185,
   "char": "首",
   "zhuyin": [
    "ㄕㄡˇ"
+  ],
+  "pinyin": [
+   "shǒu"
   ],
   "meaning": "head; first; leader, chief; a poem"
  },
@@ -1495,6 +2126,9 @@
   "zhuyin": [
    "ㄒㄧㄤ"
   ],
+  "pinyin": [
+   "xiāng"
+  ],
   "meaning": "fragrant, sweet-smelling; incense"
  },
  {
@@ -1502,6 +2136,9 @@
   "char": "馬",
   "zhuyin": [
    "ㄇㄚˇ"
+  ],
+  "pinyin": [
+   "mǎ"
   ],
   "meaning": "horse; surname"
  },
@@ -1511,6 +2148,9 @@
   "zhuyin": [
    "ㄍㄨˇ"
   ],
+  "pinyin": [
+   "gǔ"
+  ],
   "meaning": "bone; skeleton; frame, framework"
  },
  {
@@ -1518,6 +2158,9 @@
   "char": "高",
   "zhuyin": [
    "ㄍㄠ"
+  ],
+  "pinyin": [
+   "gāo"
   ],
   "meaning": "high, tall; lofty, elevated"
  },
@@ -1527,6 +2170,9 @@
   "zhuyin": [
    "ㄅㄧㄠ"
   ],
+  "pinyin": [
+   "biāo"
+  ],
   "meaning": "hair"
  },
  {
@@ -1535,6 +2181,9 @@
   "zhuyin": [
    "ㄉㄡˋ"
   ],
+  "pinyin": [
+   "dòu"
+  ],
   "meaning": "struggle, fight, compete, contend"
  },
  {
@@ -1542,6 +2191,9 @@
   "char": "鬯",
   "zhuyin": [
    "ㄔㄤˋ"
+  ],
+  "pinyin": [
+   "chàng"
   ],
   "meaning": "sacrificial wine; unhindered"
  },
@@ -1552,6 +2204,10 @@
    "ㄌㄧˋ",
    "ㄍㄜˊ"
   ],
+  "pinyin": [
+   "lì",
+   "gé"
+  ],
   "meaning": "type of caldron with three hollow legs; name of a state"
  },
  {
@@ -1559,6 +2215,9 @@
   "char": "鬼",
   "zhuyin": [
    "ㄍㄨㄟˇ"
+  ],
+  "pinyin": [
+   "guǐ"
   ],
   "meaning": "ghost; spirit of dead; devil; 23rd lunar mansion, determinative star θ Cancri"
  },
@@ -1568,6 +2227,9 @@
   "zhuyin": [
    "ㄩˊ"
   ],
+  "pinyin": [
+   "yú"
+  ],
   "meaning": "fish; surname"
  },
  {
@@ -1575,6 +2237,9 @@
   "char": "鳥",
   "zhuyin": [
    "ㄋㄧㄠˇ"
+  ],
+  "pinyin": [
+   "niǎo"
   ],
   "meaning": "bird"
  },
@@ -1584,6 +2249,9 @@
   "zhuyin": [
    "ㄌㄨˇ"
   ],
+  "pinyin": [
+   "lǔ"
+  ],
   "meaning": "saline soil; natural salt, rock salt"
  },
  {
@@ -1591,6 +2259,9 @@
   "char": "鹿",
   "zhuyin": [
    "ㄌㄨˋ"
+  ],
+  "pinyin": [
+   "lù"
   ],
   "meaning": "deer; surname"
  },
@@ -1600,6 +2271,9 @@
   "zhuyin": [
    "ㄇㄞˋ"
   ],
+  "pinyin": [
+   "mài"
+  ],
   "meaning": "wheat, barley, oats"
  },
  {
@@ -1607,6 +2281,9 @@
   "char": "麻",
   "zhuyin": [
    "ㄇㄚˊ"
+  ],
+  "pinyin": [
+   "má"
   ],
   "meaning": "hemp, jute, flax; sesame"
  },
@@ -1616,6 +2293,9 @@
   "zhuyin": [
    "ㄏㄨㄤˊ"
   ],
+  "pinyin": [
+   "huáng"
+  ],
   "meaning": "yellow; surname"
  },
  {
@@ -1623,6 +2303,9 @@
   "char": "黍",
   "zhuyin": [
    "ㄕㄨˇ"
+  ],
+  "pinyin": [
+   "shǔ"
   ],
   "meaning": "glutinous millet"
  },
@@ -1632,6 +2315,9 @@
   "zhuyin": [
    "ㄏㄟ"
   ],
+  "pinyin": [
+   "hēi"
+  ],
   "meaning": "black; dark; evil, sinister"
  },
  {
@@ -1639,6 +2325,9 @@
   "char": "黹",
   "zhuyin": [
    "ㄓˇ"
+  ],
+  "pinyin": [
+   "zhǐ"
   ],
   "meaning": "embroidery, needlework"
  },
@@ -1649,6 +2338,10 @@
    "ㄇㄧㄣˇ",
    "ㄇㄧㄢˇ"
   ],
+  "pinyin": [
+   "mǐn",
+   "miǎn"
+  ],
   "meaning": "to strive; to endeavor"
  },
  {
@@ -1656,6 +2349,9 @@
   "char": "鼎",
   "zhuyin": [
    "ㄉㄧㄥˇ"
+  ],
+  "pinyin": [
+   "dǐng"
   ],
   "meaning": "large, three-legged bronze caldron; hexagram ䷱"
  },
@@ -1665,6 +2361,9 @@
   "zhuyin": [
    "ㄍㄨˇ"
   ],
+  "pinyin": [
+   "gǔ"
+  ],
   "meaning": "drum; beat, top, strike"
  },
  {
@@ -1672,6 +2371,9 @@
   "char": "鼠",
   "zhuyin": [
    "ㄕㄨˇ"
+  ],
+  "pinyin": [
+   "shǔ"
   ],
   "meaning": "rat, mouse"
  },
@@ -1681,6 +2383,9 @@
   "zhuyin": [
    "ㄅㄧˊ"
   ],
+  "pinyin": [
+   "bí"
+  ],
   "meaning": "nose; first"
  },
  {
@@ -1688,6 +2393,9 @@
   "char": "齊",
   "zhuyin": [
    "ㄑㄧˊ"
+  ],
+  "pinyin": [
+   "qí"
   ],
   "meaning": "even, uniform, of equal length"
  },
@@ -1697,6 +2405,9 @@
   "zhuyin": [
    "ㄔˇ"
   ],
+  "pinyin": [
+   "chǐ"
+  ],
   "meaning": "teeth; gears, cogs; age"
  },
  {
@@ -1704,6 +2415,9 @@
   "char": "龍",
   "zhuyin": [
    "ㄌㄨㄥˊ"
+  ],
+  "pinyin": [
+   "lóng"
   ],
   "meaning": "dragon"
  },
@@ -1713,6 +2427,9 @@
   "zhuyin": [
    "ㄍㄨㄟ"
   ],
+  "pinyin": [
+   "guī"
+  ],
   "meaning": "turtle or tortoise; cuckold"
  },
  {
@@ -1720,6 +2437,9 @@
   "char": "龠",
   "zhuyin": [
    "ㄩㄝˋ"
+  ],
+  "pinyin": [
+   "yuè"
   ],
   "meaning": "flute; pipe, ancient measure"
  }
