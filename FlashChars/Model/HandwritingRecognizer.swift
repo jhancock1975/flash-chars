@@ -1,11 +1,11 @@
-import UIKit
+import CoreGraphics
 import Vision
 
 /// Reads a handwritten radical with Vision text recognition and judges the answer.
 enum HandwritingRecognizer {
     /// Vision's best guesses for the text in `image`, most confident first.
     /// Synchronous: call it off the main thread.
-    static func candidates(in image: UIImage, maxCandidates: Int = 10) -> [String] {
+    static func candidates(in image: PlatformImage, maxCandidates: Int = 10) -> [String] {
         guard let cg = image.cgImage else { return [] }
         let request = VNRecognizeTextRequest()
         request.recognitionLevel = .accurate
@@ -27,7 +27,7 @@ enum HandwritingRecognizer {
 
     /// Correct if the shape matcher ranks the target in its top 3, or Vision reads
     /// the target or a variant. The matcher goes first because it is fast.
-    static func judge(_ image: UIImage, for radical: Radical) async -> Verdict {
+    static func judge(_ image: PlatformImage, for radical: Radical) async -> Verdict {
         await Task.detached(priority: .userInitiated) {
             let matcher = await GlyphMatcher.shared()
             let ranked = image.cgImage.map { matcher.rank($0) } ?? []
@@ -42,7 +42,7 @@ enum HandwritingRecognizer {
         }.value
     }
 
-    static func candidatesAsync(in image: UIImage) async -> [String] {
+    static func candidatesAsync(in image: PlatformImage) async -> [String] {
         await Task.detached(priority: .userInitiated) { candidates(in: image) }.value
     }
 

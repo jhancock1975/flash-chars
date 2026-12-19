@@ -1,5 +1,8 @@
-import PencilKit
 import SwiftUI
+#if os(iOS)
+import PencilKit
+
+typealias InkDrawing = PKDrawing
 
 /// A white drawing surface that takes a finger as well as a pencil.
 struct InkCanvas: UIViewRepresentable {
@@ -75,3 +78,81 @@ enum InkImage {
         })
     }
 }
+#endif
+
+#if os(macOS)
+/// Strokes drawn with the mouse or trackpad, as point lists in the canvas's coordinates.
+struct InkDrawing: Equatable {
+    var strokes: [[CGPoint]] = []
+    init() {}
+}
+
+/// A white drawing surface that takes the mouse or a trackpad.
+struct InkCanvas: View {
+    @Binding var drawing: InkDrawing
+    @State private var drawingStroke = false
+
+    var body: some View {
+        Canvas { context, _ in
+            for stroke in drawing.strokes {
+                var path = Path()
+                path.move(to: stroke[0])
+                for p in stroke.dropFirst() { path.addLine(to: p) }
+                if stroke.count == 1 { path.addLine(to: stroke[0]) }    // a tap leaves a dot
+                context.stroke(path, with: .color(.black),
+                               style: StrokeStyle(lineWidth: InkImage.penWidth, lineCap: .round, lineJoin: .round))
+            }
+        }
+        .background(Color.white)
+        .gesture(DragGesture(minimumDistance: 0)
+            .onChanged { value in
+                if !drawingStroke {
+                    drawingStroke = true
+                    drawing.strokes.append([value.location])
+                } else if !drawing.strokes.isEmpty {
+                    drawing.strokes[drawing.strokes.count - 1].append(value.location)
+                }
+            }
+            .onEnded { _ in drawingStroke = false })
+        .environment(\.colorScheme, .light)
+    }
+}
+
+enum InkImage {
+    /// Pen width of the canvas, as the iOS canvas's.
+    static let penWidth: CGFloat = 14
+
+    /// Same layout as the PencilKit renderer: the strokes redrawn at an even width,
+    /// centred in a square with room around them, 768 pixels a side, black on white.
+    static func render(_ drawing: InkDrawing) -> PlatformImage? {
+        let points = drawing.strokes.flatMap { $0 }
+        guard let first = points.first else { return nil }
+        var box = CGRect(origin: first, size: .zero)
+        for p in points { box = box.union(CGRect(origin: p, size: .zero)) }
+        // PencilKit bounds include the pen's own thickness.
+        let drawn = box.insetBy(dx: -penWidth / 2, dy: -penWidth / 2)
+        let width = max(4, max(drawn.width, drawn.height) * 0.075)
+        let b = box.insetBy(dx: -width / 2, dy: -width / 2)
+        let side = max(max(b.width, b.height) * 1.6, 300)
+        let origin = CGPoint(x: b.midX - side / 2, y: b.midY - side / 2)
+        let scale = 768 / side
+        return PlatformRender.image(size: CGSize(width: 768, height: 768)) { ctx in
+            ctx.setFillColor(CGColor(gray: 1, alpha: 1))
+            ctx.fill(CGRect(x: 0, y: 0, width: 768, height: 768))
+            ctx.scaleBy(x: scale, y: scale)
+            ctx.translateBy(x: -origin.x, y: -origin.y)
+            ctx.setStrokeColor(CGColor(gray: 0, alpha: 1))
+            ctx.setLineWidth(width)
+            ctx.setLineCap(.round)
+            ctx.setLineJoin(.round)
+            for stroke in drawing.strokes {
+                ctx.beginPath()
+                ctx.move(to: stroke[0])
+                for p in stroke.dropFirst() { ctx.addLine(to: p) }
+                if stroke.count == 1 { ctx.addLine(to: stroke[0]) }
+                ctx.strokePath()
+            }
+        }
+    }
+}
+#endif

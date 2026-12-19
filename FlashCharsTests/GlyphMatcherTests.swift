@@ -1,15 +1,25 @@
 import Foundation
 import Testing
+#if os(iOS)
 import PencilKit
 import UIKit
+#else
+import AppKit
+#endif
 @testable import FlashChars
 
 struct GlyphMatcherTests {
     static let matcher = GlyphMatcher(radicals: RadicalStore.all)
 
+    #if os(iOS)
+    static var fontFamilies: [String] { UIFont.familyNames.sorted() }
+    #else
+    static var fontFamilies: [String] { NSFontManager.shared.availableFontFamilies.sorted() }
+    #endif
+
     @Test func printsTheFontsAvailable() {
         let wanted = ["pingfang", "hiragino", "songti", "kai", "heiti"]
-        for f in UIFont.familyNames.sorted() where wanted.contains(where: { f.lowercased().contains($0) }) {
+        for f in Self.fontFamilies where wanted.contains(where: { f.lowercased().contains($0) }) {
             print("FONT-FAMILY \(f)")
         }
     }
@@ -82,20 +92,16 @@ struct GlyphMatcherTests {
         let sx = 0.88 + rng.unit() * 0.24, sy = 0.88 + rng.unit() * 0.24
         let dx = (rng.unit() - 0.5) * 40, dy = (rng.unit() - 0.5) * 40
         let width = -(rng.unit() * 3)                // negative: fill and stroke; percent of font size
-        let format = UIGraphicsImageRendererFormat()
-        format.scale = 1
-        format.opaque = true
-        let image = UIGraphicsImageRenderer(size: CGSize(width: side, height: side), format: format).image { ctx in
-            UIColor.white.setFill()
-            ctx.fill(CGRect(x: 0, y: 0, width: side, height: side))
-            let c = ctx.cgContext
+        let image = PlatformRender.image(size: CGSize(width: side, height: side)) { c in
+            c.setFillColor(CGColor(gray: 1, alpha: 1))
+            c.fill(CGRect(x: 0, y: 0, width: side, height: side))
             c.translateBy(x: side / 2 + dx, y: side / 2 + dy)
             c.rotate(by: angle)
             c.scaleBy(x: sx, y: sy)
-            let font = UIFont(name: fontName, size: 180)!
+            let font = PlatformFont(name: fontName, size: 180)!
             let s = NSAttributedString(string: glyph, attributes: [
-                .font: font, .foregroundColor: UIColor.black,
-                .strokeColor: UIColor.black, .strokeWidth: width,
+                .font: font, .foregroundColor: PlatformColor.black,
+                .strokeColor: PlatformColor.black, .strokeWidth: width,
             ])
             let box = s.size()
             s.draw(at: CGPoint(x: -box.width / 2, y: -box.height / 2))
@@ -122,6 +128,18 @@ struct SplitMix: RandomNumberGenerator {
 /// four-stroke 木 drawn at iPhone size (180pt) and iPad size (270pt) must rank the same.
 @MainActor
 struct DrawnInkTests {
+    #if os(macOS)
+    static func drawing(_ strokes: [(CGPoint, CGPoint)], side: CGFloat) -> InkDrawing {
+        var d = InkDrawing()
+        d.strokes = strokes.map { a, b in
+            (0...12).map { i -> CGPoint in
+                let t = CGFloat(i) / 12
+                return CGPoint(x: (a.x + (b.x - a.x) * t) * side, y: (a.y + (b.y - a.y) * t) * side)
+            }
+        }
+        return d
+    }
+    #else
     static func drawing(_ strokes: [(CGPoint, CGPoint)], side: CGFloat) -> PKDrawing {
         let ink = PKInk(.pen, color: .black)
         return PKDrawing(strokes: strokes.map { a, b in
@@ -134,6 +152,7 @@ struct DrawnInkTests {
             return PKStroke(ink: ink, path: PKStrokePath(controlPoints: points, creationDate: .now))
         })
     }
+    #endif
 
     static let tree: [(CGPoint, CGPoint)] = [
         (CGPoint(x: 0.15, y: 0.35), CGPoint(x: 0.85, y: 0.35)),

@@ -40,6 +40,10 @@ struct SettingsView: View {
                 Section {
                     Text("First tone takes no mark: enter ㄕㄢ for 山, or tap ˉ if you like. The neutral-tone dot ˙ can go before or after.")
                         .font(.callout)
+                    #if os(macOS)
+                    Text("On a Mac keyboard, type in the standard zhuyin layout: 1 ㄅ, q ㄆ, a ㄇ, z ㄈ, and so on across the keys. Space is the first tone, 6 ˊ, 3 ˇ, 4 ˋ, 7 ˙.")
+                        .font(.callout)
+                    #endif
                 } header: {
                     Text("Entering zhuyin")
                 }
@@ -53,6 +57,7 @@ struct SettingsView: View {
                     Text("About")
                 }
             }
+            .formStyle(.grouped)
             .navigationTitle("Settings")
         }
     }

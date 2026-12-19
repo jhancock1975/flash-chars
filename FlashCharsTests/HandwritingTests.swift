@@ -1,5 +1,9 @@
 import Testing
+#if canImport(UIKit)
 import UIKit
+#else
+import AppKit
+#endif
 @testable import FlashChars
 
 struct HandwritingTests {
@@ -41,16 +45,13 @@ struct HandwritingTests {
         print("VISION-FAILURES \(failures.joined(separator: " "))")
     }
 
-    static func render(_ text: String, side: CGFloat = 300) -> UIImage {
-        let format = UIGraphicsImageRendererFormat()
-        format.scale = 2
-        format.opaque = true
-        return UIGraphicsImageRenderer(size: CGSize(width: side, height: side), format: format).image { ctx in
-            UIColor.white.setFill()
+    static func render(_ text: String, side: CGFloat = 300) -> PlatformImage {
+        PlatformRender.image(size: CGSize(width: side, height: side), scale: 2) { ctx in
+            ctx.setFillColor(CGColor(gray: 1, alpha: 1))
             ctx.fill(CGRect(x: 0, y: 0, width: side, height: side))
             let attrs: [NSAttributedString.Key: Any] = [
-                .font: UIFont.systemFont(ofSize: side * 0.6, weight: .regular),
-                .foregroundColor: UIColor.black,
+                .font: PlatformFont.systemFont(ofSize: side * 0.6, weight: .regular),
+                .foregroundColor: PlatformColor.black,
             ]
             let s = NSAttributedString(string: text, attributes: attrs)
             let size = s.size()

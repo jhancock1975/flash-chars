@@ -88,6 +88,7 @@
 		424A7D1468FDD5A1223476B0 /* radical-196.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A6168FC0AEA756023CF44133 /* radical-196.jpg */; };
 		432E91DA868063900FF1485E /* chars.tsv in Resources */ = {isa = PBXBuildFile; fileRef = 76A25983E7557895D9030516 /* chars.tsv */; };
 		434F1B6AB2D0816828A67E7A /* radical-102.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 85D2828432CD1F1DF88B2637 /* radical-102.jpg */; };
+		446A5AC60EE6184752CCA606 /* Platform.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C6EA8099950539FE5634E4A /* Platform.swift */; };
 		463498F1DEEE56A3AC0797AE /* radical-141.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 7E7DE804165897A5B9B821AF /* radical-141.jpg */; };
 		47259886121165650D7E7C31 /* radical-075.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 2DBECACE47360043AFF897F3 /* radical-075.jpg */; };
 		477C3A9F62AE8DF4BAB1EB7F /* radical-126.jpg in Resources */ = {isa = PBXBuildFile; fileRef = FAEB5B586CF41D4E387FB679 /* radical-126.jpg */; };
@@ -369,6 +370,7 @@
 		4B24FFEB5CCF2416C3B579F1 /* radical-074.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-074.jpg"; sourceTree = "<group>"; };
 		4C0FD8AB3471460FEB404AC9 /* radical-209.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-209.jpg"; sourceTree = "<group>"; };
 		4C6021ADBDE3C7EC2253ADCF /* radical-192.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-192.jpg"; sourceTree = "<group>"; };
+		4C6EA8099950539FE5634E4A /* Platform.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Platform.swift; sourceTree = "<group>"; };
 		4EA0C8D169369BB939AE73A2 /* radical-011.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-011.jpg"; sourceTree = "<group>"; };
 		4FEFF3FED682A4361BFBD84D /* radical-205.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-205.jpg"; sourceTree = "<group>"; };
 		502D6D0B656E5EAD81B1298D /* radical-147.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-147.jpg"; sourceTree = "<group>"; };
@@ -614,6 +616,7 @@
 				237399804B767686C3948739 /* AppRouter.swift */,
 				9E867464D5562905D4C43040 /* Assets.xcassets */,
 				349D0E9356F55197F2B0330B /* FlashCharsApp.swift */,
+				4C6EA8099950539FE5634E4A /* Platform.swift */,
 				4733197613F70AD118A87428 /* PrivacyInfo.xcprivacy */,
 				A3B9219CC3A9FACA34E07BD3 /* Camera */,
 				EE8CB971D46B5AFA0619BFEB /* Model */,
@@ -1315,6 +1318,7 @@
 				58CF6EDFC5C99B65594AF0A8 /* PictureDrill.swift in Sources */,
 				22F380BB9823A78FE6DB8724 /* PicturesView.swift in Sources */,
 				AC1D05A6447938982168E1B5 /* Pinyin.swift in Sources */,
+				446A5AC60EE6184752CCA606 /* Platform.swift in Sources */,
 				C3EE4E43EA59FE446A6086A8 /* PracticeSession.swift in Sources */,
 				B87D2830192727F46E91B0E1 /* PracticeView.swift in Sources */,
 				9E1DE39F18349030EC03B599 /* Radical.swift in Sources */,
@@ -1396,12 +1400,13 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
 				MARKETING_VERSION = 1.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = iphoneos;
+				SDKROOT = auto;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 6.0;
@@ -1419,9 +1424,14 @@
 					"@loader_path/Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "John-Hancock.flashcharsTests";
-				SDKROOT = iphoneos;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FlashChars.app/FlashChars";
+				"TEST_HOST[sdk=macosx*]" = "$(BUILT_PRODUCTS_DIR)/FlashChars.app/Contents/MacOS/FlashChars";
 			};
 			name = Release;
 		};
@@ -1430,13 +1440,16 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "Config/FlashChars-macOS.entitlements";
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
+				"ENABLE_APP_SANDBOX[sdk=macosx*]" = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Flash Chars";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
 				INFOPLIST_KEY_NSCameraUsageDescription = "The Camera tab labels what you point it at in Chinese. Video is analysed on your iPhone and never saved or sent anywhere.";
+				"INFOPLIST_KEY_NSCameraUsageDescription[sdk=macosx*]" = "The Camera tab labels what you point it at in Chinese. Video is analysed on your Mac and never saved or sent anywhere.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -1447,7 +1460,11 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "John-Hancock.flashchars";
 				PRODUCT_NAME = FlashChars;
-				SDKROOT = iphoneos;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
@@ -1500,11 +1517,12 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
 				MARKETING_VERSION = 1.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = iphoneos;
+				SDKROOT = auto;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_VERSION = 6.0;
@@ -1522,9 +1540,14 @@
 					"@loader_path/Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "John-Hancock.flashcharsTests";
-				SDKROOT = iphoneos;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FlashChars.app/FlashChars";
+				"TEST_HOST[sdk=macosx*]" = "$(BUILT_PRODUCTS_DIR)/FlashChars.app/Contents/MacOS/FlashChars";
 			};
 			name = Debug;
 		};
@@ -1539,7 +1562,11 @@
 					"@loader_path/Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "John-Hancock.flashcharsUITests";
-				SDKROOT = iphoneos;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = FlashChars;
 			};
@@ -1556,7 +1583,11 @@
 					"@loader_path/Frameworks",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "John-Hancock.flashcharsUITests";
-				SDKROOT = iphoneos;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = FlashChars;
 			};
@@ -1567,13 +1598,16 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "Config/FlashChars-macOS.entitlements";
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
+				"ENABLE_APP_SANDBOX[sdk=macosx*]" = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Flash Chars";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
 				INFOPLIST_KEY_NSCameraUsageDescription = "The Camera tab labels what you point it at in Chinese. Video is analysed on your iPhone and never saved or sent anywhere.";
+				"INFOPLIST_KEY_NSCameraUsageDescription[sdk=macosx*]" = "The Camera tab labels what you point it at in Chinese. Video is analysed on your Mac and never saved or sent anywhere.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -1584,7 +1618,11 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "John-Hancock.flashchars";
 				PRODUCT_NAME = FlashChars;
-				SDKROOT = iphoneos;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;

@@ -1,4 +1,3 @@
-import PencilKit
 import SwiftUI
 
 enum PictureAnswerMode: String, CaseIterable, Identifiable {
@@ -32,15 +31,15 @@ struct PicturesView: View {
                 }
             }
             .navigationTitle("Pictures")
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationTitle()
             .toolbar {
-                ToolbarItem(placement: .topBarTrailing) {
+                ToolbarItem(placement: .barTrailing) {
                     Toggle(isOn: $timerEnabled) { Label("Timed", systemImage: "timer") }
                         .toggleStyle(.button)
                         .accessibilityIdentifier("pictures-timer-toggle")
                 }
                 if let drill {
-                    ToolbarItem(placement: .topBarLeading) {
+                    ToolbarItem(placement: .barLeading) {
                         Text("\(drill.correctCount)/\(drill.answeredCount)")
                             .monospacedDigit()
                             .accessibilityIdentifier("pictures-score")
@@ -85,11 +84,15 @@ private struct PictureCard: View {
     @Bindable var drill: PictureDrill
     @AppStorage(Settings.picturesModeKey) private var mode = PictureAnswerMode.zhuyin
     @Environment(\.horizontalSizeClass) private var sizeClass
-    @State private var drawing = PKDrawing()
+    @State private var drawing = InkDrawing()
     @State private var checking = false
     @FocusState private var typing: Bool
 
+    #if os(macOS)
+    private var wide: Bool { true }
+    #else
     private var wide: Bool { sizeClass == .regular }
+    #endif
 
     var body: some View {
         VStack(spacing: 8) {
@@ -175,7 +178,7 @@ private struct PictureCard: View {
                          keyHeight: 26)
         case .pinyin:
             TextField("pinyin, e.g. mu4 or mù", text: $drill.input)
-                .textInputAutocapitalization(.never)
+                .noAutocapitalization()
                 .autocorrectionDisabled()
                 .submitLabel(.done)
                 .focused($typing)
@@ -202,6 +205,7 @@ private struct PictureCard: View {
                 Text("Next").frame(maxWidth: .infinity, minHeight: 36)
             }
             .buttonStyle(.borderedProminent)
+            .returnKeyDefault()
             .accessibilityIdentifier("pictures-next-card")
             .padding(.horizontal).padding(.vertical, 8)
         } else {
@@ -210,7 +214,7 @@ private struct PictureCard: View {
                     .buttonStyle(.bordered)
                     .accessibilityIdentifier("pictures-skip")
                 if mode == .write {
-                    Button("Clear") { drawing = PKDrawing() }
+                    Button("Clear") { drawing = InkDrawing() }
                         .buttonStyle(.bordered)
                         .accessibilityIdentifier("pictures-clear")
                 }
@@ -219,6 +223,7 @@ private struct PictureCard: View {
                 }
                 .buttonStyle(.borderedProminent)
                 .disabled(!canCheck)
+                .returnKeyDefault()
                 .accessibilityIdentifier("pictures-check")
             }
             .padding(.horizontal).padding(.vertical, 8)
@@ -242,7 +247,7 @@ private struct PictureCard: View {
 
     private func clearAnswer() {
         drill.input = ""
-        drawing = PKDrawing()
+        drawing = InkDrawing()
         checking = false
     }
 
@@ -287,7 +292,7 @@ private struct RadicalPicture: View {
     var body: some View {
         Group {
             if let image = Self.load(radical.number) {
-                Image(uiImage: image).resizable().scaledToFit().frame(maxWidth: .infinity, maxHeight: .infinity)
+                Image(platformImage: image).resizable().scaledToFit().frame(maxWidth: .infinity, maxHeight: .infinity)
                     // Abstract radicals (一 "one" as one apple) need the word to make sense.
                     .overlay(alignment: .bottom) {
                         Text(radical.shortMeaning)
@@ -315,13 +320,13 @@ private struct RadicalPicture: View {
         .accessibilityIdentifier("pictures-card")
     }
 
-    private static let cache = NSCache<NSNumber, UIImage>()
+    private static let cache = NSCache<NSNumber, PlatformImage>()
 
-    static func load(_ number: Int) -> UIImage? {
+    static func load(_ number: Int) -> PlatformImage? {
         if let hit = cache.object(forKey: number as NSNumber) { return hit }
         let name = String(format: "radical-%03d", number)
         guard let url = Bundle.main.url(forResource: name, withExtension: "jpg"),
-              let image = UIImage(contentsOfFile: url.path) else { return nil }
+              let image = PlatformImage(contentsOfFile: url.path) else { return nil }
         cache.setObject(image, forKey: number as NSNumber)
         return image
     }

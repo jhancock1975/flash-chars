@@ -27,7 +27,26 @@ struct ZhuyinKeypad: View {
                 }
             }
         }
+        #if os(macOS)
+        .focusable()
+        .focusEffectDisabled()
+        .focused($typing)
+        .onAppear { typing = true }
+        .onKeyPress(phases: .down) { press in
+            if press.key == .delete || press.key == .deleteForward { onDelete(); return .handled }
+            guard press.modifiers.isEmpty || press.modifiers == .shift,
+                  let c = press.characters.lowercased().first,
+                  let symbol = Zhuyin.standardKeyboard[c] else { return .ignored }
+            onSymbol(symbol)
+            return .handled
+        }
+        #endif
     }
+
+    #if os(macOS)
+    /// The Mac keyboard types zhuyin in the standard layout while the keypad is on screen.
+    @FocusState private var typing: Bool
+    #endif
 
     @ViewBuilder private var deleteKey: some View {
         let button = Button(action: onDelete) {

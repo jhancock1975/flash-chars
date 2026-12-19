@@ -1,6 +1,10 @@
 import AVFoundation
 import Observation
+#if canImport(UIKit)
 import UIKit
+#else
+import AppKit
+#endif
 
 @MainActor @Observable
 final class CameraModel {
@@ -29,7 +33,7 @@ final class CameraModel {
         engine.setSink { [weak self] a in
             Task { @MainActor in self?.receive(a) }
         }
-        if let testImagePath { showPhoto(UIImage(contentsOfFile: testImagePath)) }
+        if let testImagePath { showPhoto(PlatformImage(contentsOfFile: testImagePath)) }
     }
 
     private func receive(_ a: Analysis) {
@@ -75,7 +79,7 @@ final class CameraModel {
         frozen = false
     }
 
-    func showPhoto(_ image: UIImage?) {
+    func showPhoto(_ image: PlatformImage?) {
         guard let segmenter, let cg = image.flatMap(Self.upright) else { failed = true; return }
         source = .photo
         frozen = false
@@ -88,6 +92,7 @@ final class CameraModel {
     }
 
     /// The picture with its orientation applied, at most 1024 points a side.
+    #if canImport(UIKit)
     nonisolated static func upright(_ image: UIImage) -> CGImage? {
         let longest = max(image.size.width, image.size.height)
         let scale = min(1, 1024 / longest)
@@ -99,4 +104,19 @@ final class CameraModel {
             image.draw(in: CGRect(origin: .zero, size: size))
         }.cgImage
     }
+    #else
+    /// An NSImage's bitmap is already upright; just shrink it.
+    nonisolated static func upright(_ image: NSImage) -> CGImage? {
+        guard let cg = image.cgImage(forProposedRect: nil, context: nil, hints: nil) else { return nil }
+        let longest = CGFloat(max(cg.width, cg.height))
+        let scale = min(1, 1024 / longest)
+        let w = Int((CGFloat(cg.width) * scale).rounded()), h = Int((CGFloat(cg.height) * scale).rounded())
+        guard let ctx = CGContext(data: nil, width: w, height: h, bitsPerComponent: 8, bytesPerRow: 0,
+                                  space: CGColorSpace(name: CGColorSpace.sRGB)!,
+                                  bitmapInfo: CGImageAlphaInfo.noneSkipLast.rawValue) else { return nil }
+        ctx.interpolationQuality = .high
+        ctx.draw(cg, in: CGRect(x: 0, y: 0, width: w, height: h))
+        return ctx.makeImage()
+    }
+    #endif
 }

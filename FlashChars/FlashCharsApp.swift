@@ -16,7 +16,13 @@ struct FlashCharsApp: App {
                 // Han unification: without this, devices whose first language is
                 // Japanese or Simplified Chinese draw these code points in their own glyph shapes.
                 .typesettingLanguage(Locale.Language(identifier: "zh-Hant-TW"))
+                #if os(macOS)
+                .frame(minWidth: 640, minHeight: 640)
+                #endif
         }
+        #if os(macOS)
+        .defaultSize(width: 900, height: 700)
+        #endif
     }
 }
 
