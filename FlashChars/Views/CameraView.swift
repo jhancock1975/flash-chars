@@ -11,6 +11,12 @@ struct CameraView: View {
     @Environment(\.scenePhase) private var scenePhase
     @State private var model = CameraModel()
     @State private var pick: PhotosPickerItem?
+    #if os(iOS)
+    @State private var tilt = DeviceTilt()
+    private var labelTurn: Double { tilt.degrees }
+    #else
+    private var labelTurn: Double { 0 }
+    #endif
 
     private var cameraRuns: Bool { isOnScreen && scenePhase == .active && model.wantsCamera }
 
@@ -27,6 +33,10 @@ struct CameraView: View {
         .task(id: cameraRuns) {
             if cameraRuns { await model.startCamera() } else { model.stopCamera() }
         }
+        #if os(iOS)
+        .onAppear { tilt.start() }
+        .onDisappear { tilt.stop() }
+        #endif
         .onChange(of: pick) { _, item in
             guard let item else { return }
             Task {
@@ -44,12 +54,12 @@ struct CameraView: View {
                                    description: Text("The picture could not be read."))
         } else if model.source == .photo {
             if let a = model.analysis {
-                LabelStage(analysis: a, fill: false) { Color.clear }
+                LabelStage(analysis: a, fill: false, turn: labelTurn) { Color.clear }
             } else {
                 ProgressView().tint(.white)
             }
         } else if model.frozen, let a = model.analysis {
-            LabelStage(analysis: a, fill: true) { Color.clear }
+            LabelStage(analysis: a, fill: true, turn: labelTurn) { Color.clear }
         } else {
             switch model.state {
             case .denied:
@@ -77,7 +87,7 @@ struct CameraView: View {
                     .foregroundStyle(.white)
             case .running:
                 if let a = model.analysis {
-                    LabelStage(analysis: a, fill: true) { PreviewView(engine: model.engine) }
+                    LabelStage(analysis: a, fill: true, turn: labelTurn) { PreviewView(engine: model.engine) }
                 } else {
                     PreviewView(engine: model.engine)
                 }
@@ -117,6 +127,8 @@ struct CameraView: View {
 private struct LabelStage<Back: View>: View {
     let analysis: Analysis
     let fill: Bool
+    /// Degrees to turn each label so it reads the right way up however the phone is held.
+    var turn: Double = 0
     @ViewBuilder var back: Back
     @Environment(AppRouter.self) private var router
 
@@ -139,7 +151,11 @@ private struct LabelStage<Back: View>: View {
                 }
                 ForEach(analysis.regions) { region in
                     if let p = spots[region.id] {
-                        Button { router.showBreakDown(region.word) } label: { Chip(region: region) }
+                        Button { router.showBreakDown(region.word) } label: {
+                            Chip(region: region)
+                                .rotationEffect(.degrees(turn))
+                                .animation(.easeInOut(duration: 0.25), value: turn)
+                        }
                             .buttonStyle(.plain)
                             .position(p)
                             .accessibilityLabel("\(region.word) \(region.english)")
@@ -149,7 +165,7 @@ private struct LabelStage<Back: View>: View {
             }
             .frame(width: geo.size.width, height: geo.size.height)
             .clipped()
-            .animation(.easeOut(duration: 0.15), value: spots)
+            .animation(.easeOut(duration: 0.35), value: spots)
         }
     }
 }
@@ -220,6 +236,52 @@ private struct PreviewView: NSViewRepresentable {
             layer = previewLayer
         }
         required init?(coder: NSCoder) { fatalError() }
+    }
+}
+#endif
+
+#if os(iOS)
+/// Which way the phone is physically held. The iPhone screen stays in portrait, so the
+/// camera labels turn themselves to read the right way up, as the Camera app's icons do.
+@MainActor @Observable
+final class DeviceTilt {
+    private(set) var degrees: Double = 0
+    @ObservationIgnored private var token: NSObjectProtocol?
+
+    /// The turn that makes text upright for a device orientation, or nil to keep the
+    /// current one (lying flat, unknown). Only phones: an iPad's screen turns itself.
+    nonisolated static func degrees(for orientation: UIDeviceOrientation, isPhone: Bool) -> Double? {
+        guard isPhone else { return 0 }
+        switch orientation {
+        case .portrait: return 0
+        case .landscapeLeft: return 90
+        case .landscapeRight: return -90
+        case .portraitUpsideDown: return 180
+        default: return nil
+        }
+    }
+
+    func start() {
+        guard token == nil else { return }
+        UIDevice.current.beginGeneratingDeviceOrientationNotifications()
+        update()
+        token = NotificationCenter.default.addObserver(
+            forName: UIDevice.orientationDidChangeNotification, object: nil, queue: .main
+        ) { [weak self] _ in
+            MainActor.assumeIsolated { self?.update() }
+        }
+    }
+
+    func stop() {
+        guard let token else { return }
+        NotificationCenter.default.removeObserver(token)
+        self.token = nil
+        UIDevice.current.endGeneratingDeviceOrientationNotifications()
+    }
+
+    private func update() {
+        let isPhone = UIDevice.current.userInterfaceIdiom == .phone
+        if let d = Self.degrees(for: UIDevice.current.orientation, isPhone: isPhone) { degrees = d }
     }
 }
 #endif

@@ -24,6 +24,7 @@ final class CameraModel {
     let segmenter: SegmentationModel?
     let engine: CaptureEngine
     @ObservationIgnored private var starting = false
+    @ObservationIgnored private var smoother = LabelSmoother()
 
     init() {
         let m = try? SegmentationModel()
@@ -38,7 +39,8 @@ final class CameraModel {
 
     private func receive(_ a: Analysis) {
         guard source == .live, !frozen, state == .running else { return }
-        analysis = a
+        analysis = Analysis(regions: smoother.update(a.regions), overlay: a.overlay,
+                            imageSize: a.imageSize, picture: a.picture)
     }
 
     var wantsCamera: Bool { source == .live && !frozen && segmenter != nil }
@@ -65,6 +67,7 @@ final class CameraModel {
         if frozen {
             frozen = false
             analysis = nil
+            smoother.reset()
         } else if var a = analysis {
             a.picture = engine.lastFrame()
             analysis = a
@@ -77,6 +80,7 @@ final class CameraModel {
         source = .live
         analysis = nil
         frozen = false
+        smoother.reset()
     }
 
     func showPhoto(_ image: PlatformImage?) {
