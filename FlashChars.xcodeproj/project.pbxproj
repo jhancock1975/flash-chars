@@ -151,6 +151,7 @@
 		8B41ADF5369E3C249EBC7B40 /* radical-039.jpg in Resources */ = {isa = PBXBuildFile; fileRef = C42B8BF8B408BAE09E058D2B /* radical-039.jpg */; };
 		8B84A6C86E10508BC584D07E /* CameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2795C2A4D08CD14A9EB8284E /* CameraView.swift */; };
 		8BC20B26988D4883172E07B4 /* radical-044.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8867B3AF067ED1AFDFF0FB2C /* radical-044.jpg */; };
+		8C2BFE859E34C76F9EB3A1EE /* LabelSmootherTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D530BEAE6CCFF4A8F6A6579 /* LabelSmootherTests.swift */; };
 		8D422CD8AD917276A2F1EBB2 /* radical-110.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 633D0C1F49E5E77C4435287E /* radical-110.jpg */; };
 		8F146EB337982147753D8BEE /* radical-068.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 22A60D34C8F0992B69E01696 /* radical-068.jpg */; };
 		8F6DED4E373AFB193FCDA1D9 /* CameraRotationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74944794FE17940E7A68677C /* CameraRotationTests.swift */; };
@@ -221,6 +222,7 @@
 		C95B011EA4E4EC0BC000109D /* radical-010.jpg in Resources */ = {isa = PBXBuildFile; fileRef = ECC049B0EA112C15A0F03D64 /* radical-010.jpg */; };
 		C9FB2ABC7ABE45B17AE199A2 /* radical-088.jpg in Resources */ = {isa = PBXBuildFile; fileRef = DFA44CB5486DACAC8CDC4204 /* radical-088.jpg */; };
 		CA350A96CB48A1DEB5A200D4 /* radical-033.jpg in Resources */ = {isa = PBXBuildFile; fileRef = FF4A01232052D97AB1DE8A1B /* radical-033.jpg */; };
+		CA481F061F547AC56C8EC0FB /* LabelSmoother.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74CAC8DDC13CAFFA6C600D35 /* LabelSmoother.swift */; };
 		CA8C2F224587D2DEEA2C75A5 /* radical-133.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 61CF940E0101C0C2EA5BC693 /* radical-133.jpg */; };
 		CAECEC4263CE5C8D26391EB6 /* radical-030.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E4D77D906D0B0B39C4CD5241 /* radical-030.jpg */; };
 		CAFC4F6725A3A35351F74525 /* radical-024.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 615D9FF3169FB275014CC8CC /* radical-024.jpg */; };
@@ -373,6 +375,7 @@
 		4C0FD8AB3471460FEB404AC9 /* radical-209.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-209.jpg"; sourceTree = "<group>"; };
 		4C6021ADBDE3C7EC2253ADCF /* radical-192.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-192.jpg"; sourceTree = "<group>"; };
 		4C6EA8099950539FE5634E4A /* Platform.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Platform.swift; sourceTree = "<group>"; };
+		4D530BEAE6CCFF4A8F6A6579 /* LabelSmootherTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabelSmootherTests.swift; sourceTree = "<group>"; };
 		4EA0C8D169369BB939AE73A2 /* radical-011.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-011.jpg"; sourceTree = "<group>"; };
 		4FEFF3FED682A4361BFBD84D /* radical-205.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-205.jpg"; sourceTree = "<group>"; };
 		502D6D0B656E5EAD81B1298D /* radical-147.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-147.jpg"; sourceTree = "<group>"; };
@@ -411,6 +414,7 @@
 		70C1547F7951A420113F60E4 /* radical-064.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-064.jpg"; sourceTree = "<group>"; };
 		7310D874D2F7670B798CFF8E /* radical-019.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-019.jpg"; sourceTree = "<group>"; };
 		74944794FE17940E7A68677C /* CameraRotationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraRotationTests.swift; sourceTree = "<group>"; };
+		74CAC8DDC13CAFFA6C600D35 /* LabelSmoother.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabelSmoother.swift; sourceTree = "<group>"; };
 		76388A78203DC9E3BDF71895 /* radical-073.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-073.jpg"; sourceTree = "<group>"; };
 		764E7E30B3B2EB0C5390AAC2 /* radical-050.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-050.jpg"; sourceTree = "<group>"; };
 		76A25983E7557895D9030516 /* chars.tsv */ = {isa = PBXFileReference; path = chars.tsv; sourceTree = "<group>"; };
@@ -641,6 +645,7 @@
 				8223E40C02A1F76E0D3AA60E /* EntitlementTests.swift */,
 				52C21822D34D9F2AB0343057 /* GlyphMatcherTests.swift */,
 				9084D4479A69436F20D9DDEF /* HandwritingTests.swift */,
+				4D530BEAE6CCFF4A8F6A6579 /* LabelSmootherTests.swift */,
 				ECE86706D38F127DAFB17A61 /* MacHostedUITests.swift */,
 				5982844C5EABEE1DDD1D3645 /* PictureDrillTests.swift */,
 				260472DD3C578BB9ADF4C8F0 /* PinyinTests.swift */,
@@ -670,6 +675,7 @@
 				AA5CC860FBB0E49A4E75B4DC /* CameraModel.swift */,
 				230CB623115266C149E4CD55 /* CaptureEngine.swift */,
 				1AB8F3FE0F9CF7208127E4D0 /* LabelLayout.swift */,
+				74CAC8DDC13CAFFA6C600D35 /* LabelSmoother.swift */,
 				E23D8FECE4A1C62994706496 /* Segmentation.swift */,
 			);
 			path = Camera;
@@ -1282,6 +1288,7 @@
 				D8908EC0D0D0B536C5FA6829 /* EntitlementTests.swift in Sources */,
 				E1641AF7D152926EDC8CE1F8 /* GlyphMatcherTests.swift in Sources */,
 				1F8BA52C35BEBFAA7717143B /* HandwritingTests.swift in Sources */,
+				8C2BFE859E34C76F9EB3A1EE /* LabelSmootherTests.swift in Sources */,
 				A97FCA1D09B4F717A07E7611 /* MacHostedUITests.swift in Sources */,
 				1FA29EBCF830FA06A3676DD9 /* PictureDrillTests.swift in Sources */,
 				EC9E50E216C87AD1C04B1919 /* PinyinTests.swift in Sources */,
@@ -1322,6 +1329,7 @@
 				7B73EB13F1392EEA021F3751 /* HandwritingRecognizer.swift in Sources */,
 				DA119AF3458D486080B8D0BB /* InkCanvas.swift in Sources */,
 				3282660E3FD8DD74C8F6CB04 /* LabelLayout.swift in Sources */,
+				CA481F061F547AC56C8EC0FB /* LabelSmoother.swift in Sources */,
 				AF5119FC474BC03167ECF50F /* PaywallView.swift in Sources */,
 				58CF6EDFC5C99B65594AF0A8 /* PictureDrill.swift in Sources */,
 				22F380BB9823A78FE6DB8724 /* PicturesView.swift in Sources */,
