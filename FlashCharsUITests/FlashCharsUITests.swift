@@ -117,7 +117,12 @@ final class FlashCharsUITests: XCTestCase {
     }
 
     func testPasteButtonBreaksDownAPhrase() {
+        #if os(iOS)
         UIPasteboard.general.string = "我愛台灣"
+        #else
+        NSPasteboard.general.clearContents()
+        NSPasteboard.general.setString("我愛台灣", forType: .string)
+        #endif
         let app = launch()
         app.tabBars.buttons["Break Down"].tap()
         let paste = app.buttons["Paste"]

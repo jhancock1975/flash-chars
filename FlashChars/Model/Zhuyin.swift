@@ -15,6 +15,24 @@ enum Zhuyin {
 
     static let toneMarks: Set<Character> = ["ˉ", "ˊ", "ˇ", "ˋ", "˙"]
 
+    /// The standard (大千) zhuyin layout on a US keyboard, for typing on a Mac.
+    /// Space is the first tone, as in the system Zhuyin input method.
+    static let standardKeyboard: [Character: String] = {
+        let rows: [(String, [String])] = [
+            ("1qaz2wsxedcrfv5tgbyhnujm8ik,9ol.0p;/-",
+             ["ㄅ", "ㄆ", "ㄇ", "ㄈ", "ㄉ", "ㄊ", "ㄋ", "ㄌ", "ㄍ", "ㄎ", "ㄏ", "ㄐ", "ㄑ", "ㄒ",
+              "ㄓ", "ㄔ", "ㄕ", "ㄖ", "ㄗ", "ㄘ", "ㄙ", "ㄧ", "ㄨ", "ㄩ", "ㄚ", "ㄛ", "ㄜ", "ㄝ",
+              "ㄞ", "ㄟ", "ㄠ", "ㄡ", "ㄢ", "ㄣ", "ㄤ", "ㄥ", "ㄦ"]),
+            (" 6347", ["ˉ", "ˊ", "ˇ", "ˋ", "˙"]),
+        ]
+        var map: [Character: String] = [:]
+        for (keys, symbols) in rows {
+            precondition(keys.count == symbols.count)
+            for (k, s) in zip(keys, symbols) { map[k] = s }
+        }
+        return map
+    }()
+
     /// Canonical form for comparison: no first-tone mark, neutral-tone dot last,
     /// no spaces. Taiwan writes the dot first (˙ㄉㄜ); both spellings compare equal.
     static func normalize(_ s: String) -> String {

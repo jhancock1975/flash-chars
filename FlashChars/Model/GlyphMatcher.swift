@@ -1,5 +1,9 @@
 import CoreGraphics
+#if canImport(UIKit)
 import UIKit
+#else
+import AppKit
+#endif
 
 /// Matches a hand-drawn shape against the 214 radicals (and the forms a learner
 /// may write for them) by shape alone. Every drawing is cropped to its ink,
@@ -68,6 +72,16 @@ final class GlyphMatcher: Sendable {
     /// Black glyph on white at a size where strokes are well resolved.
     static func render(_ glyph: String, fontName: String) -> CGImage {
         let size = CGSize(width: 160, height: 160)
+        #if os(macOS)
+        let font = NSFont(name: fontName, size: 120) ?? NSFont.systemFont(ofSize: 120)
+        return PlatformRender.image(size: size) { ctx in
+            ctx.setFillColor(CGColor(gray: 1, alpha: 1))
+            ctx.fill(CGRect(origin: .zero, size: size))
+            let s = NSAttributedString(string: glyph, attributes: [.font: font, .foregroundColor: NSColor.black])
+            let box = s.size()
+            s.draw(at: CGPoint(x: (size.width - box.width) / 2, y: (size.height - box.height) / 2))
+        }.cgImage!
+        #else
         let format = UIGraphicsImageRendererFormat()
         format.scale = 1
         format.opaque = true
@@ -80,6 +94,7 @@ final class GlyphMatcher: Sendable {
             s.draw(at: CGPoint(x: (size.width - box.width) / 2, y: (size.height - box.height) / 2))
         }
         return image.cgImage!
+        #endif
     }
 
     /// Crop to the ink, fit into the box keeping aspect, centre. Nil if there is no ink.

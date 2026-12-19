@@ -4,6 +4,7 @@
 #   scripts/test.sh            # unit tests
 #   scripts/test.sh --ui       # unit + UI tests
 #   TEST_DESTINATION='platform=iOS Simulator,name=iPhone 17 Pro' scripts/test.sh
+#   TEST_DESTINATION='platform=macOS' scripts/test.sh   # unit tests on the Mac (do not add --ui: it drives the mouse)
 #
 # Read the exit status, not the tail of the log.
 set -uo pipefail

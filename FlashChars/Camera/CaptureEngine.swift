@@ -52,7 +52,14 @@ final class CaptureEngine: NSObject, @unchecked Sendable, AVCaptureVideoDataOutp
 
     private func configureIfNeeded() -> Bool {
         if configured { return true }
-        guard let device = AVCaptureDevice.default(.builtInWideAngleCamera, for: .video, position: .back),
+        #if os(iOS)
+        let found = AVCaptureDevice.default(.builtInWideAngleCamera, for: .video, position: .back)
+        #else
+        let found = AVCaptureDevice.default(for: .video)
+            ?? AVCaptureDevice.DiscoverySession(deviceTypes: [.builtInWideAngleCamera, .external, .continuityCamera],
+                                                mediaType: .video, position: .unspecified).devices.first
+        #endif
+        guard let device = found,
               let input = try? AVCaptureDeviceInput(device: device) else { return false }
         session.beginConfiguration()
         session.sessionPreset = .hd1280x720
@@ -70,6 +77,7 @@ final class CaptureEngine: NSObject, @unchecked Sendable, AVCaptureVideoDataOutp
 
     /// Keeps the preview and the frames given to the model upright as the device turns.
     /// Call on the main thread with the preview's layer, again whenever it lays out.
+    #if os(iOS)
     @MainActor func updateRotation(previewLayer: AVCaptureVideoPreviewLayer) {
         guard configured, let device = (session.inputs.first as? AVCaptureDeviceInput)?.device else { return }
         if rotation == nil || rotation?.device != device {
@@ -86,6 +94,8 @@ final class CaptureEngine: NSObject, @unchecked Sendable, AVCaptureVideoDataOutp
             }
         }
     }
+
+    #endif
 
     /// The last frame the model labelled, as a picture.
     func lastFrame() -> CGImage? {

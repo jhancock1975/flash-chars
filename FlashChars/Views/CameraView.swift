@@ -1,6 +1,9 @@
 import AVFoundation
 import PhotosUI
 import SwiftUI
+#if os(macOS)
+import AppKit
+#endif
 
 /// Live camera with everything in view labelled in Chinese. Tap a label to break the word down.
 struct CameraView: View {
@@ -19,7 +22,7 @@ struct CameraView: View {
             }
             .safeAreaInset(edge: .bottom) { controls }
             .navigationTitle("Camera")
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationTitle()
         }
         .task(id: cameraRuns) {
             if cameraRuns { await model.startCamera() } else { model.stopCamera() }
@@ -28,7 +31,7 @@ struct CameraView: View {
             guard let item else { return }
             Task {
                 if let data = try? await item.loadTransferable(type: Data.self) {
-                    model.showPhoto(UIImage(data: data))
+                    model.showPhoto(PlatformImage(data: data))
                 }
                 pick = nil
             }
@@ -56,7 +59,13 @@ struct CameraView: View {
                     Text("Allow the camera in Settings to label what you see. You can still label a photo.")
                 } actions: {
                     Button("Open Settings") {
+                        #if os(iOS)
                         if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
+                        #else
+                        if let url = URL(string: "x-apple.systempreferences:com.apple.preference.security?Privacy_Camera") {
+                            NSWorkspace.shared.open(url)
+                        }
+                        #endif
                     }
                     .buttonStyle(.borderedProminent)
                     .accessibilityIdentifier("camera-settings")
@@ -162,6 +171,7 @@ private struct Chip: View {
     }
 }
 
+#if os(iOS)
 /// The camera's preview layer; fills the view and follows the device's orientation.
 private struct PreviewView: UIViewRepresentable {
     let engine: CaptureEngine
@@ -184,3 +194,28 @@ private struct PreviewView: UIViewRepresentable {
         override func layoutSubviews() { super.layoutSubviews(); refresh() }
     }
 }
+#else
+/// The camera's preview layer; fills the view.
+private struct PreviewView: NSViewRepresentable {
+    let engine: CaptureEngine
+
+    func makeNSView(context: Context) -> Layer {
+        let v = Layer()
+        v.previewLayer.session = engine.session
+        v.previewLayer.videoGravity = .resizeAspectFill
+        return v
+    }
+
+    func updateNSView(_ v: Layer, context: Context) {}
+
+    final class Layer: NSView {
+        let previewLayer = AVCaptureVideoPreviewLayer()
+        init() {
+            super.init(frame: .zero)
+            wantsLayer = true
+            layer = previewLayer
+        }
+        required init?(coder: NSCoder) { fatalError() }
+    }
+}
+#endif

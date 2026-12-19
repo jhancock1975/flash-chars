@@ -62,3 +62,17 @@ struct RadicalDataTests {
         #expect(RadicalStore.radical(number: 196)?.char == "鳥")
     }
 }
+
+@Suite struct ZhuyinKeyboardTests {
+    @Test func everySymbolHasExactlyOneKey() {
+        let all = Zhuyin.initials + Zhuyin.medials + Zhuyin.finals + Zhuyin.tones
+        let mapped = Array(Zhuyin.standardKeyboard.values)
+        #expect(Set(mapped) == Set(all))
+        #expect(mapped.count == all.count)
+    }
+
+    @Test func typingMuFourthTone() {
+        let typed = "aj4".compactMap { Zhuyin.standardKeyboard[$0] }.joined()
+        #expect(typed == "ㄇㄨˋ")
+    }
+}

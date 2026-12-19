@@ -18,15 +18,15 @@ struct PracticeView: View {
                 }
             }
             .navigationTitle("Radicals")
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationTitle()
             .toolbar {
-                ToolbarItem(placement: .topBarTrailing) {
+                ToolbarItem(placement: .barTrailing) {
                     Toggle(isOn: $timerEnabled) { Label("Timed", systemImage: "timer") }
                         .toggleStyle(.button)
                         .accessibilityIdentifier("practice-timer-toggle")
                 }
                 if let session {
-                    ToolbarItem(placement: .topBarLeading) {
+                    ToolbarItem(placement: .barLeading) {
                         Text("\(session.correctCount)/\(session.answeredCount)")
                             .monospacedDigit()
                             .accessibilityIdentifier("practice-score")
@@ -64,12 +64,16 @@ struct PracticeView: View {
     }
 }
 
-private struct PracticeCard: View {
+struct PracticeCard: View {
     @Bindable var session: PracticeSession
     @Environment(\.horizontalSizeClass) private var sizeClass
 
     /// iPad: a bigger radical, and the drill kept to a comfortable width.
+    #if os(macOS)
+    private var wide: Bool { true }
+    #else
     private var wide: Bool { sizeClass == .regular }
+    #endif
 
     var body: some View {
         VStack(spacing: 12) {
@@ -91,6 +95,7 @@ private struct PracticeCard: View {
                     Text("Next").frame(maxWidth: .infinity, minHeight: 36)
                 }
                 .buttonStyle(.borderedProminent)
+                .returnKeyDefault()
                 .accessibilityIdentifier("practice-next")
             } else {
                 ZhuyinKeypad(onSymbol: session.type, onDelete: session.deleteBackward)
@@ -105,6 +110,7 @@ private struct PracticeCard: View {
                     }
                     .buttonStyle(.borderedProminent)
                     .disabled(Zhuyin.normalize(session.input).isEmpty)
+                    .returnKeyDefault()
                     .accessibilityIdentifier("practice-check")
                 }
             }

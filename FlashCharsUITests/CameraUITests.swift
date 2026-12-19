@@ -12,7 +12,9 @@ final class CameraUITests: XCTestCase {
         }
         let app = XCUIApplication()
         app.launchArguments = ["-uiTestEntitlement", "unlocked", "-uiTestCameraImage", path, "-uiTestResetSettings", "YES"]
+        #if os(iOS)
         if UIDevice.current.userInterfaceIdiom == .pad { XCUIDevice.shared.orientation = .landscapeLeft }
+        #endif
         app.launch()
         let tab = app.tabBars.buttons["Camera"]
         (tab.exists ? tab : app.buttons["Camera"].firstMatch).tap()
