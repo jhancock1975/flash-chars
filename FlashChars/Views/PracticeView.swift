@@ -64,7 +64,7 @@ struct PracticeView: View {
     }
 }
 
-private struct PracticeCard: View {
+struct PracticeCard: View {
     @Bindable var session: PracticeSession
     @Environment(\.horizontalSizeClass) private var sizeClass
 

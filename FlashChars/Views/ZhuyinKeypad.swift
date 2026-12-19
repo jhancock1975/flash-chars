@@ -33,7 +33,9 @@ struct ZhuyinKeypad: View {
         .focused($typing)
         .onAppear { typing = true }
         .onKeyPress(phases: .down) { press in
-            if press.key == .delete || press.key == .deleteForward { onDelete(); return .handled }
+            // Backspace arrives as U+007F from a Mac keyboard; KeyEquivalent.delete is U+0008.
+            if press.key == .delete || press.key == .deleteForward
+                || press.characters == "\u{7F}" || press.characters == "\u{8}" { onDelete(); return .handled }
             guard press.modifiers.isEmpty || press.modifiers == .shift,
                   let c = press.characters.lowercased().first,
                   let symbol = Zhuyin.standardKeyboard[c] else { return .ignored }

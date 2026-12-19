@@ -85,6 +85,16 @@ enum InkImage {
 struct InkDrawing: Equatable {
     var strokes: [[CGPoint]] = []
     init() {}
+
+    /// What the canvas's drag gesture does for each sample: the first of a drag starts
+    /// a stroke, later ones extend it.
+    mutating func drag(to point: CGPoint, starting: Bool) {
+        if starting {
+            strokes.append([point])
+        } else if !strokes.isEmpty {
+            strokes[strokes.count - 1].append(point)
+        }
+    }
 }
 
 /// A white drawing surface that takes the mouse or a trackpad.
@@ -106,12 +116,8 @@ struct InkCanvas: View {
         .background(Color.white)
         .gesture(DragGesture(minimumDistance: 0)
             .onChanged { value in
-                if !drawingStroke {
-                    drawingStroke = true
-                    drawing.strokes.append([value.location])
-                } else if !drawing.strokes.isEmpty {
-                    drawing.strokes[drawing.strokes.count - 1].append(value.location)
-                }
+                drawing.drag(to: value.location, starting: !drawingStroke)
+                drawingStroke = true
             }
             .onEnded { _ in drawingStroke = false })
         .environment(\.colorScheme, .light)
