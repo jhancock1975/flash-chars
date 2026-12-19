@@ -190,8 +190,12 @@ private struct PreviewView: UIViewRepresentable {
         weak var engine: CaptureEngine?
         override class var layerClass: AnyClass { AVCaptureVideoPreviewLayer.self }
         var previewLayer: AVCaptureVideoPreviewLayer { layer as! AVCaptureVideoPreviewLayer }
-        func refresh() { engine?.updateRotation(previewLayer: previewLayer) }
+        func refresh() {
+            let orientation = window?.windowScene?.effectiveGeometry.interfaceOrientation ?? .portrait
+            engine?.updateRotation(previewLayer: previewLayer, orientation: orientation)
+        }
         override func layoutSubviews() { super.layoutSubviews(); refresh() }
+        override func didMoveToWindow() { super.didMoveToWindow(); refresh() }
     }
 }
 #else

@@ -1,5 +1,8 @@
 import AVFoundation
 import CoreImage
+#if os(iOS)
+import UIKit
+#endif
 import os
 
 /// Owns the capture session and runs the model on frames, off the main thread.
@@ -14,8 +17,13 @@ final class CaptureEngine: NSObject, @unchecked Sendable, AVCaptureVideoDataOutp
     private let frameQueue = DispatchQueue(label: "flashchars.capture.frames", qos: .userInitiated)
     private let model: SegmentationModel?
     private var configured = false
-    private var rotation: AVCaptureDevice.RotationCoordinator?
     private var lastRun = CMTime.invalid
+    #if os(iOS)
+    /// The last rotation asked for, and the preview it was for: applied again once the
+    /// session is configured, in case the preview laid out before the camera was ready.
+    private let wantedAngle = OSAllocatedUnfairLock<CGFloat?>(initialState: nil)
+    @MainActor private weak var previewLayer: AVCaptureVideoPreviewLayer?
+    #endif
     private final class Frame: @unchecked Sendable { let buffer: CVPixelBuffer; init(_ b: CVPixelBuffer) { buffer = b } }
     private let latest = OSAllocatedUnfairLock<Frame?>(initialState: nil)
     private let sink = OSAllocatedUnfairLock<(@Sendable (Analysis) -> Void)?>(initialState: nil)
@@ -72,25 +80,44 @@ final class CaptureEngine: NSObject, @unchecked Sendable, AVCaptureVideoDataOutp
         session.addOutput(output)
         session.commitConfiguration()
         configured = true
+        #if os(iOS)
+        if let angle = wantedAngle.withLock({ $0 }) {
+            Task { @MainActor in self.applyRotation(angle) }
+        }
+        #endif
         return true
     }
 
-    /// Keeps the preview and the frames given to the model upright as the device turns.
-    /// Call on the main thread with the preview's layer, again whenever it lays out.
     #if os(iOS)
-    @MainActor func updateRotation(previewLayer: AVCaptureVideoPreviewLayer) {
-        guard configured, let device = (session.inputs.first as? AVCaptureDeviceInput)?.device else { return }
-        if rotation == nil || rotation?.device != device {
-            rotation = AVCaptureDevice.RotationCoordinator(device: device, previewLayer: previewLayer)
+    /// The rotation that shows the back camera upright in a screen laid out in this orientation.
+    /// The preview and the frames given to the model both follow the screen, not the device,
+    /// so on an iPhone (locked to portrait) the picture always fills the screen the right way up.
+    nonisolated static func rotationAngle(for orientation: UIInterfaceOrientation) -> CGFloat {
+        switch orientation {
+        case .landscapeRight: 0
+        case .landscapeLeft: 180
+        case .portraitUpsideDown: 270
+        default: 90
         }
-        guard let rotation else { return }
-        let preview = rotation.videoRotationAngleForHorizonLevelPreview
-        let capture = rotation.videoRotationAngleForHorizonLevelCapture
-        if let c = previewLayer.connection, c.isVideoRotationAngleSupported(preview) { c.videoRotationAngle = preview }
+    }
+
+    /// Sets the preview and frame rotation for the screen's current orientation.
+    /// Call on the main thread whenever the preview lays out or the screen turns.
+    @MainActor func updateRotation(previewLayer: AVCaptureVideoPreviewLayer, orientation: UIInterfaceOrientation) {
+        self.previewLayer = previewLayer
+        let angle = Self.rotationAngle(for: orientation)
+        wantedAngle.withLock { $0 = angle }
+        applyRotation(angle)
+    }
+
+    @MainActor private func applyRotation(_ angle: CGFloat) {
+        if let c = previewLayer?.connection, c.isVideoRotationAngleSupported(angle), c.videoRotationAngle != angle {
+            c.videoRotationAngle = angle
+        }
         sessionQueue.async {
-            if let c = self.output.connection(with: .video), c.isVideoRotationAngleSupported(capture),
-               c.videoRotationAngle != capture {
-                c.videoRotationAngle = capture
+            if let c = self.output.connection(with: .video), c.isVideoRotationAngleSupported(angle),
+               c.videoRotationAngle != angle {
+                c.videoRotationAngle = angle
             }
         }
     }
