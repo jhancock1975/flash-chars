@@ -56,7 +56,7 @@ struct CameraView: View {
             if let a = model.analysis {
                 LabelStage(analysis: a, fill: false, turn: labelTurn) { Color.clear }
             } else {
-                ProgressView().tint(.white)
+                PleaseWait()
             }
         } else if model.frozen, let a = model.analysis {
             LabelStage(analysis: a, fill: true, turn: labelTurn) { Color.clear }
@@ -89,10 +89,13 @@ struct CameraView: View {
                 if let a = model.analysis {
                     LabelStage(analysis: a, fill: true, turn: labelTurn) { PreviewView(engine: model.engine) }
                 } else {
+                    // The preview can stay black for a moment while the camera warms up
+                    // and the first labels come back, so say what is happening.
                     PreviewView(engine: model.engine)
+                        .overlay { PleaseWait() }
                 }
             case .idle:
-                ProgressView().tint(.white)
+                PleaseWait()
             }
         }
     }
@@ -120,6 +123,23 @@ struct CameraView: View {
         .padding(.vertical, 10)
         .frame(maxWidth: .infinity)
         .background(.black.opacity(0.5))
+    }
+}
+
+/// Shown while the camera starts or a picture is being labelled, so the screen is never just black.
+struct PleaseWait: View {
+    var body: some View {
+        VStack(spacing: 10) {
+            ProgressView().tint(.white).controlSize(.large)
+            Text("請稍候").font(.title2.bold())
+            Text("Please wait").font(.headline)
+        }
+        .foregroundStyle(.white)
+        .padding(24)
+        .background(.black.opacity(0.55), in: RoundedRectangle(cornerRadius: 16))
+        .accessibilityElement(children: .combine)
+        .accessibilityLabel("請稍候, Please wait")
+        .accessibilityIdentifier("camera-wait")
     }
 }
 

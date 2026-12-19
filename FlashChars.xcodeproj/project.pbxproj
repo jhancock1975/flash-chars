@@ -80,6 +80,7 @@
 		3A2A71E2B157F9A118ECAA25 /* radical-210.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B96D761E83D418DD7D169DC3 /* radical-210.jpg */; };
 		3A63EF94E35F60BF713D3970 /* radical-150.jpg in Resources */ = {isa = PBXBuildFile; fileRef = EA99ADA22BA5229DA6B523AF /* radical-150.jpg */; };
 		3C87F5FF503AC3A5EA31BAA5 /* radical-097.jpg in Resources */ = {isa = PBXBuildFile; fileRef = DBAB9925A5640E2BA3CCA639 /* radical-097.jpg */; };
+		3D29AB6C6C779F32586594C3 /* PleaseWaitTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4469EC5E2D42F7FA0B673C9 /* PleaseWaitTests.swift */; };
 		3D3E0DF39276E35192DF47F1 /* radical-203.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 1398F00F26B4AFD30182074E /* radical-203.jpg */; };
 		3F664C0DF6C2092BE3CFC4E8 /* radical-143.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 904F7CE6B57B3A10370EE488 /* radical-143.jpg */; };
 		4026F2F441A6C7975AA4BE49 /* radical-157.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CF92FF7EB197922505BA5629 /* radical-157.jpg */; };
@@ -552,6 +553,7 @@
 		F1741B12430ECA1670709EE6 /* radical-178.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-178.jpg"; sourceTree = "<group>"; };
 		F19B337151EF5594038A406A /* radical-191.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-191.jpg"; sourceTree = "<group>"; };
 		F3FA32CBCAA5089E3FE434B0 /* radical-138.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-138.jpg"; sourceTree = "<group>"; };
+		F4469EC5E2D42F7FA0B673C9 /* PleaseWaitTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PleaseWaitTests.swift; sourceTree = "<group>"; };
 		F510E7F3A1D911BA110469CB /* radical-023.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-023.jpg"; sourceTree = "<group>"; };
 		F5947CE17E4EDFFBF3D1ECA9 /* radical-095.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-095.jpg"; sourceTree = "<group>"; };
 		F6B6E14A3B2DA247FD5854CE /* radical-014.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-014.jpg"; sourceTree = "<group>"; };
@@ -649,6 +651,7 @@
 				ECE86706D38F127DAFB17A61 /* MacHostedUITests.swift */,
 				5982844C5EABEE1DDD1D3645 /* PictureDrillTests.swift */,
 				260472DD3C578BB9ADF4C8F0 /* PinyinTests.swift */,
+				F4469EC5E2D42F7FA0B673C9 /* PleaseWaitTests.swift */,
 				403D9EB44168B1B5A95A0AA5 /* PracticeSessionTests.swift */,
 				E6CAD1AA594FAFD69830630D /* ZhuyinTests.swift */,
 			);
@@ -1292,6 +1295,7 @@
 				A97FCA1D09B4F717A07E7611 /* MacHostedUITests.swift in Sources */,
 				1FA29EBCF830FA06A3676DD9 /* PictureDrillTests.swift in Sources */,
 				EC9E50E216C87AD1C04B1919 /* PinyinTests.swift in Sources */,
+				3D29AB6C6C779F32586594C3 /* PleaseWaitTests.swift in Sources */,
 				A9915A7C20D74658E9D6F35B /* PracticeSessionTests.swift in Sources */,
 				1956015DDAFA8A9BD5EAEF26 /* ZhuyinTests.swift in Sources */,
 			);
@@ -1396,7 +1400,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 7;
+				CURRENT_PROJECT_VERSION = 8;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = 5H22F8M69N;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -1519,7 +1523,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 7;
+				CURRENT_PROJECT_VERSION = 8;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = 5H22F8M69N;
 				ENABLE_NS_ASSERTIONS = NO;
