@@ -12,3 +12,10 @@
   the app ships on the App Store under Apache 2.0.
 - Never commit App Store Connect keys (`*.p8`), profiles, or certificates.
 - Ship finished work: branch, commit, PR, squash-merge, back to a clean `main`.
+- Background watchers (App Review status, long builds, uploads) must prove they work:
+  never send their errors to `/dev/null`; print a timestamped line on every check;
+  stop with a loud failure after two failed checks in a row; keep their helper
+  scripts somewhere durable, not a scratch or temp folder; run the first check and
+  read its output before saying the watcher is running. Every status report that
+  says something is being watched quotes the watcher's last check time. With no
+  recent check line to show, say it is not working.
