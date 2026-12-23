@@ -33,6 +33,12 @@ enum Zhuyin {
         return map
     }()
 
+    /// The on-screen keypad rows in the standard (大千) layout, as on the system Zhuyin
+    /// keyboard: the US keyboard's rows read through `standardKeyboard`. The first
+    /// tone (ˉ, the space bar there) is not in these rows.
+    static let standardRows: [[String]] = ["1234567890-", "qwertyuiop", "asdfghjkl;", "zxcvbnm,./"]
+        .map { row in row.compactMap { standardKeyboard[$0] } }
+
     /// Canonical form for comparison: no first-tone mark, neutral-tone dot last,
     /// no spaces. Taiwan writes the dot first (˙ㄉㄜ); both spellings compare equal.
     static func normalize(_ s: String) -> String {

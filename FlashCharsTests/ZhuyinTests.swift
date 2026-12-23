@@ -76,3 +76,22 @@ struct RadicalDataTests {
         #expect(typed == "ㄇㄨˋ")
     }
 }
+
+/// The on-screen keypad follows the system Zhuyin keyboard's standard (大千) layout.
+@Suite struct ZhuyinStandardRowsTests {
+    @Test func rowsMatchTheSystemKeyboard() {
+        #expect(Zhuyin.standardRows == [
+            ["ㄅ", "ㄉ", "ˇ", "ˋ", "ㄓ", "ˊ", "˙", "ㄚ", "ㄞ", "ㄢ", "ㄦ"],
+            ["ㄆ", "ㄊ", "ㄍ", "ㄐ", "ㄔ", "ㄗ", "ㄧ", "ㄛ", "ㄟ", "ㄣ"],
+            ["ㄇ", "ㄋ", "ㄎ", "ㄑ", "ㄕ", "ㄘ", "ㄨ", "ㄜ", "ㄠ", "ㄤ"],
+            ["ㄈ", "ㄌ", "ㄏ", "ㄒ", "ㄖ", "ㄙ", "ㄩ", "ㄝ", "ㄡ", "ㄥ"],
+        ])
+    }
+
+    @Test func everySymbolAndToneAppearsOnce() {
+        let keys = Zhuyin.standardRows.flatMap { $0 } + ["ˉ"]
+        let all = Zhuyin.initials + Zhuyin.medials + Zhuyin.finals + Zhuyin.tones
+        #expect(keys.count == all.count)
+        #expect(Set(keys) == Set(all))
+    }
+}

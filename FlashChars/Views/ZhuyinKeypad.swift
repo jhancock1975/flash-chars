@@ -9,22 +9,28 @@ struct ZhuyinKeypad: View {
     var keyHeight: CGFloat = 40
     private var compact: Bool { keyHeight < 40 }
 
-    private let symbols = Zhuyin.initials + Zhuyin.medials + Zhuyin.finals
-    private let columns = Array(repeating: GridItem(.flexible(), spacing: 6), count: 8)
+    private let rows = Zhuyin.standardRows
+    private var spacing: CGFloat { compact ? 3 : 4 }
 
+    /// The standard (大千) layout of the system Zhuyin keyboard: 11 columns, tones in
+    /// the top row, the first tone as a bar along the bottom, delete at the end of the last row.
     var body: some View {
-        VStack(spacing: 6) {
-            LazyVGrid(columns: columns, spacing: 6) {
-                ForEach(symbols, id: \.self) { s in
-                    key(s, tint: Zhuyin.medials.contains(s) ? .teal : .primary)
+        Grid(horizontalSpacing: spacing, verticalSpacing: spacing) {
+            ForEach(rows.indices, id: \.self) { r in
+                GridRow {
+                    ForEach(rows[r], id: \.self) { s in
+                        key(s, tint: tint(for: s))
+                    }
+                    if r == rows.count - 1 {
+                        deleteKey
+                    } else if rows[r].count < 11 {
+                        Color.clear.gridCellUnsizedAxes([.horizontal, .vertical])
+                    }
                 }
-                deleteKey
-                    .gridCellColumns(3)
             }
-            HStack(spacing: 6) {
-                ForEach(Zhuyin.tones, id: \.self) { t in
-                    key(t, tint: .orange, font: .title.bold())
-                }
+            GridRow {
+                key("ˉ", tint: .orange)
+                    .gridCellColumns(11)
             }
         }
         #if os(macOS)
@@ -50,32 +56,46 @@ struct ZhuyinKeypad: View {
     @FocusState private var typing: Bool
     #endif
 
-    @ViewBuilder private var deleteKey: some View {
-        let button = Button(action: onDelete) {
-            Image(systemName: "delete.left")
-                .frame(maxWidth: .infinity, minHeight: keyHeight)
-                .background { if compact { RoundedRectangle(cornerRadius: 8).fill(.secondary.opacity(0.15)) } }
-        }
-        if compact {
-            button.buttonStyle(.plain).foregroundStyle(.red)
-                .accessibilityLabel("Delete").accessibilityIdentifier("key-delete")
-        } else {
-            button.buttonStyle(.bordered)
-                .accessibilityLabel("Delete").accessibilityIdentifier("key-delete")
-        }
+    private func tint(for s: String) -> Color {
+        if Zhuyin.medials.contains(s) { return .teal }
+        if Zhuyin.tones.contains(s) { return .orange }
+        return .primary
     }
 
-    @ViewBuilder private func key(_ s: String, tint: Color, font: Font = .title3) -> some View {
-        let button = Button { onSymbol(s) } label: {
-            Text(s)
-                .font(compact ? (font == .title3 ? .callout.bold() : .title3.bold()) : font)
-                .frame(maxWidth: .infinity, minHeight: keyHeight)
-                .background { if compact { RoundedRectangle(cornerRadius: 8).fill(tint.opacity(0.15)) } }
+    private var deleteKey: some View {
+        Button(action: onDelete) {
+            Image(systemName: "delete.left")
+                .font(compact ? .callout.bold() : .body.bold())
+                .frame(maxWidth: .infinity, minHeight: keyHeight, maxHeight: keyHeight)
+                .background(RoundedRectangle(cornerRadius: 6).fill(Color.red.opacity(0.15)))
         }
-        if compact {
-            button.buttonStyle(.plain).foregroundStyle(tint).accessibilityIdentifier("key-\(s)")
-        } else {
-            button.buttonStyle(.bordered).tint(tint).accessibilityIdentifier("key-\(s)")
+        .buttonStyle(.plain)
+        .foregroundStyle(.red)
+        .accessibilityLabel("Delete")
+        .accessibilityIdentifier("key-delete")
+    }
+
+    /// Tone marks are tiny glyphs that sit high in the font, so they get a larger,
+    /// heavier face and are nudged down to the middle of the key.
+    private func toneSize(_ s: String) -> CGFloat? {
+        Zhuyin.tones.contains(s) ? (compact ? 26 : 32) : nil
+    }
+
+    private func key(_ s: String, tint: Color) -> some View {
+        Button { onSymbol(s) } label: {
+            Group {
+                if let size = toneSize(s) {
+                    Text(s).font(.system(size: size, weight: .black)).offset(y: size * 0.28)
+                } else {
+                    Text(s).font(compact ? .callout.bold() : .title3).minimumScaleFactor(0.6)
+                }
+            }
+                .frame(maxWidth: .infinity, minHeight: keyHeight, maxHeight: keyHeight)
+                .background(RoundedRectangle(cornerRadius: 6).fill(tint.opacity(0.15)))
+                .contentShape(Rectangle())
         }
+        .buttonStyle(.plain)
+        .foregroundStyle(tint)
+        .accessibilityIdentifier("key-\(s)")
     }
 }
