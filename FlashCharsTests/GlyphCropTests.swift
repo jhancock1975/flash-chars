@@ -24,7 +24,7 @@ struct GlyphCropTests {
 
     @Test func topOf監IsTheTopOf監() throws {
         let parts = Self.crops("監")
-        let top = try #require(parts.first { $0.0.shape?.name.hasPrefix("監字頭 ") == true })
+        let top = try #require(parts.first { $0.0.shape?.name.hasPrefix("臥的變形 ") == true })
         #expect(top.1 == GlyphCrop(glyph: "監", steps: [.init(horizontal: false, index: 0, count: 2)]))
         let crop = try #require(top.1)
         let (bitmap, r) = try #require(GlyphCropper.region(crop))

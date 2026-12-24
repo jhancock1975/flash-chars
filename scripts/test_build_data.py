@@ -9,7 +9,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_data import OUT, describe, pinyin_to_zhuyin, stroke_name, zhuyin_to_pinyin  # noqa: E402
+from build_data import OUT, describe, load_forms, pinyin_to_zhuyin, stroke_name, zhuyin_to_pinyin  # noqa: E402
 
 CASES = {
     # tones
@@ -129,11 +129,24 @@ class ShapeLabelTests(unittest.TestCase):
         self.assertTrue(all(k in rows for k in numbered), "every numbered shape has a label")
         # Named after the common character they are found in, and where.
         self.assertEqual(rows["38462"], ("愛字頭 · top of 愛", "⺤ over (冖 over 心)"))
-        self.assertEqual(rows["99846"], ("興字頭 · top of 興", "臼 with 同 inside"))
+        self.assertEqual(rows["99846"], ("興去下部 · 興 without its bottom", "臼 with 同 inside"))
         self.assertEqual(rows["37887"][0], "寒字底 · bottom of 寒")
-        self.assertEqual(rows["37244"], ("言字底 · bottom of 言", "二 over 口"))
+        # Hand-written names win over position names, and feed other descriptions.
+        self.assertEqual(rows["37244"], ("言去頭 · 言 without its top", "二 over 口"))
+        self.assertEqual(rows["37236"][0], "臥的變形 · form of 臥, to lie down / look down")
+        self.assertEqual(rows["37581"][1], "幺 with 左右兩點 inside")
         self.assertEqual(rows["10001"][1], "two ㇑ (vertical) side by side")
         self.assertEqual(rows["㇆"][0], "橫折鉤 · horizontal-turn-hook stroke")
+
+    def test_shape_forms_table(self):
+        decomp = dict(l.split(":", 1) for l in (OUT / "decomp.txt").read_text(encoding="utf-8").splitlines())
+        rows = load_forms()
+        keys = [k for k, _, _ in rows]
+        self.assertEqual(len(keys), len(set(keys)), "no duplicate keys")
+        for key, zh, en in rows:
+            self.assertIn(key, decomp, key)
+            self.assertTrue(zh and en and len(zh) <= 8 and len(en) <= 40, key)
+            self.assertNotIn(" of the ", en, f"{key}: name the shape, not where it sits")
 
 
 if __name__ == "__main__":

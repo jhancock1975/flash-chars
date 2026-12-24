@@ -36,7 +36,7 @@
 ㇣	圈 · circle stroke	
 ㇤	橫斜鉤 · horizontal-slant-hook stroke	
 ㇥	豎折撇 · vertical-turn-left-falling stroke	
-10001	著字頭部件 · part of the top of 著	two ㇑ (vertical) side by side
+10001	兩豎 · two vertical strokes	two ㇑ (vertical) side by side
 10003	𠤨字邊 · right side of 𠤨	白 over 干
 10004	𠍓字邊部件 · part of the right side of 𠍓	山 over 亼
 10005	𡒒字頭 · top of 𡒒	名 beside 勿
@@ -47,19 +47,19 @@
 10010	𩙣字邊 · right side of 𩙣	風 over 流
 10011	𡙾字頭 · top of 𡙾	禾 beside 豕
 10012	㐃字頭 · top of 㐃	a variant of (人 over ㇐ (horizontal))
-10013	母字部件 · part of 母	㇗ (vertical-turn) + ㇆ (horizontal-turn-hook)
-10014	母字部件 · part of 母	⺀ with ㇐ (horizontal) inside
+10013	母去中間 · 母 without its inside	㇗ (vertical-turn) + ㇆ (horizontal-turn-hook)
+10014	兩點加橫 · two dots with a horizontal inside	⺀ with ㇐ (horizontal) inside
 10015	𤔘字底 · bottom of 𤔘	段字旁 beside its mirror image
-10016	瓦字框 · frame of 瓦	匸 around ㇈ (horizontal-turn-bend-hook)
+10016	瓦去點 · 瓦 without its dot	匸 around ㇈ (horizontal-turn-bend-hook)
 10017	𢀯字框 · frame of 𢀯	㇐ (horizontal) over (㇉ (vertical-turn-bend-hook) beside its mirror image)
 10018	𢀯字框部件 · part of the frame of 𢀯	㇉ (vertical-turn-bend-hook) beside its mirror image
-10019	身字部件 · part of 身	𠂎 with ㇔ (dot) inside
+10019	𠂎加點 · 𠂎 with a dot	𠂎 with ㇔ (dot) inside
 10020	𡢣字底 · bottom of 𡢣	肗 beside 刃
 10021	𥤚字邊部件 · part of the right side of 𥤚	䆋字邊部件 around 龱
-10022	䆋字邊部件 · part of the right side of 䆋	𠂊 over 龜字框部件
+10022	䆋字邊部件 · part of the right side of 䆋	𠂊 over 龜去龱去點
 10023	𥤛字邊部件 · part of the right side of 𥤛	𠂊 over 𥤛字邊部件
 10026	𢘈字底 · bottom of 𢘈	忄 beside 卩
-10031	彗字頭 · top of 彗	two 丰 side by side
+10031	兩丰並排 · two 丰 side by side	two 丰 side by side
 10037	𢩞字頭 · top of 𢩞	户 beside 辛
 10039	𣆽字底 · bottom of 𣆽	牜 beside 丁
 10049	𣍌字頭 · top of 𣍌	three 歹 in a triangle
@@ -399,7 +399,7 @@
 12180	㦃字邊 · right side of 㦃	(文 over 厂) around 生
 12203	㙥字邊 · right side of 㙥	衣 with (儿 over 口) inside
 12218	㩯字邊 · right side of 㩯	敏 over 糹
-12220	㩲字邊 · right side of 㩲	艹 over 𨾴
+12220	艹下加𨾴 · 艹 over 𨾴	艹 over 𨾴
 12244	㬖字邊 · right side of 㬖	(戶 beside ⺙) over 口
 12249	㬯字邊 · right side of 㬯	吂 over (䏎 with 羊 inside)
 12292	㰛字邊 · right side of 㰛	艹 over 樂
@@ -407,13 +407,13 @@
 12341	㵮字邊 · right side of 㵮	大 over 革
 12344	㵺字邊 · right side of 㵺	竹 over 卑
 12347	㶄字邊 · right side of 㶄	門 around (勹 over 臼)
-12353	㢛字心 · inside of 㢛	亼 over 臉字邊部件
+12353	僉的變形 · form of 僉, all / together	亼 over 僉去頭
 12358	㶜字中 · middle of 㶜	two 屏 side by side
 12363	㷨字邊 · right side of 㷨	山 over (⺙ over 丰)
 12368	㸅字邊 · right side of 㸅	竹 over 卽
 12389	㺆字邊 · right side of 㺆	(讠 beside 大) over 贝
 12399	㺧字邊 · right side of 㺧	㗊 with (丅 over 貝) inside
-12471	䊴字邊 · right side of 䊴	竹 over 㢛字心
+12471	䊴字邊 · right side of 䊴	竹 over 僉的變形
 12484	䌱字邊 · right side of 䌱	吂 over (䏎 with 立 inside)
 12541	䘈字中 · middle of 䘈	厂 around 𫊣
 12571	䜀字邊 · right side of 䜀	(two 刃 side by side) over 止
@@ -476,7 +476,7 @@
 13057	𠘦字底 · bottom of 𠘦	冫 beside 蟲
 13062	𠛽字旁 · left side of 𠛽	扌 over 口
 13066	𠟾字旁 · left side of 𠟾	巛 over (木 with 臼 inside)
-13069	㴷字邊 · right side of 㴷	巾 over 儿
+13069	巾下加儿 · 巾 over 儿	巾 over 儿
 13072	𠛯字旁 · left side of 𠛯	上 over 巾
 13075	𠛷字中 · middle of 𠛷	二 over 冫
 13076	𠛻字旁 · left side of 𠛻	千 around 巾
@@ -522,7 +522,7 @@
 13539	𡋁字邊 · right side of 𡋁	(八 over ㇐ (horizontal)) over 巾
 13541	𡋸字邊 · right side of 𡋸	乇 with 从 inside
 13550	𡌷字邊 · right side of 𡌷	尸 around (扌 over 山)
-13556	㯿字邊部件 · part of the right side of 㯿	巛 over 龱
+13556	巛下加龱 · 巛 over 龱	巛 over 龱
 13557	𡍙字邊 · right side of 𡍙	艹 over (几 and 二 interlocked)
 13560	𡍿字邊 · right side of 𡍿	厂 around 妟
 13562	𡎇字邊 · right side of 𡎇	勹 over 𥎦
@@ -641,7 +641,7 @@
 14602	𢹕字邊 · right side of 𢹕	𦫸 over (干 with 𠈌 inside)
 14608	𢹠字邊 · right side of 𢹠	厤 around 业
 14610	𢹥字邊 · right side of 𢹥	厂 around 𡑅
-14615	𢹳字邊 · right side of 𢹳	㐦字頭部件 over 皿
+14615	𢹳字邊 · right side of 𢹳	臼与下加八橫 over 皿
 14637	𢺓字邊 · right side of 𢺓	雨 over 𠽍字邊
 14642	𢺝字邊 · right side of 𢺝	艹 over 縕
 14652	𢺫字邊 · right side of 𢺫	𢺫字邊部件 over 定
@@ -760,7 +760,7 @@
 15516	𣺝字邊 · right side of 𣺝	日 over 𢆶
 15522	𡟼字邊 · right side of 𡟼	彑 over (豕 with ㇔ (dot) inside)
 15527	𣻌字邊 · right side of 𣻌	羊 over 水
-15528	𣻍字邊 · right side of 𣻍	𠮥 over 焉字底
+15528	𣻍字邊 · right side of 𣻍	𠮥 over 反己圍四點
 15539	𣻭字邊 · right side of 𣻭	刕 over 皿
 15542	𣻶字邊 · right side of 𣻶	𣓨字頭 over 土
 15552	𣼒字邊 · right side of 𣼒	艹 over (幺 with ㇒ (left-falling) inside)
@@ -825,7 +825,7 @@
 15955	𤑼字邊 · right side of 𤑼	日 over (㇑ (vertical) with 𠈌 inside) over 亏
 15959	𤒋字邊 · right side of 𤒋	(four 土 in a square) over 灬
 15966	纒字邊 · right side of 纒	(广 around 黒) around 土
-15968	𣠇字邊 · right side of 𣠇	艹 over 㢛字心
+15968	𣠇字邊 · right side of 𣠇	艹 over 僉的變形
 15969	𤒹字邊 · right side of 𤒹	田 over 華
 15978	𤓔字邊 · right side of 𤓔	燚 over 大
 15980	𤓚字邊 · right side of 𤓚	㰕字邊 over 灬
@@ -868,7 +868,7 @@
 16350	𤫈字邊 · right side of 𤫈	(卯 with 艮 inside) over 心
 16362	𤫝字中 · middle of 𤫝	廿 over (口 over 十)
 16378	𪬑字邊 · right side of 𪬑	尸 around (two 干 side by side)
-16397	㐦字頭 · top of 㐦	㐦字頭部件 over 手
+16397	㐦字頭 · top of 㐦	臼与下加八橫 over 手
 16400	𤬄字旁 · left side of 𤬄	𡗜 over 丂
 16412	𤭶字旁 · left side of 𤭶	㕼字邊 over 月
 16414	𤮀字旁 · left side of 𤮀	艹 over 𢆶
@@ -894,9 +894,9 @@
 16730	𥖴字邊 · right side of 𥖴	𠈌 over 缶
 16738	𥗃字邊 · right side of 𥗃	厂 around 𠹈
 16743	𢥉字邊 · right side of 𢥉	艹 over 湯
-16755	𥗵字邊 · right side of 𥗵	㐦字頭部件 over 石
+16755	𥗵字邊 · right side of 𥗵	臼与下加八橫 over 石
 16758	𡚡字旁 · left side of 𡚡	艹 over 穌
-16759	𥗻字邊 · right side of 𥗻	㐦字頭部件 over 言
+16759	𥗻字邊 · right side of 𥗻	臼与下加八橫 over 言
 16771	㓗字邊 · right side of 㓗	㓞 over 糹
 16775	𪿿字邊 · right side of 𪿿	爪 over 𠪚
 16787	𥙤字邊 · right side of 𥙤	(巳 around 匕) with ㇔ (dot) inside
@@ -917,7 +917,7 @@
 16922	𥢘字邊 · right side of 𥢘	(尸 around 氺) around 云
 16935	𥣀字邊 · right side of 𥣀	少 over 日 over (小 over 彡)
 16941	𥣌字邊 · right side of 𥣌	山 over (two 用 side by side)
-16944	𥣟字邊 · right side of 𥣟	(勹 over 臼) over 焉字底
+16944	𥣟字邊 · right side of 𥣟	(勹 over 臼) over 反己圍四點
 16945	𥣡字邊 · right side of 𥣡	(厂 around 氺) around 舛
 16973	𥤜字邊 · right side of 𥤜	𦲸 over 𠱠
 16991	𥪣字邊 · right side of 𥪣	厶 over 麦
@@ -926,7 +926,7 @@
 17030	𥼐字邊 · right side of 𥼐	吅 over 示
 17035	𥼦字邊 · right side of 𥼦	two (㇐ (horizontal) over 田) stacked
 17066	𡞲字邊 · right side of 𡞲	(㇑ (vertical) with 臼 inside) over 丂
-17079	熱字頭部件 · part of the top of 熱	土 over 八
+17079	土下加八 · 土 over 八	土 over 八
 17081	𢏐字邊 · right side of 𢏐	巾 over 么
 17102	𦁟字邊 · right side of 𦁟	a variant of 辰
 17105	𦁮字邊 · right side of 𦁮	two 勻 stacked
@@ -952,7 +952,7 @@
 17208	𦆧字邊 · right side of 𦆧	(㇑ (vertical) with 𠈌 inside) over (丅 around 工)
 17210	𦆬字邊 · right side of 𦆬	艹 over 𢕇字邊
 17221	𦇇字邊 · right side of 𦇇	堯 over 土
-17232	𡤒字邊 · right side of 𡤒	㐦字頭部件 over 扌
+17232	𡤒字邊 · right side of 𡤒	臼与下加八橫 over 扌
 17233	𦇜字邊 · right side of 𦇜	two 𡶤 side by side
 17236	𦇟字邊 · right side of 𦇟	厂 around (千 over 黑)
 17247	𦇲字邊 · right side of 𦇲	𤕨 over 土
@@ -1149,15 +1149,15 @@
 19352	𩓴字旁 · left side of 𩓴	匚 around 名
 19360	𩔤字旁 · left side of 𩔤	止 over 𡭚
 19371	𩕑字旁 · left side of 𩕑	𡗜 over 豕
-19391	𣞘字邊 · right side of 𣞘	匚 around 㢛字心
-19395	𩖄字旁 · left side of 𩖄	厂 around 㢛字心
+19391	𣞘字邊 · right side of 𣞘	匚 around 僉的變形
+19395	𩖄字旁 · left side of 𩖄	厂 around 僉的變形
 19434	𩟑字邊 · right side of 𩟑	𡷈 over 介
-19452	㓏字邊 · right side of 㓏	(⺆ around 儿) around 口
+19452	冂儿圍口 · bracket and 儿 around 口	(⺆ around 儿) around 口
 19455	𩜝字邊 · right side of 𩜝	襾 over 女
 19457	𠊻字邊 · right side of 𠊻	爪 over 𡥀
 19458	𩝁字邊 · right side of 𩝁	(two 巳 side by side) over 卄
 19463	𩝨字邊 · right side of 𩝨	艹 over (㇑ (vertical) with 北 inside)
-19467	㒀字邊 · right side of 㒀	六 over 𪞐
+19467	六下加𪞐 · 六 over 𪞐	六 over 𪞐
 19471	𩞮字邊 · right side of 𩞮	𠀐 over 囬
 19480	𠆇字底 · bottom of 𠆇	𠆇字底部件 over 大
 19482	𩟌字邊 · right side of 𩟌	艹 over (土 beside 厶) over 夭
@@ -1190,7 +1190,7 @@
 19742	𩻲字邊 · right side of 𩻲	𠔿 over 非
 19754	𩼍字邊 · right side of 𩼍	彑 over (北 with 矢 inside)
 19773	𩼿字邊 · right side of 𩼿	𩼿字邊部件 over 月
-19795	㔒字旁 · left side of 㔒	崔 over 㓏字邊
+19795	㔒字旁 · left side of 㔒	崔 over 冂儿圍口
 19809	𫙪字邊 · right side of 𫙪	刀 over 𠔿 over 大
 19810	𫙫字邊 · right side of 𫙫	𡗜 over 包
 19812	𫙴字邊 · right side of 𫙴	广 around 𫙴字邊部件
@@ -1212,7 +1212,7 @@
 19930	𪈪字旁 · left side of 𪈪	自 over 𠈌 over 天
 19932	𪈱字旁 · left side of 𪈱	䀠 over 侯
 19934	𪈵字旁 · left side of 𪈵	勹 around 𪈵字旁部件
-19988	䆷字底 · bottom of 䆷	矛 over 㓏字邊
+19988	䆷字底 · bottom of 䆷	矛 over 冂儿圍口
 19989	𪊂字邊 · right side of 𪊂	(two 天 side by side) over 日
 20031	𪑣字邊 · right side of 𪑣	尸 around 𠀘
 20039	𪒌字邊 · right side of 𪒌	衣 with (艹 over ㇐ (horizontal)) inside
@@ -1221,7 +1221,7 @@
 20099	𨪺字邊 · right side of 𨪺	(千 with 从 inside) over 山
 20114	𦣈字邊 · right side of 𦣈	竹 over 溥
 20134	𠂴字邊 · right side of 𠂴	⺆ and (八 over ㇐ (horizontal)) interlocked
-20137	經字邊部件 · part of the right side of 經	㇐ (horizontal) over 巛
+20137	巠去工 · 巠 without its 工	㇐ (horizontal) over 巛
 20138	𠃡字旁 · left side of 𠃡	㇠ (horizontal-slant-bend-hook) over 丬
 20139	𠃭字旁 · left side of 𠃭	爪 over 口
 20143	𠃿字旁 · left side of 𠃿	爪 over 守
@@ -1336,8 +1336,8 @@
 21356	䔫字底 · bottom of 䔫	疋 beside 朿
 21365	䕅字底 · bottom of 䕅	女 beside 㟬字底
 21371	䕝字底 · bottom of 䕝	禾 beside 䕝字底部件
-21377	爾字底 · bottom of 爾	巾 with 㸚 inside
-21394	䖄字底 · bottom of 䖄	難字旁 beside 焦
+21377	爾去上部 · 爾 without its top	巾 with 㸚 inside
+21394	䖄字底 · bottom of 䖄	廿下加中夫 beside 焦
 21413	䥅字頭 · top of 䥅	十 with 玨 inside
 21423	藫字底 · bottom of 藫	氵 beside 覃
 21440	𠅪字底 · bottom of 𠅪	几 with 玨 inside
@@ -1372,7 +1372,7 @@
 21610	𡔬字底 · bottom of 𡔬	㇠ (horizontal-slant-bend-hook) around 里
 21620	𡕋字底 · bottom of 𡕋	㇠ (horizontal-slant-bend-hook) around 𤾊
 21621	𡕌字底 · bottom of 𡕌	門 around (豆 with ㇔ (dot) inside)
-21628	栵字旁部件 · part of the left side of 栵	⺆ around 儿
+21628	冂圍儿 · bracket around 儿	⺆ around 儿
 21629	𡍮字底 · bottom of 𡍮	土 with 𠈌 inside
 21631	兠字頭 · top of 兠	北 with 白 inside
 21633	夓字頭 · top of 夓	臼 with 𦣻 inside
@@ -1411,7 +1411,7 @@
 21769	𡬎字底 · bottom of 𡬎	three (羊 over 儿) in a triangle
 21770	𡬛字底 · bottom of 𡬛	two (立 over 虫) side by side
 21789	𡴧字中 · middle of 𡴧	止 beside its mirror image
-21796	𡸭字頭 · top of 𡸭	壺字底部件 over ㇐ (horizontal)
+21796	𡸭字頭 · top of 𡸭	亞去二 over ㇐ (horizontal)
 21810	𡷉字中 · middle of 𡷉	人 with ㇔ (dot) inside
 21818	𡸍字底 · bottom of 𡸍	⺆ around 𪠵
 21824	𡹏字底 · bottom of 𡹏	囗 around 出
@@ -1436,7 +1436,7 @@
 21891	𡼼字邊 · right side of 𡼼	㨴字邊部件 beside 月
 21894	𢂨字頭 · top of 𢂨	two 凢 side by side
 21895	𠭾字部件 · part of 𠭾	勹 over 巾
-21897	帶字頭 · top of 帶	廿 between the halves of 儿
+21897	廿夾於儿 · 廿 between the halves of 儿	廿 between the halves of 儿
 21900	𢃻字頭 · top of 𢃻	(a variant of 勿) beside 反
 21920	𢍙字頭 · top of 𢍙	𢍙字頭部件 with ㇔ (dot) inside
 21925	𠮎字頭部件 · part of the top of 𠮎	two (人 over 口) side by side
@@ -1455,7 +1455,7 @@
 21998	𢡛字頭 · top of 𢡛	氵 beside 𢡛字頭部件
 22014	𢢿字頭 · top of 𢢿	𢢿字頭部件 beside 殳
 22021	𢣯字頭 · top of 𢣯	(士 over ⺆ over 示) beside 殳
-22022	𢣽字頭 · top of 𢣽	广 around 靨字框部件
+22022	𢣽字頭 · top of 𢣽	广 around 日月旁加犬
 22026	𢤅字頭 · top of 𢤅	歺 beside 帶
 22034	𢤙字頭 · top of 𢤙	軎 beside 𪠵
 22037	𢤶字頭 · top of 𢤶	(士 over 𠔼) beside 𪠵
@@ -1652,7 +1652,7 @@
 22964	𦆇字邊部件 · part of the right side of 𦆇	王 with 八 inside
 22966	𦥋字頭 · top of 𦥋	歺 beside 㐱
 22969	𦥴字中 · middle of 𦥴	土 over 八
-22976	𦺂字底 · bottom of 𦺂	白 beside 焉字底
+22976	𦺂字底 · bottom of 𦺂	白 beside 反己圍四點
 22988	𦬴字底 · bottom of 𦬴	亻 beside (㇂ (slant-hook) + ㇐ (horizontal))
 23013	𦮍字底 · bottom of 𦮍	勹 around (十 over 山)
 23016	𦮞字底 · bottom of 𦮞	亡 and 小 interlocked
@@ -1727,8 +1727,8 @@
 23403	𧁥字底 · bottom of 𧁥	巾 with 絲 inside
 23405	𧁨字底 · bottom of 𧁨	禾 beside 𩵋
 23410	𧁲字底 · bottom of 𧁲	𡀣字邊部件 beside 斤
-23411	𡃍字邊 · right side of 𡃍	㢛字心 beside 刂
-23421	𧂆字底 · bottom of 𧂆	㢛字心 beside 刃
+23411	𡃍字邊 · right side of 𡃍	僉的變形 beside 刂
+23421	𧂆字底 · bottom of 𧂆	僉的變形 beside 刃
 23428	𥷆字底 · bottom of 𥷆	𥷆字底部件 beside 殳
 23440	𧂧字底 · bottom of 𧂧	氵 beside 㬅
 23442	𧂬字底 · bottom of 𧂬	耒 beside 員
@@ -1796,10 +1796,10 @@
 23755	𧷕字頭 · top of 𧷕	朿 beside 欠
 23758	𧷩字頭 · top of 𧷩	𧷩字頭部件 over ㇐ (horizontal)
 23767	𧸠字頭 · top of 𧸠	文 beside (戈 around 必)
-23777	𠐘字旁 · left side of 𠐘	亻 beside 㢛字心
+23777	𠐘字旁 · left side of 𠐘	亻 beside 僉的變形
 23780	𨍁字頭 · top of 𨍁	仌 beside 欠
 23795	㨴字邊 · right side of 㨴	㨴字邊部件 beside 乞
-23804	𨣻字頭 · top of 𨣻	女 beside 㢛字心
+23804	𨣻字頭 · top of 𨣻	女 beside 僉的變形
 23816	𨧔字頭 · top of 𨧔	夕 beside (卜 over 又)
 23818	𨨬字頭 · top of 𨨬	(巛 over 万) beside 刂
 23819	𨨼字頭 · top of 𨨼	丬 beside 全
@@ -1813,12 +1813,12 @@
 23889	𠺭字邊 · right side of 𠺭	亻 beside (𡗗 over 扌)
 23890	𩄸字底 · bottom of 𩄸	任 beside (卜 over 又)
 23906	𩅲字底 · bottom of 𩅲	巾 beside (八 over 豕)
-23907	臉字邊部件 · part of the right side of 臉	two (口 over 人) side by side
+23907	僉去頭 · 僉 without its top	two (口 over 人) side by side
 23912	𩆉字底 · bottom of 𩆉	(日 over 灭) beside 戈
 23913	𩆋字底 · bottom of 𩆋	扌 beside 䍃
 23914	𩆍字底 · bottom of 𩆍	氵 beside 䍃
 23919	𩆙字底 · bottom of 𩆙	䙲 beside 瓦
-23930	𩆯字底 · bottom of 𩆯	氵 beside 㢛字心
+23930	𩆯字底 · bottom of 𩆯	氵 beside 僉的變形
 23931	𩆲字底 · bottom of 𩆲	黏字旁 beside 勿
 23937	𩇀字中 · middle of 𩇀	臼 with 冈 inside
 23939	𩇊字底 · bottom of 𩇊	𩇊字底部件 beside 邑
@@ -1906,7 +1906,7 @@
 24482	𡅝字底 · bottom of 𡅝	广 around 𡅔字底部件
 24483	𡅦字頭 · top of 𡅦	壴 beside 𪠵
 24484	𡅾字底 · bottom of 𡅾	厂 around 𡅾字底部件
-24485	㶑字邊 · right side of 㶑	㢛字心 beside 欠
+24485	㶑字邊 · right side of 㶑	僉的變形 beside 欠
 24492	𡐑字底 · bottom of 𡐑	囗 around (儿 over 日)
 24497	𡓢字頭 · top of 𡓢	火 beside (勹 over 臼)
 24504	𠐫字邊部件 · part of the right side of 𠐫	彑 over ⺆
@@ -1962,7 +1962,7 @@
 24880	𥽧字底 · bottom of 𥽧	㚔 beside 籴
 24882	𦇂字底 · bottom of 𦇂	㇐ (horizontal) over 八 over 𦇂字底部件
 24891	𦈇字頭 · top of 𦈇	臼 with 矛 inside
-24892	𦈇字底 · bottom of 𦈇	絲 with 㓏字邊 inside
+24892	𦈇字底 · bottom of 𦈇	絲 with 冂儿圍口 inside
 24894	𦉤字底 · bottom of 𦉤	缶 beside 寸
 24910	𦊻字底 · bottom of 𦊻	㇠ (horizontal-slant-bend-hook) around 木
 24930	𦌯字底 · bottom of 𦌯	中 beside 馬
@@ -2123,7 +2123,7 @@
 25926	𧘆字心 · inside of 𧘆	䀠 over 𦈢
 25927	𫋭字心 · inside of 𫋭	⺆ around 大
 25929	𧛁字框 · frame of 𧛁	two 衣 stacked
-25936	𧛨字心 · inside of 𧛨	八 over 㓏字邊
+25936	𧛨字心 · inside of 𧛨	八 over 冂儿圍口
 25937	𧜈字心 · inside of 𧜈	月 beside 龹
 25938	𧜍字心 · inside of 𧜍	次 over 母
 25940	𧜯字心 · inside of 𧜯	乂 over 呆
@@ -2253,12 +2253,12 @@
 26707	𡚅字心 · inside of 𡚅	two (three 人 stacked) side by side
 26709	𡢜字框 · frame of 𡢜	广 around 祢
 26715	𢤴字框 · frame of 𢤴	two 𨐌 side by side
-26716	幾字心部件 · part of the inside of 幾	戈 with 𢆶 inside
+26716	戈中有𢆶 · 戈 with 𢆶 inside	戈 with 𢆶 inside
 26720	𢧤字旁 · left side of 𢧤	𡗓 over (口 over 壬)
 26727	𣃞字心 · inside of 𣃞	丬 beside 方
 26737	𣋴字心 · inside of 𣋴	火 over 日
 26739	𪭏字心 · inside of 𪭏	工 over 女
-26747	𣍛字心 · inside of 𣍛	㐦字頭部件 over 車
+26747	𣍛字心 · inside of 𣍛	臼与下加八橫 over 車
 26758	𣦬字框 · frame of 𣦬	止 over 𫀴
 26770	𠪛字框 · frame of 𠪛	厂 around 廿
 26773	𤎸字部件 · part of 𤎸	𤎸字部件 over 火
@@ -2273,7 +2273,7 @@
 26814	𥏛字框 · frame of 𥏛	立 over 矢
 26819	𥤬字心 · inside of 𥤬	八 over 卄
 26824	𢨞字旁 · left side of 𢨞	立 beside 戈
-26827	㒺字框部件 · part of the frame of 㒺	八 over ㇐ (horizontal)
+26827	八下加橫 · 八 over a horizontal	八 over ㇐ (horizontal)
 26842	𦙪字框 · frame of 𦙪	𠁣 with ㇔ (dot) inside
 26845	𦝸字心 · inside of 𦝸	肜 beside 勿
 26849	𦢖字框 · frame of 𦢖	爿 beside 雁
@@ -2305,7 +2305,7 @@
 27051	𣥓字框 · frame of 𣥓	止 over ㇠ (horizontal-slant-bend-hook)
 27052	𧃪字邊部件 · part of the right side of 𧃪	門 around 口
 27053	𣊠字邊部件 · part of the right side of 𣊠	二 over 火
-27062	㒜字邊部件 · part of the right side of 㒜	臼 with 焉字底 inside
+27062	㒜字邊部件 · part of the right side of 㒜	臼 with 反己圍四點 inside
 27078	㗋字邊部件 · part of the right side of 㗋	勹 over 厂
 27082	㘖字中部件 · part of the middle of 㘖	文 over 厂
 27119	㣸字邊部件 · part of the right side of 㣸	业 over 豕
@@ -2373,14 +2373,14 @@
 28471	𢿚字旁部件 · part of the left side of 𢿚	㕛 beside 斤
 28487	𣀰字旁部件 · part of the left side of 𣀰	two (丄 with 艹 inside) stacked
 28509	𣊥字邊部件 · part of the right side of 𣊥	𠪵字框 around 乂
-28527	靨字框部件 · part of the frame of 靨	日 over 月
+28527	日下加月 · 日 over 月	日 over 月
 28564	𣕩字邊部件 · part of the right side of 𣕩	匚 around 日
 28611	𣛈字邊部件 · part of the right side of 𣛈	匚 around 市
 28619	凞字邊部件 · part of the right side of 凞	臣 beside 巳
 28621	𣜪字邊部件 · part of the right side of 𣜪	土 with 㸚 inside
 28651	𣟅字邊部件 · part of the right side of 𣟅	䏎 with 女 inside
 28721	𪳧字邊部件 · part of the right side of 𪳧	非 over ㇟ (vertical-bend-hook)
-28722	度字框 · frame of 度	广 around 廿
+28722	度去又 · 度 without 又	广 around 廿
 28729	𪴟字邊部件 · part of the right side of 𪴟	予 beside 务
 28733	𣣂字旁部件 · part of the left side of 𣣂	二 with 八 inside
 28738	𢿔字旁部件 · part of the left side of 𢿔	three 山 stacked
@@ -2511,7 +2511,7 @@
 31200	𦎶字底 · bottom of 𦎶	北 with 矢 inside
 31211	𩼿字邊部件 · part of the right side of 𩼿	(丄 with 𠈌 inside) with ㇒ (left-falling) inside
 31239	𫙴字邊部件 · part of the right side of 𫙴	(艹 over ㇐ (horizontal)) over 从
-31243	屬字框 · frame of 屬	尸 around 氺
+31243	尸圍氺 · 尸 around 氺	尸 around 氺
 31304	𪈵字旁部件 · part of the left side of 𪈵	two (three 个 side by side) stacked
 31386	𨪺字邊部件 · part of the right side of 𨪺	千 with 从 inside
 31406	𠄋字旁部件 · part of the left side of 𠄋	工 with 昍 inside
@@ -2645,7 +2645,7 @@
 33348	𩇓字底部件 · part of the bottom of 𩇓	畕 with 回 inside
 33361	𧲇字頭部件 · part of the top of 𧲇	(士 over ⺆ over ㇐ (horizontal)) over 口
 33395	𩰇字底部件 · part of the bottom of 𩰇	𡗜 over 支
-33415	䉱字底部件 · part of the bottom of 䉱	(㇔ (dot) over ㇇ (horizontal-left-falling)) over 被字旁部件
+33415	䉱字底部件 · part of the bottom of 䉱	(㇔ (dot) over ㇇ (horizontal-left-falling)) over 衣字旁
 33420	𡔮字旁 · left side of 𡔮	士 over 冋
 33423	𪇂字頭部件 · part of the top of 𪇂	士 over ⺆ over 火
 33438	𪑤字頭部件 · part of the top of 𪑤	二 over 木
@@ -2686,7 +2686,7 @@
 33817	𩠷字頭部件 · part of the top of 𩠷	彡 over 𡞬字邊部件
 33819	𩦜字頭部件 · part of the top of 𩦜	𡗗 over 力
 33832	𪒸字中部件 · part of the middle of 𪒸	八 over 丅
-33840	㲉字旁部件 · part of the left side of 㲉	士 over ⺆ over ㇐ (horizontal)
+33840	士冂橫疊起 · 士, bracket, bar stacked	士 over ⺆ over ㇐ (horizontal)
 33881	㶋字邊部件 · part of the right side of 㶋	业 over (勿 beside ㇔ (dot))
 33919	𠕲字心部件 · part of the inside of 𠕲	(㇐ (horizontal) repeated) over ㇑ (vertical)
 33923	𠚝字心部件 · part of the inside of 𠚝	⺊ over 㘝
@@ -2742,7 +2742,7 @@
 35120	𣀰字旁部件 · part of the left side of 𣀰	丄 with 艹 inside
 35173	𠫽字部件 · part of 𠫽	two 三 side by side
 35187	𠜔字旁部件 · part of the left side of 𠜔	上 over ㇐ (horizontal)
-35189	其字底 · bottom of 其	㇐ (horizontal) over 八
+35189	橫下加八 · a horizontal over 八	㇐ (horizontal) over 八
 35202	𣺏字邊部件 · part of the right side of 𣺏	㇓ (vertical-left-falling) beside 人
 35223	𤀚字邊部件 · part of the right side of 𤀚	乂 over 木
 35235	𤂓字邊部件 · part of the right side of 𤂓	(八 over 人) over 貝
@@ -2766,147 +2766,147 @@
 36389	𡅔字底部件 · part of the bottom of 𡅔	爪 over 𠮛
 36391	𡅴字底部件 · part of the bottom of 𡅴	乎 over 口
 36533	𩧣字邊部件 · part of the right side of 𩧣	凡 with ㇔ (dot) inside
-37004	䬨字旁 · left side of 䬨	a variant of 𩙿
-37005	𧢳字旁 · left side of 𧢳	⺈ over (⺆ with 土 inside)
-37006	𩨑字旁 · left side of 𩨑	a variant of 骨
-37009	䎧字旁 · left side of 䎧	㇒ (left-falling) with 未 inside
+37004	食的分開形 · split form of 食, to eat	a variant of 𩙿
+37005	⺈下加冂土 · ⺈ over bracket-with-土	⺈ over (⺆ with 土 inside)
+37006	骨的變形 · form of 骨, bone	a variant of 骨
+37009	撇圍未 · falling stroke around 未	㇒ (left-falling) with 未 inside
 37012	𠝾字旁部件 · part of the left side of 𠝾	⺆ around (two 乂 side by side)
-37021	榣字邊 · right side of 榣	⺤ over 缶
-37024	那字旁部件 · part of the left side of 那	二 and ㇑ (vertical) interlocked
+37021	爫下加缶 · 爫 over 缶	⺤ over 缶
+37024	二橫穿一豎 · two horizontals, one vertical through	二 and ㇑ (vertical) interlocked
 37025	煙字邊 · right side of 煙	覀 over 土
-37027	勞字頭 · top of 勞	炏 over 冖
+37027	炏下加冖 · 炏 over 冖	炏 over 冖
 37030	经字邊 · right side of 经	龴 over 工
-37036	求字底部件 · part of the bottom of 求	冫 beside (冫 mirrored left to right)
+37036	左右兩點 · two short strokes on each side	冫 beside (冫 mirrored left to right)
 37039	緩字邊 · right side of 緩	⺤ over (于 around 又)
 37040	款字旁 · left side of 款	士 over 示
 37044	学字頭 · top of 学	⺍ over 冖
-37045	高字頭 · top of 高	亠 over 口
+37045	高去冋 · 高 without its lower part	亠 over 口
 37047	殼字框 · frame of 殼	殼字框部件 beside 殳
 37051	識字邊 · right side of 識	音 beside 戈
 37052	對字旁 · left side of 對	业 over 羊
 37053	謘字邊 · right side of 謘	尸 around 辛
-37056	寒字底部件 · part of the bottom of 寒	𠀎 over 八
-37060	難字旁 · left side of 難	廿 over (中 over 夫)
-37062	當字頭 · top of 當	龸 over 口
+37056	𠀎下加八 · 𠀎 over 八	𠀎 over 八
+37060	廿下加中夫 · 廿 over 中 and 夫	廿 over (中 over 夫)
+37062	龸下加口 · 龸 over 口	龸 over 口
 37063	黎字頭 · top of 黎	禾 beside (勹 around ㇒ (left-falling))
 37065	傷字邊 · right side of 傷	(𠂉 over 日) over (㇐ (horizontal) over 勿)
-37069	靨字框 · frame of 靨	厂 around 靨字框部件
+37069	厂圍日月犬 · 厂 around 日月犬	厂 around 日月旁加犬
 37070	毀字旁 · left side of 毀	臼 over 土
 37071	释字邊 · right side of 释	又 over (二 and ㇑ (vertical) interlocked)
 37079	潭字邊 · right side of 潭	西 over 早
-37084	飯字旁部件 · part of the left side of 飯	𢀳 around ㇔ (dot)
+37084	𢀳圍一點 · 𢀳 around a dot	𢀳 around ㇔ (dot)
 37086	爷字底 · bottom of 爷	㇆ (horizontal-turn-hook) over ㇑ (vertical)
 37087	犛字頭 · top of 犛	未 beside ⺙
 37088	姊字邊 · right side of 姊	㇒ (left-falling) around 姊字邊部件
-37090	微字邊部件 · part of the right side of 微	山 beside ⺙
+37090	山旁加攵 · 山 beside 攵	山 beside ⺙
 37091	燬字邊部件 · part of the right side of 燬	臼 over 工
 37094	曝字邊 · right side of 曝	日 over 㳟
 37102	媲字邊 · right side of 媲	囟 over (two 匕 stacked)
 37103	檟字邊 · right side of 檟	覀 over 貝
-37104	長字底 · bottom of 長	㇟ (vertical-bend-hook) beside (冫 mirrored left to right)
-37105	飯字旁部件 · part of the left side of 飯	(𢀳 around ㇔ (dot)) with ㇔ (dot) inside
-37106	亮字頭 · top of 亮	(亠 over 口) over 冖
+37104	長去上部 · 長 without its upper part	㇟ (vertical-bend-hook) beside (冫 mirrored left to right)
+37105	飠去頭 · 飠 without its top	(𢀳 around ㇔ (dot)) with ㇔ (dot) inside
+37106	亠口下加冖 · 亠口 over 冖	(亠 over 口) over 冖
 37107	潸字邊 · right side of 潸	林 over 月
 37108	㣠字旁 · left side of 㣠	彳 beside ㇑ (vertical)
-37110	流字邊部件 · part of the right side of 流	儿 with ㇑ (vertical) inside
+37110	儿中一豎 · 儿 with a vertical inside	儿 with ㇑ (vertical) inside
 37112	徹字邊 · right side of 徹	育 beside ⺙
 37116	印字旁 · left side of 印	㇒ (left-falling) over (㇗ (vertical-turn) around ㇐ (horizontal))
-37117	畚字頭 · top of 畚	厶 over 大
+37117	厶下加大 · 厶 over 大	厶 over 大
 37118	笲字底 · bottom of 笲	厶 over 廾
 37119	腦字邊 · right side of 腦	巛 over 囟
 37120	穩字邊 · right side of 穩	⺤ over 穩字邊部件
 37121	揍字邊 · right side of 揍	𡗗 over 夭
-37125	得字旁部件 · part of the left side of 得	two ㇒ (left-falling) side by side
-37127	聲字頭部件 · part of the top of 聲	士 beside 殳
+37125	雙撇 · two left-falling strokes	two ㇒ (left-falling) side by side
+37127	士旁加殳 · 士 beside 殳	士 beside 殳
 37130	脈字邊 · right side of 脈	⺁ around 𧘇
 37131	哢字邊 · right side of 哢	王 over 廾
 37135	誡字邊 · right side of 誡	戈 around 廾
 37136	銟字邊 · right side of 銟	山 over 巾
 37138	壌字邊 · right side of 壌	六 over (𠀎 over 𧘇)
 37140	纂字底部件 · part of the bottom of 纂	目 over 大
-37141	民字心 · inside of 民	㇂ (slant-hook) + ㇐ (horizontal)
-37142	巽字頭 · top of 巽	two 巳 side by side
-37143	還字心部件 · part of the inside of 還	㇒ (left-falling) over ㇗ (vertical-turn)
+37141	斜鉤加橫 · slant hook with a horizontal	㇂ (slant-hook) + ㇐ (horizontal)
+37142	兩巳並排 · two 巳 side by side	two 巳 side by side
+37143	撇下接豎折 · falling stroke over a vertical-turn	㇒ (left-falling) over ㇗ (vertical-turn)
 37144	紧字頭 · top of 紧	(㇑ (vertical) with ㇑ (vertical) inside) beside 又
-37145	馬字框部件 · part of the frame of 馬	㇐ (horizontal) over (二 and ㇑ (vertical) interlocked)
+37145	三橫一豎 · three horizontals, one vertical	㇐ (horizontal) over (二 and ㇑ (vertical) interlocked)
 37146	備字邊 · right side of 備	卄 over (丆 over 用)
 37147	爨字頭 · top of 爨	(臼 with 同 inside) over 冖
 37151	壺字頭 · top of 壺	士 over 冖
-37153	學字頭部件 · part of the top of 學	臼 with 爻 inside
-37154	鸡字邊部件 · part of the right side of 鸡	(𢎘 with ㇔ (dot) inside) with ㇔ (dot) inside
+37153	臼中有爻 · 臼 with 爻 inside	臼 with 爻 inside
+37154	簡體鳥去底橫 · 鸟 without its bottom line	(𢎘 with ㇔ (dot) inside) with ㇔ (dot) inside
 37155	船字邊 · right side of 船	几 over 口
-37157	島字框 · frame of 島	島字框部件 with ㇐ (horizontal) inside
-37159	帝字頭部件 · part of the top of 帝	亠 over 丷
+37157	鳥去腳 · 鳥 without its feet	烏去腳 with ㇐ (horizontal) inside
+37159	亠加雙點 · lid over two dots	亠 over 丷
 37162	藽字底部件 · part of the bottom of 藽	立 over 木
 37163	螒字邊 · right side of 螒	人 over 虫
 37165	䒮字頭 · top of 䒮	艹 over 冖
 37166	鎖字邊 · right side of 鎖	⺌ over 貝
 37167	腰字邊 · right side of 腰	西 over 女
 37171	亟字頭 · top of 亟	了 with 叹 inside
-37172	帶字底 · bottom of 帶	冖 over 巾
+37172	帚去彐 · 帚 without its top	冖 over 巾
 37174	㿳字邊 · right side of 㿳	𡿧 over 田
-37176	離字旁部件 · part of the left side of 離	亠 over 凶
+37176	离去禸 · 离 without its bottom	亠 over 凶
 37177	彝字底部件 · part of the bottom of 彝	米 over 糸
 37180	類字旁 · left side of 類	米 over 犬
 37182	斷字旁部件 · part of the left side of 斷	four 幺 in a square
-37184	沒字邊部件 · part of the right side of 沒	㇓ (vertical-left-falling) with ㇆ (horizontal-turn-hook) inside
-37185	焉字底 · bottom of 焉	(己 mirrored left to right) around 灬
-37186	瞭字邊部件 · part of the right side of 瞭	日 over 小
-37189	與字頭部件 · part of the top of 與	己 mirrored left to right
+37184	方去頭 · 方 without its top	㇓ (vertical-left-falling) with ㇆ (horizontal-turn-hook) inside
+37185	反己圍四點 · mirrored 己 around four dots	(己 mirrored left to right) around 灬
+37186	日下加小 · 日 over 小	日 over 小
+37189	反己 · 己 mirrored left to right	己 mirrored left to right
 37190	蕚字底 · bottom of 蕚	品 over 亏
 37191	溧字邊 · right side of 溧	西 over 木
 37192	郻字旁部件 · part of the left side of 郻	目 around ㇗ (vertical-turn)
 37194	奖字頭 · top of 奖	丬 beside 夕
-37197	養字頭 · top of 養	羊 around 八
+37197	羊圍八 · 羊 around 八	羊 around 八
 37198	懲字頭 · top of 懲	彳 beside 懲字頭部件
 37199	寨字頭 · top of 寨	宀 over (𠀎 over 八)
-37204	水字心 · inside of 水	㇇ (horizontal-left-falling) beside (冫 mirrored left to right)
+37204	水去中豎 · 水 without its center stroke	㇇ (horizontal-left-falling) beside (冫 mirrored left to right)
 37205	彧字心 · inside of 彧	口 over ㇐ (horizontal)
 37206	唴字邊 · right side of 唴	⺶ around ㇟ (vertical-bend-hook)
 37207	师字旁 · left side of 师	a variant of (㇑ (vertical) with ㇑ (vertical) inside)
-37209	候字邊部件 · part of the right side of 候	a variant of (匚 mirrored left to right)
-37210	敢字旁 · left side of 敢	候字邊部件 over 耳
+37209	反匚分開 · mirrored 匚, split open	a variant of (匚 mirrored left to right)
+37210	敢去攴 · 敢 without its right part	反匚分開 over 耳
 37212	觲字邊 · right side of 觲	羊 over 牛
 37214	尉字旁 · left side of 尉	尸 around 示
 37216	厨字心 · inside of 厨	豆 beside 寸
-37218	場字邊部件 · part of the right side of 場	㇐ (horizontal) over 勿
+37218	昜去日 · 昜 without its 日	㇐ (horizontal) over 勿
 37223	临字框 · frame of 临	(㇑ (vertical) with ㇑ (vertical) inside) beside (𠂉 around ㇔ (dot))
-37224	無字頭 · top of 無	𠂉 over 卌 over ㇐ (horizontal)
-37228	囊字底部件 · part of the bottom of 囊	𠀎 over 𧘇
-37230	魚字頭 · top of 魚	⺈ over 田
-37231	武字框 · frame of 武	㇐ (horizontal) around 弋
+37224	無去四點 · 無 without its four dots	𠂉 over 卌 over ㇐ (horizontal)
+37228	𠀎下加𧘇 · 𠀎 over 𧘇	𠀎 over 𧘇
+37230	魚去四點 · 魚 without its tail dots	⺈ over 田
+37231	武去止 · 武 without its 止	㇐ (horizontal) around 弋
 37232	獸字旁部件 · part of the left side of 獸	田 over 𠮛
-37233	邊字心部件 · part of the inside of 邊	穴 over 方
-37234	壺字底 · bottom of 壺	壺字底部件 over ㇐ (horizontal)
-37236	監字頭 · top of 監	臣 beside (𠂉 around ㇔ (dot))
+37233	穴下加方 · 穴 over 方	穴 over 方
+37234	壺字底 · bottom of 壺	亞去二 over ㇐ (horizontal)
+37236	臥的變形 · form of 臥, to lie down / look down	臣 beside (𠂉 around ㇔ (dot))
 37237	爵字底部件 · part of the bottom of 爵	(𢀳 around ㇔ (dot)) beside 寸
 37238	殼字框部件 · part of the frame of 殼	冖 over ㇐ (horizontal)
 37239	聽字邊部件 · part of the right side of 聽	十 over 罒
 37240	膂字頭部件 · part of the top of 膂	𠂉 over 𧘇
 37241	峱字邊 · right side of 峱	丑 over 山
-37243	激字邊部件 · part of the right side of 激	白 over 方
-37244	言字底 · bottom of 言	二 over 口
+37243	白下加方 · 白 over 方	白 over 方
+37244	言去頭 · 言 without its top	二 over 口
 37245	庚字心 · inside of 庚	⺺ over 八
 37246	懲字頭部件 · part of the top of 懲	(山 beside ⺙) around (㇐ (horizontal) over 王)
 37252	佩字邊 · right side of 佩	几 around 帀
 37253	斡字邊 · right side of 斡	人 over 斗
 37254	潁字旁 · left side of 潁	匕 over 水
-37255	师字旁部件 · part of the left side of 师	㇑ (vertical) with ㇑ (vertical) inside
+37255	兩豎相套 · two verticals, one inside the other	㇑ (vertical) with ㇑ (vertical) inside
 37257	䕲字底部件 · part of the bottom of 䕲	回 over 示
-37258	噢字邊部件 · part of the right side of 噢	宀 around 米
-37259	应字心 · inside of 应	⺍ over ㇐ (horizontal)
-37260	候字邊 · right side of 候	候字邊部件 over 矢
-37261	歲字底部件 · part of the bottom of 歲	㇐ (horizontal) over 𣥂
-37262	從字邊 · right side of 從	从 over 龰
+37258	宀圍米 · 宀 around 米	宀 around 米
+37259	⺍下加橫 · ⺍ over a horizontal	⺍ over ㇐ (horizontal)
+37260	侯去亻 · 侯 without its 亻	反匚分開 over 矢
+37261	橫下加𣥂 · a horizontal over 𣥂	㇐ (horizontal) over 𣥂
+37262	從去彳 · 從 without its 彳	从 over 龰
 37265	瓉字邊部件 · part of the right side of 瓉	two 未 side by side
 37267	黏字旁 · left side of 黏	禾 over (人 over 氺)
 37270	牽字底 · bottom of 牽	冖 over 牛
-37271	漆字邊部件 · part of the right side of 漆	人 over 氺
+37271	人下加氺 · 人 over 氺	人 over 氺
 37272	遷字心 · inside of 遷	覀 over (大 over 巳)
 37274	髖字邊 · right side of 髖	宀 over 萈
 37275	澀字邊部件 · part of the right side of 澀	刃 over 止
 37276	炼字邊 · right side of 炼	七 and (㇆ (horizontal-turn-hook) with 八 inside) interlocked
-37277	單字底 · bottom of 單	甲 over 十
+37277	單去雙口 · 單 without its two mouths	甲 over 十
 37278	㓂字底 · bottom of 㓂	元 around 女
 37281	胤字心 · inside of 胤	幺 over 月
 37283	亂字旁 · left side of 亂	(⺤ over 龴) over 亂字旁部件
@@ -2914,20 +2914,20 @@
 37285	制字旁 · left side of 制	牛 over 巾
 37287	蠹字頭部件 · part of the top of 蠹	(十 over 中) over 冖
 37289	䋝字邊 · right side of 䋝	⺍ over 女
-37290	專字頭部件 · part of the top of 專	𠂉 mirrored left to right
+37290	反𠂉 · 𠂉 mirrored left to right	𠂉 mirrored left to right
 37291	產字底 · bottom of 產	厂 around 生
 37293	値字邊 · right side of 値	十 over (目 around ㇗ (vertical-turn))
-37294	求字頭 · top of 求	𠂇 with ㇔ (dot) inside
+37294	求去水 · 求 without its bottom	𠂇 with ㇔ (dot) inside
 37295	儍字邊 · right side of 儍	儍字邊部件 over 夂
-37304	僅字邊部件 · part of the right side of 僅	中 over 王
+37304	中下加王 · 中 over 王	中 over 王
 37305	肸字邊 · right side of 肸	八 over 十
 37306	微字邊部件 · part of the right side of 微	㇐ (horizontal) over 几
-37307	畢字底 · bottom of 畢	馬字框部件 with 卄 inside
+37307	畢去田 · 畢 without its 田	三橫一豎 with 卄 inside
 37308	微字邊 · right side of 微	(山 beside ⺙) around (㇐ (horizontal) over 几)
 37310	锁字邊 · right side of 锁	⺌ over 贝
 37311	舧字邊 · right side of 舧	凡 with ㇔ (dot) inside
 37312	櫃字邊 · right side of 櫃	匚 over 貴
-37313	祭字頭 · top of 祭	月 beside 卩
+37313	祭去示 · 祭 without its 示	月 beside 卩
 37315	𠝧字頭 · top of 𠝧	two 彐 side by side
 37320	叡字旁 · left side of 叡	⺊ over 叡字旁部件
 37321	在字底 · bottom of 在	亻 beside 土
@@ -2940,18 +2940,18 @@
 37330	墙字邊部件 · part of the right side of 墙	土 with 丷 inside
 37331	𠍎字邊部件 · part of the right side of 𠍎	二 over 貝
 37332	圙字心 · inside of 圙	八 over 面
-37333	受字頭 · top of 受	⺤ over 冖
+37333	受去又 · 受 without its 又	⺤ over 冖
 37335	鎀字邊 · right side of 鎀	(亻 with ㇑ (vertical) inside) beside 㣊
-37337	兩字底 · bottom of 兩	巾 with 𠓜 inside
+37337	兩去頭橫 · 兩 without its top stroke	巾 with 𠓜 inside
 37338	瓊字邊部件 · part of the right side of 瓊	(⺈ over 𠔿) over 目
 37340	匴字心部件 · part of the inside of 匴	目 over 廾
 37342	掲字邊 · right side of 掲	日 over 匂
 37344	忁字邊部件 · part of the right side of 忁	大 over 氺
 37345	暁字邊 · right side of 暁	十 over (龷 over 儿)
 37346	歲字底 · bottom of 歲	戊 around (㇐ (horizontal) over 𣥂)
-37348	馬字框 · frame of 馬	馬字框部件 and ㇉ (vertical-turn-bend-hook) interlocked
-37349	詹字底部件 · part of the bottom of 詹	八 over 言
-37350	矙字邊部件 · part of the right side of 矙	敢字旁 beside 女
+37348	馬去四點 · 馬 without its feet	三橫一豎 and ㇉ (vertical-turn-bend-hook) interlocked
+37349	八下加言 · 八 over 言	八 over 言
+37350	矙字邊部件 · part of the right side of 矙	敢去攴 beside 女
 37352	倂字邊部件 · part of the right side of 倂	干 with ㇔ (dot) inside
 37353	軬字底 · bottom of 軬	大 over 車
 37354	橀字邊 · right side of 橀	㐬 over 皿
@@ -2962,11 +2962,11 @@
 37360	屩字心部件 · part of the inside of 屩	呑 over 冋
 37361	疈字旁部件 · part of the left side of 疈	𠮛 over 田
 37362	鑿字頭 · top of 鑿	鑿字頭部件 beside 殳
-37363	解字邊 · right side of 解	刀 over 牛
-37366	攜字邊部件 · part of the right side of 攜	⺆ around 㕣
+37363	解去角 · 解 without its 角	刀 over 牛
+37366	冂圍㕣 · bracket around 㕣	⺆ around 㕣
 37367	嵇字邊 · right side of 嵇	尤 over 山
 37370	濬字邊 · right side of 濬	⺊ over 濬字邊部件
-37372	臣字心部件 · part of the inside of 臣	two ㇑ (vertical) stacked
+37372	上下兩豎 · two stacked vertical strokes	two ㇑ (vertical) stacked
 37374	鐵字邊 · right side of 鐵	𢦏 around 㕵
 37376	奐字頭 · top of 奐	⺈ over (⺆ around 八)
 37377	殇字邊 · right side of 殇	𠂉 over 𠃓
@@ -2976,61 +2976,61 @@
 37383	𣵗字邊 · right side of 𣵗	口 over 夭
 37384	嚐字邊 · right side of 嚐	嚐字邊部件 over 日
 37385	舊字底 · bottom of 舊	隹 over 臼
-37386	直字底 · bottom of 直	目 over ㇐ (horizontal)
-37387	也字心 · inside of 也	㇆ (horizontal-turn-hook) with ㇑ (vertical) inside
+37386	目下加橫 · 目 over a horizontal	目 over ㇐ (horizontal)
+37387	也去鉤 · 也 without its hook	㇆ (horizontal-turn-hook) with ㇑ (vertical) inside
 37388	彙字底 · bottom of 彙	冖 over 果
 37391	穩字邊部件 · part of the right side of 穩	工 over 彐
 37393	彥字底 · bottom of 彥	厂 around 彡
 37395	梁字頭 · top of 梁	氵 beside 刅
 37396	懲字頭部件 · part of the top of 懲	㇐ (horizontal) over 王
-37397	為字框部件 · part of the frame of 為	three ㇆ (horizontal-turn-hook) stacked
-37398	島字框部件 · part of the frame of 島	島字框部件 with ㇔ (dot) inside
+37397	三橫折鉤疊 · three stacked hook-turns	three ㇆ (horizontal-turn-hook) stacked
+37398	烏去腳 · 烏 without its feet	烏去腳去眼 with ㇔ (dot) inside
 37399	榦字邊 · right side of 榦	人 over 木
-37400	索字頭 · top of 索	十 over 冖
+37400	索去糸 · 索 without its 糸	十 over 冖
 37401	濬字邊部件 · part of the right side of 濬	濬字邊部件 over 目
 37402	焔字邊 · right side of 焔	勹 over 旧
 37406	隆字邊 · right side of 隆	(夂 over ㇐ (horizontal)) over 生
-37409	瓜字框 · frame of 瓜	⺁ beside ㇏ (right-falling)
+37409	爪去豎 · 爪 without its center stroke	⺁ beside ㇏ (right-falling)
 37410	婴字頭 · top of 婴	two 贝 side by side
 37411	礬字底 · bottom of 礬	大 over 石
 37413	𠩐字心部件 · part of the inside of 𠩐	(㇑ (vertical) with 三 inside) over ㇐ (horizontal)
-37415	嘷字邊部件 · part of the right side of 嘷	十 with 求字底部件 inside
-37416	竹字頭部件 · part of the top of 竹	𠂉 over ㇑ (vertical)
+37415	嘷字邊部件 · part of the right side of 嘷	十 with 左右兩點 inside
+37416	竹字頭半邊 · one half of 竹, bamboo	𠂉 over ㇑ (vertical)
 37417	燕字頭 · top of 燕	廿 over (北 with 口 inside)
-37419	辰字心 · inside of 辰	二 over 長字底
-37420	臉字邊部件 · part of the right side of 臉	口 over 人
-37421	廣字心部件 · part of the inside of 廣	由 over 八
+37419	辰去厂 · 辰 without its 厂	二 over 長去上部
+37420	口下加人 · 口 over 人	口 over 人
+37421	由下加八 · 由 over 八	由 over 八
 37422	派字邊 · right side of 派	⺁ around 派字邊部件
 37424	蠶字底 · bottom of 蠶	日 over 䖵
 37425	濹字邊 · right side of 濹	黒 over 土
 37426	偼字邊 · right side of 偼	⺊ over (⺕ over 龰)
-37427	烧字邊部件 · part of the right side of 烧	㇂ (slant-hook) + ㇐ (horizontal) + ㇒ (left-falling)
+37427	斜鉤橫撇 · slant hook, horizontal, falling	㇂ (slant-hook) + ㇐ (horizontal) + ㇒ (left-falling)
 37428	囪字心 · inside of 囪	(two ㇒ (left-falling) side by side) and ㇏ (right-falling) interlocked
 37429	捜字邊 · right side of 捜	申 over 又
-37430	鸡字邊部件 · part of the right side of 鸡	𢎘 with ㇔ (dot) inside
+37430	簡體鳥去底眼 · 鸟 without its base and eye	𢎘 with ㇔ (dot) inside
 37431	姊字邊部件 · part of the right side of 姊	㇉ (vertical-turn-bend-hook) over ㇒ (left-falling)
 37432	袁字底 · bottom of 袁	口 over 𧘇
 37433	鑝字邊 · right side of 鑝	辶 around 莑
-37435	獵字邊部件 · part of the right side of 獵	龱 over 獵字邊部件
+37435	獵字邊部件 · part of the right side of 獵	龱 over 鼠去臼
 37436	薤字底 · bottom of 薤	歹 beside 非
-37437	韋字底 · bottom of 韋	口 over 㐄
+37437	韋去上部 · 韋 without its top	口 over 㐄
 37438	敵字旁 · left side of 敵	(六 over ⺆) around 古
 37440	暴字底 · bottom of 暴	共 over 水
 37441	幹字邊 · right side of 幹	人 over 干
 37442	纂字底 · bottom of 纂	(目 over 大) over 糸
 37443	膂字頭 · top of 膂	方 over (𠂉 over 𧘇)
 37444	宮字底 · bottom of 宮	口 over (㇓ (vertical-left-falling) over 口)
-37445	專字頭 · top of 專	(十 with 申 inside) over (𠂉 mirrored left to right)
+37445	十申下加兩撇 · 十-申 over two mirrored strokes	(十 with 申 inside) over (𠂉 mirrored left to right)
 37446	鵅字旁 · left side of 鵅	⺙ over 口
 37448	壅字底部件 · part of the bottom of 壅	乡 beside 隹
 37449	啔字頭 · top of 啔	户 beside 戈
-37450	函字心 · inside of 函	了 with 求字底部件 inside
+37450	函字心 · inside of 函	了 with 左右兩點 inside
 37451	斝字底 · bottom of 斝	冖 over 斗
 37452	奨字頭 · top of 奨	丬 beside 寽
 37453	枿字邊 · right side of 枿	十 over 廾
 37454	戇字頭部件 · part of the top of 戇	⺙ over 工
 37455	黃字底 · bottom of 黃	(㇐ (horizontal) over 由) over 八
-37456	亦字底 · bottom of 亦	(㇑ (vertical) beside ㇚ (vertical-hook)) with 八 inside
+37456	亦去頭 · 亦 without its top	(㇑ (vertical) beside ㇚ (vertical-hook)) with 八 inside
 37459	槱字邊 · right side of 槱	酉 over 灬
 37460	寇字底 · bottom of 寇	元 around 攴
 37461	嗣字旁 · left side of 嗣	口 over 𠕁
@@ -3039,23 +3039,23 @@
 37467	幕字底 · bottom of 幕	旲 over 巾
 37468	蔑字底 · bottom of 蔑	罒 over 戍
 37470	黴字邊部件 · part of the right side of 黴	山 over ㇐ (horizontal)
-37471	兼字底 · bottom of 兼	兼字底部件 with ⺕ inside
+37471	兼去頭 · 兼 without its top	兩豎夾八 with ⺕ inside
 37473	以字框 · frame of 以	㇟ (vertical-bend-hook) around ㇔ (dot)
 37475	絕字邊 · right side of 絕	刀 over 巴
-37476	亦字底部件 · part of the bottom of 亦	㇑ (vertical) beside ㇚ (vertical-hook)
+37476	豎旁豎鉤 · vertical beside a vertical hook	㇑ (vertical) beside ㇚ (vertical-hook)
 37478	棻字底 · bottom of 棻	分 over 木
 37479	摌字邊 · right side of 摌	(亠 over 丷) over (厂 around 生)
 37480	盭字頭部件 · part of the top of 盭	幺 over 幸
 37482	賫字頭 · top of 賫	𠦏 over 冖
-37484	鬼字心 · inside of 鬼	㇟ (vertical-bend-hook) around 厶
+37484	鬼去上部 · 鬼 without its top	㇟ (vertical-bend-hook) around 厶
 37485	沒字邊 · right side of 沒	(㇓ (vertical-left-falling) with ㇆ (horizontal-turn-hook) inside) over 又
-37486	齊字頭 · top of 齊	亠 over 齊字頭部件
+37486	齊去下部 · 齊 without its bottom	亠 over 兩卩夾丫
 37489	悩字邊 · right side of 悩	⺍ over 凶
-37490	帝字頭 · top of 帝	(亠 over 丷) over 冖
+37490	帝去巾 · 帝 without 巾	(亠 over 丷) over 冖
 37491	㷩字頭部件 · part of the top of 㷩	㇑ (vertical) beside 臣
 37492	厚字框 · frame of 厚	厂 around 日
 37494	樸字邊 · right side of 樸	业 over (䒑 over 夫)
-37495	谷字底 · bottom of 谷	人 over 口
+37495	人下加口 · 人 over 口	人 over 口
 37496	頮字旁 · left side of 頮	水 over 廾
 37497	厳字框 · frame of 厳	⺍ over 厂
 37498	舎字頭 · top of 舎	人 over 土
@@ -3063,7 +3063,7 @@
 37500	饈字邊 · right side of 饈	⺶ around 丑
 37502	鬱字底部件 · part of the bottom of 鬱	凵 around 𠂭
 37504	晿字邊 · right side of 晿	two 曰 stacked
-37508	爭字底 · bottom of 爭	⺕ and ㇚ (vertical-hook) interlocked
+37508	爭去爪頭 · 爭 without its top	⺕ and ㇚ (vertical-hook) interlocked
 37509	份字邊 · right side of 份	人 over 刀
 37512	拜字邊 · right side of 拜	㇐ (horizontal) over 丰
 37516	槖字頭 · top of 槖	士 over (冖 over 石)
@@ -3072,24 +3072,24 @@
 37520	宮字底部件 · part of the bottom of 宮	㇓ (vertical-left-falling) over 口
 37521	蕵字底部件 · part of the bottom of 蕵	人 over 良
 37524	憂字頭部件 · part of the top of 憂	丆 over (月 over 冖)
-37525	獵字邊部件 · part of the right side of 獵	(three ㇟ (vertical-bend-hook) side by side) with 求字底部件 inside
-37526	余字底 · bottom of 余	干 over 小
+37525	鼠去臼 · 鼠 without its 臼 top	(three ㇟ (vertical-bend-hook) side by side) with 左右兩點 inside
+37526	余去人 · 余 without its top	干 over 小
 37527	蝅字頭 · top of 蝅	two 天 side by side
 37528	鬱字底 · bottom of 鬱	冖 over (鬯 beside 彡)
 37531	夢字底 · bottom of 夢	罒 over (冖 over 夕)
 37532	穏字邊 · right side of 穏	𪺵 over 心
-37534	害字底 · bottom of 害	丰 over 口
-37535	勳字旁部件 · part of the left side of 勳	千 over 黑字頭
+37534	害去宀 · 害 without its top	丰 over 口
+37535	勳字旁部件 · part of the left side of 勳	千 over 黑去四點
 37536	虐字心 · inside of 虐	⺕ mirrored left to right
-37542	壺字底部件 · part of the bottom of 壺	(㇉ (vertical-turn-bend-hook) over 厂) beside its mirror image
-37543	学字頭部件 · part of the top of 学	(two ㇒ (left-falling) side by side) beside ㇏ (right-falling)
-37544	婁字頭部件 · part of the top of 婁	口 with 十 inside
-37546	經字旁部件 · part of the left side of 經	three ㇔ (dot) side by side
-37550	專字頭部件 · part of the top of 專	十 with 申 inside
+37542	亞去二 · 亞 without its 二	(㇉ (vertical-turn-bend-hook) over 厂) beside its mirror image
+37543	兩撇一捺 · two falling strokes, one right-falling	(two ㇒ (left-falling) side by side) beside ㇏ (right-falling)
+37544	口中有十 · box with a cross inside	口 with 十 inside
+37546	三點 · three dots	three ㇔ (dot) side by side
+37550	十中有申 · 十 with 申 inside	十 with 申 inside
 37553	濲字邊 · right side of 濲	(士 beside 殳) around (冖 over 禾)
-37554	麗字頭部件 · part of the top of 麗	⺆ with ㇔ (dot) inside
+37554	冂加一點 · bracket with a dot	⺆ with ㇔ (dot) inside
 37557	㣇字框 · frame of 㣇	彑 over (two ㇒ (left-falling) side by side)
-37560	薧字底 · bottom of 薧	亮字頭 over 死
+37560	薧字底 · bottom of 薧	亠口下加冖 over 死
 37562	叄字底 · bottom of 叄	人 over 三
 37563	儐字邊部件 · part of the right side of 儐	宀 over (㇐ (horizontal) over 𣥂)
 37564	㑒字底 · bottom of 㑒	中 over 八
@@ -3101,10 +3101,10 @@
 37572	昻字底 · bottom of 昻	工 beside (㇆ (horizontal-turn-hook) over ㇑ (vertical))
 37573	璳字邊 · right side of 璳	朱 over 貝
 37575	薎字底 · bottom of 薎	罒 over (冖 over 伐)
-37576	壽字頭部件 · part of the top of 壽	(㇖ (horizontal-hook) over 工) over ㇐ (horizontal)
+37576	壽去士去吋 · 壽 without 士 and 吋	(㇖ (horizontal-hook) over 工) over ㇐ (horizontal)
 37578	壹字底 · bottom of 壹	冖 over 豆
 37580	簚字底 · bottom of 簚	罒 over (戈 around 巾)
-37581	率字底部件 · part of the bottom of 率	幺 with 求字底部件 inside
+37581	幺夾四點 · 幺 between four short strokes	幺 with 左右兩點 inside
 37582	倏字邊 · right side of 倏	⺙ over 犬
 37583	餩字邊 · right side of 餩	人 over 亥
 37587	懬字心部件 · part of the inside of 懬	(由 over 八) over 心
@@ -3127,17 +3127,17 @@
 37614	邉字心部件 · part of the inside of 邉	宀 over 㕣
 37615	蓥字底 · bottom of 蓥	冖 over 金
 37616	寗字底 · bottom of 寗	必 over 冉
-37617	富字底部件 · part of the bottom of 富	口 over 田
+37617	畐去頭橫 · 畐 without its top stroke	口 over 田
 37619	僲字邊 · right side of 僲	覀 over 舛
 37620	臺字底部件 · part of the bottom of 臺	冖 over 至
 37621	虌字底部件 · part of the bottom of 虌	㡀 beside 夂
-37623	鑰字邊部件 · part of the right side of 鑰	𠱠 over 𠕁
+37623	𠱠下加𠕁 · 𠱠 over 𠕁	𠱠 over 𠕁
 37625	壑字頭部件 · part of the top of 壑	(⺊ over 冖) over (㇐ (horizontal) over 谷)
 37626	繭字底部件 · part of the bottom of 繭	糹 beside 虫
 37628	薞字底 · bottom of 薞	歹 beside (人 over 良)
 37629	哵字旁 · left side of 哵	口 beside 另
 37630	竊字底 · bottom of 竊	釆 beside 竊字底部件
-37631	龍字邊 · right side of 龍	(己 mirrored left to right) over 龍字邊部件
+37631	龍去左旁 · 龍 without its left part	(己 mirrored left to right) over 豎三橫下鉤
 37632	煭字頭 · top of 煭	𣧄 beside 刂
 37633	凿字底 · bottom of 凿	𢆉 around 凵
 37635	徾字邊 · right side of 徾	(山 beside ⺙) around 言
@@ -3153,24 +3153,24 @@
 37647	粤字頭 · top of 粤	(囗 with ㇔ (dot) inside) around 米
 37648	爋字邊部件 · part of the right side of 爋	勳字旁部件 beside 力
 37649	捼字邊 · right side of 捼	夭 over 女
-37650	妈字邊部件 · part of the right side of 妈	㇕ (horizontal-turn) and ㇉ (vertical-turn-bend-hook) interlocked
+37650	簡體馬去底橫 · 马 without its bottom line	㇕ (horizontal-turn) and ㇉ (vertical-turn-bend-hook) interlocked
 37651	簚字底部件 · part of the bottom of 簚	戈 around 巾
 37653	舝字底部件 · part of the bottom of 舝	冖 over (厶 over 㐄)
 37654	謈字底 · bottom of 謈	共 over 言
 37655	捤字邊 · right side of 捤	尸 around 手
 37657	嬔字邊 · right side of 嬔	兔 around 生
-37660	南字底 · bottom of 南	⺆ around 𢆉
+37660	南去十 · 南 without its top	⺆ around 𢆉
 37661	睂字心 · inside of 睂	仌 over 目
 37662	寬字底部件 · part of the bottom of 寬	目 over (儿 around ㇔ (dot))
 37663	鎞字邊 · right side of 鎞	囟 over 比
 37665	嬎字邊 · right side of 嬎	免 around 生
 37666	亂字旁部件 · part of the left side of 亂	⺤ over 龴
-37667	玁字邊部件 · part of the right side of 玁	敢字旁 beside 夂
+37667	玁字邊部件 · part of the right side of 玁	敢去攴 beside 夂
 37668	萤字底 · bottom of 萤	冖 over 虫
 37669	釁字底 · bottom of 釁	酉 over 分
 37671	两字底 · bottom of 两	从 over ⺆
 37672	頿字旁 · left side of 頿	彡 over 此
-37675	塁字頭 · top of 塁	田 over 求字底部件
+37675	塁字頭 · top of 塁	田 over 左右兩點
 37676	伞字底 · bottom of 伞	十 with 丷 inside
 37677	莺字底 · bottom of 莺	冖 over 鸟
 37678	従字邊 · right side of 従	䒑 over 龰
@@ -3180,26 +3180,26 @@
 37683	嘉字底 · bottom of 嘉	口 over (䒑 over 加)
 37685	㳺字邊 · right side of 㳺	扌 beside (𠂉 over 子)
 37688	鰴字邊部件 · part of the right side of 鰴	(山 over ㇐ (horizontal)) over 魚
-37689	叟字頭 · top of 叟	臼 and ㇑ (vertical) interlocked
-37690	慿字頭部件 · part of the top of 慿	馬字框 around 廾
+37689	叟去又 · 叟 without its 又	臼 and ㇑ (vertical) interlocked
+37690	慿字頭部件 · part of the top of 慿	馬去四點 around 廾
 37692	戆字頭部件 · part of the top of 戆	(⺙ over 工) over 贝
 37693	鐟字邊 · right side of 鐟	(two 未 side by side) over 日
 37695	繭字底部件 · part of the bottom of 繭	⺆ around ㇑ (vertical)
 37696	髖字邊部件 · part of the right side of 髖	見 around ㇔ (dot)
 37697	濵字邊部件 · part of the right side of 濵	𠃜 around 貝
-37698	们字邊部件 · part of the right side of 们	㇔ (dot) over ㇑ (vertical)
+37698	點下加豎 · a dot over a vertical	㇔ (dot) over ㇑ (vertical)
 37700	郷字邊 · right side of 郷	(𢀳 around ㇔ (dot)) beside 阝
 37701	揺字邊 · right side of 揺	⺤ over 𠙻
-37702	寝字底 · bottom of 寝	丬 beside 侵字邊
+37702	寝字底 · bottom of 寝	丬 beside 彐下加冖又
 37703	炿字邊 · right side of 炿	㇓ (vertical-left-falling) over 丹
 37704	罔字心 · inside of 罔	䒑 over 亡
 37705	蛚字旁 · left side of 蛚	虫 beside 歹
 37706	虇字底 · bottom of 虇	弓 beside 雚
 37707	僌字邊 · right side of 僌	車 beside ⺙
-37709	蕐字底 · bottom of 蕐	馬字框部件 with 𠈌 inside
+37709	蕐字底 · bottom of 蕐	三橫一豎 with 𠈌 inside
 37710	蠫字頭 · top of 蠫	豸 beside 刂
-37711	幾字心 · inside of 幾	(戈 with 𢆶 inside) around 人
-37712	互字底部件 · part of the bottom of 互	㇗ (vertical-turn) and ㇕ (horizontal-turn) interlocked
+37711	戈形圍人 · a 戈 shape around 人	(戈 with 𢆶 inside) around 人
+37712	豎折橫折相扣 · two interlocked turning strokes	㇗ (vertical-turn) and ㇕ (horizontal-turn) interlocked
 37714	獣字旁 · left side of 獣	⺍ over (田 over 𠮛)
 37715	奪字底 · bottom of 奪	隹 over 寸
 37716	竃字底 · bottom of 竃	土 over (田 over 电)
@@ -3216,8 +3216,8 @@
 37734	簭字底 · bottom of 簭	巫 over 㕣
 37735	灥字底 · bottom of 灥	two 泉 side by side
 37736	篡字底 · bottom of 篡	目 over 厺
-37737	尚字框 · frame of 尚	⺌ over ⺆
-37740	㙧字邊部件 · part of the right side of 㙧	(匚 beside ㇑ (vertical)) beside its mirror image
+37737	尚去口 · 尚 without its mouth	⺌ over ⺆
+37740	兩匚旁豎相對 · 匚-vertical pair facing each other	(匚 beside ㇑ (vertical)) beside its mirror image
 37741	癟字心 · inside of 癟	亼 around 𠕁
 37742	叢字底 · bottom of 叢	𦍌 over (耳 around 又)
 37743	薚字底 · bottom of 薚	歹 beside 昜
@@ -3226,8 +3226,8 @@
 37746	麤字底 · bottom of 麤	two 鹿 side by side
 37747	⻍字頭 · top of ⻍	⺀ over ㇆ (horizontal-turn-hook)
 37748	凳字底部件 · part of the bottom of 凳	口 over (䒑 over 几)
-37749	敖字旁 · left side of 敖	龶 over 万
-37750	蒙字底部件 · part of the bottom of 蒙	冖 over 二
+37749	敖去攴 · 敖 without its right part	龶 over 万
+37750	冖下加二 · 冖 over 二	冖 over 二
 37751	圅字底 · bottom of 圅	囗 around 𢆉
 37755	鼍字底 · bottom of 鼍	田 over (𠮛 over 电)
 37756	沔字邊部件 · part of the right side of 沔	丅 over ㇜ (left-falling-turn)
@@ -3236,8 +3236,8 @@
 37759	掰字邊 · right side of 掰	分 beside 手
 37760	慶字框部件 · part of the frame of 慶	㇖ (horizontal-hook) over 心
 37761	旒字邊 · right side of 旒	𠂉 over 㐬
-37763	侵字邊部件 · part of the right side of 侵	冖 over 又
-37764	展字心 · inside of 展	龷 over 長字底
+37763	冖下加又 · 冖 over 又	冖 over 又
+37764	展字心 · inside of 展	龷 over 長去上部
 37765	櫜字頭部件 · part of the top of 櫜	(冖 over 处) over 口
 37766	旚字邊 · right side of 旚	𠂉 over 票
 37767	焂字頭 · top of 焂	(亻 with ㇑ (vertical) inside) beside 夂
@@ -3252,18 +3252,18 @@
 37781	稲字邊 · right side of 稲	⺤ over 旧
 37783	毚字頭部件 · part of the top of 毚	口 over 比
 37784	惻字旁 · left side of 惻	忄 beside 貝
-37785	壽字頭部件 · part of the top of 壽	㇖ (horizontal-hook) over 工
+37785	橫鉤下加工 · a bent bar over 工	㇖ (horizontal-hook) over 工
 37787	寶字底 · bottom of 寶	珤 over 貝
 37788	卥字心 · inside of 卥	囗 around 囪字心
 37789	樧字邊 · right side of 樧	𣏂 beside 殳
-37792	楽字頭 · top of 楽	求字底部件 with 白 inside
-37793	鹵字底 · bottom of 鹵	囗 around 𠂭
+37792	楽字頭 · top of 楽	左右兩點 with 白 inside
+37793	鹵去卜 · 鹵 without its top	囗 around 𠂭
 37794	旜字邊 · right side of 旜	𠂉 over 亶
 37795	旇字邊 · right side of 旇	𠂉 over 皮
 37796	𦁥字邊部件 · part of the right side of 𦁥	帀 with 八 inside
 37797	簋字底 · bottom of 簋	艮 over 皿
 37799	旍字邊 · right side of 旍	𠂉 over 令
-37800	率字底 · bottom of 率	率字底部件 over 十
+37800	率去頭 · 率 without its lid	幺夾四點 over 十
 37801	慿字頭 · top of 慿	冫 beside 慿字頭部件
 37802	圗字心 · inside of 圗	厶 over (十 over 囬)
 37803	檃字頭部件 · part of the top of 檃	⺤ over (工 over 彐)
@@ -3274,17 +3274,17 @@
 37810	觳字心 · inside of 觳	(冖 over ㇐ (horizontal)) over 角
 37811	邉字心 · inside of 邉	自 over (宀 over 㕣)
 37812	慶字框 · frame of 慶	(广 around 覀) around (㇖ (horizontal-hook) over 心)
-37813	孛字底 · bottom of 孛	冖 over 子
+37813	冖下加子 · 冖 over 子	冖 over 子
 37814	茕字底 · bottom of 茕	冖 over 卂
 37816	罚字底 · bottom of 罚	讠 beside 刂
 37817	寳字底 · bottom of 寳	珎 over 貝
 37818	䠩字邊部件 · part of the right side of 䠩	戊 around 𡭕
 37819	龗字底 · bottom of 龗	𠱠 over 龍
-37820	雋字底部件 · part of the bottom of 雋	㇆ (horizontal-turn-hook) with ㇑ (vertical) inside
+37820	橫折鉤中一豎 · hook-turn with a vertical inside	㇆ (horizontal-turn-hook) with ㇑ (vertical) inside
 37823	凞字邊部件 · part of the right side of 凞	㇓ (vertical-left-falling) beside (臣 beside 巳)
 37825	僳字邊 · right side of 僳	西 over 米
 37826	屐字心 · inside of 屐	彳 beside 支
-37827	寫字底部件 · part of the bottom of 寫	勹 around 灬
+37827	勹圍灬 · 勹 around 灬	勹 around 灬
 37828	樆字邊部件 · part of the right side of 樆	乂 around 凵
 37829	荧字底 · bottom of 荧	冖 over 火
 37830	譎字邊 · right side of 譎	矛 over (⺆ around 㕣)
@@ -3297,25 +3297,25 @@
 37841	羁字底 · bottom of 羁	革 beside 马
 37843	书字框部件 · part of the frame of 书	two ㇆ (horizontal-turn-hook) side by side
 37845	備字邊部件 · part of the right side of 備	丆 over 用
-37846	庸字心 · inside of 庸	⺺ over 用
+37846	⺺下加用 · ⺺ over 用	⺺ over 用
 37847	𥁫字頭 · top of 𥁫	㇂ (slant-hook) + 三 + ㇒ (left-falling)
 37848	蒊字底 · bottom of 蒊	化 over 𠮟
-37849	倉字底 · bottom of 倉	𠁣 around 口
+37849	倉去頭 · 倉 without its top	𠁣 around 口
 37851	懐字邊 · right side of 懐	亠 over (罒 over 衣)
 37852	滘字邊 · right side of 滘	⺳ over (工 beside 口)
 37853	荣字底 · bottom of 荣	冖 over 木
-37855	龍字邊部件 · part of the right side of 龍	(㇑ (vertical) beside 三) over ㇟ (vertical-bend-hook)
+37855	豎三橫下鉤 · vertical and bars over a hook	(㇑ (vertical) beside 三) over ㇟ (vertical-bend-hook)
 37856	䲚字旁 · left side of 䲚	魚 beside 束
 37858	叡字旁部件 · part of the left side of 叡	(冖 over ㇐ (horizontal)) over 叡字旁部件
-37859	對字旁部件 · part of the left side of 對	(two ㇑ (vertical) side by side) with 丷 inside
+37859	兩豎加雙點 · two verticals with two dots	(two ㇑ (vertical) side by side) with 丷 inside
 37860	懵字邊部件 · part of the right side of 懵	冖 over 目
 37861	醓字邊 · right side of 醓	冘 over 皿
 37862	溄字邊 · right side of 溄	山 over 溄字邊部件
 37863	驀字底 · bottom of 驀	旲 over 馬
 37864	雜字旁 · left side of 雜	亠 over (从 over 朩)
 37865	潃字邊 · right side of 潃	彳 beside 𡕙
-37866	顫字旁部件 · part of the left side of 顫	回 over 旦
-37868	喬字底 · bottom of 喬	口 over 冋
+37866	亶去頭 · 亶 without its lid	回 over 旦
+37868	喬去夭 · 喬 without its top	口 over 冋
 37869	黭字邊部件 · part of the right side of 黭	口 over 廾
 37870	峮字邊 · right side of 峮	尹 around 囗
 37871	屦字心 · inside of 屦	彳 beside 娄
@@ -3323,7 +3323,7 @@
 37874	璓字邊 · right side of 璓	卄 over (夭 over 乃)
 37876	牖字邊 · right side of 牖	户 around 甫
 37877	𠩐字心部件 · part of the inside of 𠩐	㇑ (vertical) with 三 inside
-37878	毛字底 · bottom of 毛	二 with ㇟ (vertical-bend-hook) inside
+37878	毛去頭撇 · 毛 without its top stroke	二 with ㇟ (vertical-bend-hook) inside
 37879	瀱字邊部件 · part of the right side of 瀱	(厂 around 炎) around 刂
 37880	茶字底 · bottom of 茶	人 over 朩
 37882	嶳字底 · bottom of 嶳	豕 over 圭
@@ -3362,13 +3362,13 @@
 37927	憩字頭 · top of 憩	舌 beside 自
 37928	耉字底 · bottom of 耉	(㇉ (vertical-turn-bend-hook) over ㇒ (left-falling)) around 口
 37929	歠字旁 · left side of 歠	叕 over 酉
-37930	象字底 · bottom of 象	(口 with ㇑ (vertical) inside) over 𧰨
+37930	口穿豎下加𧰨 · boxed vertical over 𧰨	(口 with ㇑ (vertical) inside) over 𧰨
 37931	陥字邊 · right side of 陥	⺈ over 旧
 37932	業字底 · bottom of 業	䒑 over 未
 37933	鼉字底 · bottom of 鼉	田 over (㇐ (horizontal) over 黽)
 37934	凳字底 · bottom of 凳	㇐ (horizontal) over 凳字底部件
 37935	憲字底 · bottom of 憲	龶 over (罒 over 心)
-37936	寧字頭部件 · part of the top of 寧	心 over 皿
+37936	心下加皿 · 心 over 皿	心 over 皿
 37937	舝字底部件 · part of the bottom of 舝	厶 over 㐄
 37938	陹字邊 · right side of 陹	升 over 日
 37939	耊字頭 · top of 耊	⺹ over 𠫔
@@ -3378,12 +3378,12 @@
 37943	㨴字邊部件 · part of the right side of 㨴	十 over 日
 37944	鰴字邊 · right side of 鰴	鰴字邊部件 beside ⺙
 37945	盬字頭部件 · part of the top of 盬	午 over 口
-37946	隹字邊部件 · part of the right side of 隹	馬字框部件 over ㇐ (horizontal)
+37946	四橫一豎 · four horizontals, one vertical	三橫一豎 over ㇐ (horizontal)
 37947	鸆字旁 · left side of 鸆	𫋘 around 夭
 37948	暮字底 · bottom of 暮	旲 over 日
 37949	巌字底 · bottom of 巌	(⺍ over 厂) around 矙字邊部件
 37950	攓字邊部件 · part of the right side of 攓	(𠀎 over 八) over 足
-37951	會字頭 · top of 會	亼 over 會字頭部件
+37951	會去日 · 會 without its 日	亼 over 兩點加口豎
 37952	侴字底 · bottom of 侴	丑 beside 刂
 37953	郻字旁 · left side of 郻	(目 around ㇗ (vertical-turn)) over 巛
 37954	薓字底 · bottom of 薓	氵 beside 薓字底部件
@@ -3411,7 +3411,7 @@
 37989	繊字邊 · right side of 繊	𢦏 around 业
 37991	獡字邊 · right side of 獡	臼 over (㇉ (vertical-turn-bend-hook) around 灬)
 37992	寬字底 · bottom of 寬	卄 over 寬字底部件
-37993	還字心部件 · part of the inside of 還	𠮛 over 𧘇
+37993	睘去罒 · 睘 without its top	𠮛 over 𧘇
 37995	鎫字邊 · right side of 鎫	(宀 around 乂) over (八 over 夂)
 37997	蒆字底 · bottom of 蒆	巩 over 女
 37998	崈字底 · bottom of 崈	示 over 山
@@ -3421,7 +3421,7 @@
 38004	濬字邊部件 · part of the right side of 濬	冖 over 濬字邊部件
 38005	修字邊 · right side of 修	⺙ over 彡
 38007	稷字邊部件 · part of the right side of 稷	田 over 八
-38008	钱字旁部件 · part of the left side of 钱	㇟ (vertical-bend-hook) and 二 interlocked
+38008	二橫穿豎鉤 · two horizontals, hooked vertical	㇟ (vertical-bend-hook) and 二 interlocked
 38009	鎃字邊 · right side of 鎃	氵 beside (⺁ around 𧘇)
 38010	晩字邊 · right side of 晩	⺈ over 晩字邊部件
 38011	聫字邊 · right side of 聫	𢆶 over 大
@@ -3431,7 +3431,7 @@
 38016	羲字底部件 · part of the bottom of 羲	戈 over 丂
 38017	敎字旁部件 · part of the left side of 敎	𠂇 around 子
 38019	篹字底 · bottom of 篹	目 over (大 beside 㔾)
-38021	髙字頭 · top of 髙	亠 over 面字底部件
+38021	髙字頭 · top of 髙	亠 over 兩豎夾二橫
 38022	殼字框部件 · part of the frame of 殼	士 over (冖 over ㇐ (horizontal))
 38024	増字邊部件 · part of the right side of 増	丷 over 田
 38025	盬字頭 · top of 盬	臣 beside (午 over 口)
@@ -3440,18 +3440,18 @@
 38029	髒字邊 · right side of 髒	卄 over 𢍈
 38030	霺字底部件 · part of the bottom of 霺	(山 beside ⺙) around 兀
 38032	𪱖字旁 · left side of 𪱖	日 over 隹
-38033	脊字頭 · top of 脊	人 with 求字底部件 inside
+38033	脊字頭 · top of 脊	人 with 左右兩點 inside
 38034	忁字邊部件 · part of the right side of 忁	出 over (大 over 氺)
 38035	騫字底 · bottom of 騫	(𠀎 over 八) over 馬
-38036	襄字心 · inside of 襄	吅 over 𠀎
+38036	襄去衣 · 襄 without 衣	吅 over 𠀎
 38037	勧字旁部件 · part of the left side of 勧	十 over 隹
 38038	旕字旁 · left side of 旕	方 over 口
-38040	矛字底 · bottom of 矛	𠄐 around ㇒ (left-falling)
+38040	矛去上部 · 矛 without its top	𠄐 around ㇒ (left-falling)
 38043	埓字邊 · right side of 埓	(⺤ over ㇒ (left-falling)) over 寸
 38044	丝字頭 · top of 丝	two (two ㇛ (left-falling-dot) stacked) side by side
-38045	靈字底 · bottom of 靈	𠱠 over 巫
+38045	𠱠下加巫 · 𠱠 over 巫	𠱠 over 巫
 38048	聨字邊 · right side of 聨	𢆶 over 廾
-38049	詹字底 · bottom of 詹	厂 around (八 over 言)
+38049	詹去頭 · 詹 without its top	厂 around (八 over 言)
 38050	賽字底 · bottom of 賽	(𠀎 over 八) over 貝
 38052	萨字底 · bottom of 萨	阝 beside 产
 38055	桳字邊 · right side of 桳	厶 over 夲
@@ -3466,15 +3466,15 @@
 38067	邍字心部件 · part of the inside of 邍	田 over 录
 38068	那字旁 · left side of 那	㇆ (horizontal-turn-hook) around (二 and ㇑ (vertical) interlocked)
 38070	褏字心 · inside of 褏	印字旁 beside 由
-38073	延字心 · inside of 延	㇒ (left-falling) over 止
+38073	撇下加止 · a falling stroke over 止	㇒ (left-falling) over 止
 38075	辪字旁 · left side of 辪	止 over 𠂤
 38077	懰字旁 · left side of 懰	忄 beside 𨥫
-38079	渋字邊 · right side of 渋	止 over 求字底部件
-38080	發字底 · bottom of 發	弓 beside 殳
-38081	喜字底 · bottom of 喜	口 over (䒑 over 口)
+38079	渋字邊 · right side of 渋	止 over 左右兩點
+38080	發去癶 · 發 without its top	弓 beside 殳
+38081	口下加䒑口 · 口 over 䒑口	口 over (䒑 over 口)
 38084	濲字邊部件 · part of the right side of 濲	冖 over 禾
 38085	栆字頭 · top of 栆	(十 over 中) over 人
-38086	儰字邊部件 · part of the right side of 儰	儰字邊部件 around 灬
+38086	爲去爪頭 · 爲 without its top	撇旁三折鉤 around 灬
 38088	幑字邊 · right side of 幑	(山 beside ⺙) around 币
 38089	灋字邊 · right side of 灋	廌 around 去
 38090	壑字頭 · top of 壑	壑字頭部件 beside 又
@@ -3482,7 +3482,7 @@
 38094	甍字底部件 · part of the bottom of 甍	冖 over 瓦
 38095	瀫字邊部件 · part of the right side of 瀫	冖 over 系
 38096	潆字邊部件 · part of the right side of 潆	冖 over 糸
-38098	垂字框 · frame of 垂	千 over 士
+38098	千下加士 · 千 over 士	千 over 士
 38102	愤字邊部件 · part of the right side of 愤	卄 over 贝
 38103	聽字旁 · left side of 聽	耳 around 王
 38105	鲗字旁 · left side of 鲗	鱼 beside 贝
@@ -3516,7 +3516,7 @@
 38144	蠞字底 · bottom of 蠞	即 over 虫
 38145	竷字邊部件 · part of the right side of 竷	㐄 over 夂
 38146	懵字邊部件 · part of the right side of 懵	罒 over (冖 over 目)
-38147	雋字底 · bottom of 雋	𠁢 beside (㇆ (horizontal-turn-hook) with ㇑ (vertical) inside)
+38147	𠁢旁加折鉤 · 𠁢 beside a hook-turn with vertical	𠁢 beside (㇆ (horizontal-turn-hook) with ㇑ (vertical) inside)
 38148	蔲字底部件 · part of the bottom of 蔲	元 around ⺙
 38149	蠚字底 · bottom of 蠚	右 over 䖵
 38151	裦字心 · inside of 裦	印字旁 beside 矛
@@ -3528,10 +3528,10 @@
 38158	寕字底部件 · part of the bottom of 寕	丆 over 罒
 38159	籑字底 · bottom of 籑	目 over 𡘳
 38162	琢字邊部件 · part of the right side of 琢	匆 beside (冫 mirrored left to right)
-38163	鬲字底 · bottom of 鬲	⺆ around (丷 over 丅)
+38163	鬲去上部 · 鬲 without its top	⺆ around (丷 over 丅)
 38168	哶字邊 · right side of 哶	卝 over 干
 38169	岡字心 · inside of 岡	䒑 over 山
-38170	片字框 · frame of 片	㇑ (vertical) beside 丄
+38170	豎旁加丄 · a vertical beside 丄	㇑ (vertical) beside 丄
 38175	潂字邊 · right side of 潂	山 over 並
 38176	靣字底 · bottom of 靣	(囗 with ㇔ (dot) inside) around 口
 38177	矙字邊 · right side of 矙	門 around 矙字邊部件
@@ -3548,15 +3548,15 @@
 38198	辔字頭部件 · part of the top of 辔	two 纟 side by side
 38200	嚏字邊部件 · part of the right side of 嚏	(十 over 冖) over 田
 38201	旝字邊 · right side of 旝	𠂉 over 會
-38202	齿字底 · bottom of 齿	凵 around 人
+38202	凵圍人 · 凵 around 人	凵 around 人
 38204	峢字旁 · left side of 峢	山 beside 歹
 38205	邍字心 · inside of 邍	夂 over (田 over 录)
 38206	愙字底 · bottom of 愙	夂 over 𢗀
-38207	靨字框部件 · part of the frame of 靨	(日 over 月) beside 犬
+38207	日月旁加犬 · 日 over 月 beside 犬	(日 over 月) beside 犬
 38208	疉字底 · bottom of 疉	冖 over 彑
 38209	橻字邊 · right side of 橻	three 丑 in a triangle
 38210	蟳字邊部件 · part of the right side of 蟳	(工 beside 口) over 寸
-38211	皮字框 · frame of 皮	㇓ (vertical-left-falling) beside (㇆ (horizontal-turn-hook) with ㇑ (vertical) inside)
+38211	皮去又 · 皮 without 又	㇓ (vertical-left-falling) beside (㇆ (horizontal-turn-hook) with ㇑ (vertical) inside)
 38212	嚔字邊部件 · part of the right side of 嚔	田 over (厶 over 龰)
 38213	猟字邊部件 · part of the right side of 猟	𠘨 around (二 and ㇑ (vertical) interlocked)
 38214	霠字底 · bottom of 霠	立 beside 今
@@ -3572,7 +3572,7 @@
 38228	蕵字底 · bottom of 蕵	夕 beside (人 over 良)
 38229	炼字邊部件 · part of the right side of 炼	㇆ (horizontal-turn-hook) with 八 inside
 38230	奮字底 · bottom of 奮	隹 over 田
-38231	姬字邊部件 · part of the right side of 姬	(two ㇑ (vertical) stacked) with 口 inside
+38231	兩豎中有口 · two stacked verticals around 口	(two ㇑ (vertical) stacked) with 口 inside
 38232	薸字底 · bottom of 薸	氵 over 票
 38233	嶏字底 · bottom of 嶏	厂 around 配
 38234	愛字頭部件 · part of the top of 愛	冖 over 心
@@ -3580,7 +3580,7 @@
 38237	厖字心部件 · part of the inside of 厖	㇟ (vertical-bend-hook) around 彡
 38239	散字旁 · left side of 散	龷 over 月
 38242	拠字邊 · right side of 拠	⺙ around 几
-38244	疂字底 · bottom of 疂	求字底部件 over 冝
+38244	疂字底 · bottom of 疂	左右兩點 over 冝
 38245	塂字邊 · right side of 塂	共 over 㔾
 38246	茔字底 · bottom of 茔	冖 over 土
 38249	㾱字心部件 · part of the inside of 㾱	开 over ㇟ (vertical-bend-hook)
@@ -3590,19 +3590,19 @@
 38255	衋字底 · bottom of 衋	皕 over 血
 38256	虄字底 · bottom of 虄	虫 beside 虄字底部件
 38258	竊字底部件 · part of the bottom of 竊	⺊ over ⺆
-38259	乎字底 · bottom of 乎	𠂇 with 丷 inside
+38259	乎去頭撇 · 乎 without its top stroke	𠂇 with 丷 inside
 38260	憂字頭部件 · part of the top of 憂	月 over 冖
-38261	卒字底 · bottom of 卒	从 over 十
-38262	舍字底 · bottom of 舍	干 over 口
+38261	从下加十 · 从 over 十	从 over 十
+38262	舍去頭 · 舍 without its top	干 over 口
 38263	殷字旁部件 · part of the left side of 殷	𠁣 around ㇆ (horizontal-turn-hook)
 38264	凳字底部件 · part of the bottom of 凳	䒑 over 几
 38266	徽字邊 · right side of 徽	(山 beside ⺙) around 系
 38268	縣字旁 · left side of 縣	(目 over ㇐ (horizontal)) over 小
-38270	畏字底 · bottom of 畏	㇐ (horizontal) over 長字底
-38272	與字頭部件 · part of the top of 與	(己 mirrored left to right) around ㇑ (vertical)
+38270	橫下加長底 · a bar over 長's lower part	㇐ (horizontal) over 長去上部
+38272	反己圍一豎 · mirrored 己 around a vertical	(己 mirrored left to right) around ㇑ (vertical)
 38273	嬼字旁 · left side of 嬼	女 beside 𨥫
 38275	竷字邊 · right side of 竷	夂 over (㐄 over 夂)
-38276	益字頭 · top of 益	䒑 over 八
+38276	益去皿 · 益 without its 皿	䒑 over 八
 38277	樸字邊部件 · part of the right side of 樸	䒑 over 夫
 38279	菫字底 · bottom of 菫	㇐ (horizontal) over (中 over 王)
 38280	獄字邊 · right side of 獄	言 beside 犬
@@ -3610,15 +3610,15 @@
 38283	櫜字頭部件 · part of the top of 櫜	冖 over 处
 38284	躠字底 · bottom of 躠	(𠂤 beside 辛) over 足
 38285	夢字底部件 · part of the bottom of 夢	冖 over 夕
-38288	這字框部件 · part of the frame of 這	㇔ (dot) over ㇆ (horizontal-turn-hook)
+38288	走之去底 · 辶 without its bottom stroke	㇔ (dot) over ㇆ (horizontal-turn-hook)
 38292	樆字邊 · right side of 樆	㐫 over 禸
 38293	屫字心 · inside of 屫	爿 beside (呑 over 冋)
 38294	亊字框部件 · part of the frame of 亊	㇐ (horizontal) over ⺕
 38295	濬字邊部件 · part of the right side of 濬	㇐ (horizontal) over (人 with 八 inside)
 38296	舝字底 · bottom of 舝	巛 over 舝字底部件
-38297	儰字邊部件 · part of the right side of 儰	㇓ (vertical-left-falling) beside (three ㇆ (horizontal-turn-hook) stacked)
+38297	撇旁三折鉤 · falling stroke beside three hooks	㇓ (vertical-left-falling) beside (three ㇆ (horizontal-turn-hook) stacked)
 38298	範字底 · bottom of 範	車 beside 㔾
-38300	鬲字底部件 · part of the bottom of 鬲	丷 over 丅
+38300	兩點加丅 · two dots over a T	丷 over 丅
 38301	埊字底 · bottom of 埊	氺 over 土
 38302	夔字底部件 · part of the bottom of 夔	㇐ (horizontal) over 夔字底部件
 38305	為字框 · frame of 為	(㇓ (vertical-left-falling) with ㇔ (dot) inside) and (three ㇆ (horizontal-turn-hook) stacked) interlocked
@@ -3629,16 +3629,16 @@
 38314	氂字底 · bottom of 氂	厂 around 毛
 38315	漵字邊 · right side of 漵	余 beside ⺙
 38317	歯字底 · bottom of 歯	米 around 凵
-38318	摂字邊 · right side of 摂	耳 over 求字底部件
+38318	摂字邊 · right side of 摂	耳 over 左右兩點
 38319	賷字頭 · top of 賷	(十 with 吅 inside) over 冖
-38320	隹字邊 · right side of 隹	隹字邊部件 with ㇔ (dot) inside
+38320	隹去左旁 · 隹 without its left side	四橫一豎 with ㇔ (dot) inside
 38322	巕字邊 · right side of 巕	䒑 over 巕字邊部件
 38323	巕字邊部件 · part of the right side of 巕	(𠂤 beside 辛) beside 女
 38325	鑿字頭部件 · part of the top of 鑿	业 over (𢆉 and 臼 interlocked)
 38327	悧字旁 · left side of 悧	忄 beside 禾
 38329	姊字邊部件 · part of the right side of 姊	(㇉ (vertical-turn-bend-hook) over ㇒ (left-falling)) and ㇑ (vertical) interlocked
 38331	黙字頭 · top of 黙	里 beside 犬
-38332	曾字頭 · top of 曾	丷 over 會字頭部件
+38332	曾去日 · 曾 without its 日	丷 over 兩點加口豎
 38333	煕字頭 · top of 煕	𦣝 beside 巳
 38334	鵩字邊 · right side of 鵩	𠬝 beside 鳥
 38335	嫐字邊 · right side of 嫐	男 beside 女
@@ -3646,7 +3646,7 @@
 38338	壅字底 · bottom of 壅	(乡 beside 隹) over 土
 38341	榋字邊 · right side of 榋	three 彐 in a triangle
 38342	屜字心 · inside of 屜	彳 beside 世
-38343	快字邊部件 · part of the right side of 快	候字邊部件 and ㇑ (vertical) interlocked
+38343	夬去人 · 夬 without its 人	反匚分開 and ㇑ (vertical) interlocked
 38346	舆字頭 · top of 舆	臼 with 车 inside
 38347	奐字頭部件 · part of the top of 奐	⺆ around 八
 38348	畫字底 · bottom of 畫	田 over ㇐ (horizontal)
@@ -3670,19 +3670,19 @@
 38373	囊字底 · bottom of 囊	冖 over 囊字底部件
 38375	旌字邊 · right side of 旌	𠂉 over 生
 38378	堺字邊部件 · part of the right side of 堺	八 over (two ㇑ (vertical) side by side)
-38379	牙字框 · frame of 牙	𡕒 over ㇚ (vertical-hook)
+38379	牙去撇 · 牙 without its slash	𡕒 over ㇚ (vertical-hook)
 38381	徴字邊 · right side of 徴	(山 beside ⺙) around 王
 38383	僃字邊 · right side of 僃	卄 over (勹 around 用)
 38384	忁字邊 · right side of 忁	日 over 忁字邊部件
 38386	蕲字底 · bottom of 蕲	单 beside 斤
 38387	燞字頭 · top of 燞	隹 beside 欠
 38391	穩字邊部件 · part of the right side of 穩	(工 over 彐) over 心
-38392	賣字頭 · top of 賣	士 over 罒
+38392	賣去貝 · 賣 without its 貝	士 over 罒
 38393	辔字頭 · top of 辔	(two 纟 side by side) with 车 inside
 38394	旟字邊 · right side of 旟	𠂉 over 與
 38395	鰂字旁 · left side of 鰂	魚 beside 貝
 38399	㠨字邊部件 · part of the right side of 㠨	棥 over 罒
-38400	唐字心 · inside of 唐	⺺ over 口
+38400	唐去广 · 唐 without its 广	⺺ over 口
 38403	寕字底 · bottom of 寕	(丆 over 罒) over 丁
 38404	蒧字底 · bottom of 蒧	戊 around 占
 38405	朢字頭 · top of 朢	臣 beside 月
@@ -3691,7 +3691,7 @@
 38409	亴字底部件 · part of the bottom of 亴	土 over 九
 38410	呉字心 · inside of 呉	㇉ (vertical-turn-bend-hook) over (㇐ (horizontal) over 八)
 38411	隆字邊部件 · part of the right side of 隆	夂 over ㇐ (horizontal)
-38415	處字框部件 · part of the frame of 處	⺊ over 冖
+38415	卜加冖 · 卜 over 冖	⺊ over 冖
 38416	晉字頭 · top of 晉	二 with 厸 inside
 38417	隲字邊 · right side of 隲	少 over 馬
 38418	兜字頭 · top of 兜	兜字頭部件 with 白 inside
@@ -3699,39 +3699,39 @@
 38422	裵字底 · bottom of 裵	非 over 𧘇
 38423	囆字邊部件 · part of the right side of 囆	禺 over 虫
 38424	喨字邊 · right side of 喨	(亠 over 口) over 冗
-38426	寢字底 · bottom of 寢	爿 beside 侵字邊
+38426	寢字底 · bottom of 寢	爿 beside 彐下加冖又
 38430	嘉字底部件 · part of the bottom of 嘉	䒑 over 加
 38431	躉字底 · bottom of 躉	禺 over 足
 38432	澚字邊 · right side of 澚	(宀 around 米) over 丂
 38434	鸿字邊 · right side of 鸿	工 beside 鸟
 38435	梷字頭 · top of 梷	占 beside 又
-38436	尋字頭 · top of 尋	彐 over (工 beside 口)
+38436	尋去寸 · 尋 without its 寸	彐 over (工 beside 口)
 38438	嫓字邊部件 · part of the right side of 嫓	⺈ over 冈
 38439	薨字底 · bottom of 薨	罒 over (冖 over 死)
-38440	永字框 · frame of 永	㇆ (horizontal-turn-hook) with 水字心 inside
+38440	橫折鉤中有水 · hook-turn around 水's center	㇆ (horizontal-turn-hook) with 水去中豎 inside
 38441	枾字邊 · right side of 枾	(二 and ㇑ (vertical) interlocked) with (two ㇑ (vertical) side by side) inside
 38443	顈字旁 · left side of 顈	匕 over 糸
 38445	逺字心部件 · part of the inside of 逺	㇛ (left-falling-dot) over 𧘇
 38446	絛字邊 · right side of 絛	夂 over 糸
 38447	羮字底 · bottom of 羮	㇐ (horizontal) over 夫
 38449	瘗字心 · inside of 瘗	夹 over 土
-38452	喜字底部件 · part of the bottom of 喜	䒑 over 口
-38453	臣字心 · inside of 臣	(two ㇑ (vertical) stacked) with (匚 mirrored left to right) inside
+38452	䒑下加口 · 䒑 over 口	䒑 over 口
+38453	臣去外框 · 臣 without its frame	(two ㇑ (vertical) stacked) with (匚 mirrored left to right) inside
 38454	旐字邊 · right side of 旐	𠂉 over 兆
-38458	麗字頭部件 · part of the top of 麗	two (⺆ with ㇔ (dot) inside) side by side
+38458	兩冂各帶點 · two brackets, each with a dot	two (⺆ with ㇔ (dot) inside) side by side
 38462	愛字頭 · top of 愛	⺤ over (冖 over 心)
-38465	過字心部件 · part of the inside of 過	⺆ around ㇆ (horizontal-turn-hook)
+38465	冂圍橫折鉤 · bracket around a hook-turn	⺆ around ㇆ (horizontal-turn-hook)
 38466	屩字心 · inside of 屩	彳 beside (呑 over 冋)
 38467	暁字邊部件 · part of the right side of 暁	龷 over 儿
-38469	善字頭 · top of 善	羊 over 䒑
+38469	善去口 · 善 without its 口	羊 over 䒑
 38472	竊字底部件 · part of the bottom of 竊	竊字底部件 over (⺆ around 厶)
-38473	亥字框 · frame of 亥	亠 over 丩
+38473	亥去人 · 亥 without its 人	亠 over 丩
 38475	潨字邊 · right side of 潨	(罒 with ㇔ (dot) inside) over 乑
 38476	赣字邊 · right side of 赣	夂 over 贡
 38479	糵字底 · bottom of 糵	(𠂤 beside 辛) over 米
 38480	夜字底 · bottom of 夜	亻 beside (夂 with ㇔ (dot) inside)
-38481	鄇字邊 · right side of 鄇	候字邊 beside 阝
-38482	围字心部件 · part of the inside of 围	三 over ㇆ (horizontal-turn-hook)
+38481	鄇字邊 · right side of 鄇	侯去亻 beside 阝
+38482	三橫下折鉤 · three horizontals over a hook-turn	三 over ㇆ (horizontal-turn-hook)
 38485	羲字底 · bottom of 羲	禾 around (戈 over 丂)
 38486	旞字邊 · right side of 旞	𠂉 over 遂
 38488	絔字邊 · right side of 絔	丆 over 日
@@ -3739,11 +3739,11 @@
 38492	衡字心 · inside of 衡	(⺈ over 田) over 大
 38494	棄字頭 · top of 棄	(亠 over 厶) over 丗
 38495	叢字底部件 · part of the bottom of 叢	耳 around 又
-38497	壽字頭 · top of 壽	士 over 壽字頭部件
+38497	壽去吋 · 壽 without its 吋	士 over 壽去士去吋
 38498	乿字旁 · left side of 乿	⺤ over 糸
 38499	膏字底 · bottom of 膏	冖 over 肙
 38500	蕆字底 · bottom of 蕆	戊 around 貝
-38501	與字頭 · top of 與	臼 with 與字頭部件 inside
+38501	與去下部 · 與 without its bottom	臼 with 反己圍一豎 inside
 38502	雗字邊 · right side of 雗	人 over 隹
 38503	堺字邊 · right side of 堺	田 over 堺字邊部件
 38505	賨字底 · bottom of 賨	示 over 貝
@@ -3756,14 +3756,14 @@
 39003	㝅字旁 · left side of 㝅	(士 over 𠔼) over 子
 39005	㦤字邊 · right side of 㦤	欠 over 心
 39006	㨌字旁 · left side of 㨌	士 over ⺆ over 手
-39007	㛜字頭部件 · part of the top of 㛜	亻 beside ㇑ (vertical)
+39007	亻旁加豎 · 亻 beside a vertical	亻 beside ㇑ (vertical)
 39008	㫦字邊 · right side of 㫦	⺙ over 日
 39009	㷤字旁 · left side of 㷤	(士 over 𠔼) over 火
 39012	㺉字旁 · left side of 㺉	(士 over 𠔼) over 犬
 39014	䍍字旁 · left side of 䍍	(士 over 𠔼) over 缶
 39015	䐨字旁 · left side of 䐨	(士 over 𠔼) over 月
 39018	䖺字邊 · right side of 䖺	⺙ over 虫
-39026	䲣字旁 · left side of 䲣	㔧字旁部件 around 鱼
+39026	䲣字旁 · left side of 䲣	卜加冂七 around 鱼
 39028	㕟字旁 · left side of 㕟	卜 over 𠕁
 39029	㕡字旁 · left side of 㕡	𣦵 over 谷
 39030	㕢字旁 · left side of 㕢	𣦵 over 貝
@@ -3772,25 +3772,25 @@
 39046	㒝字邊 · right side of 㒝	𦭝 over 戍
 39060	㖊字邊 · right side of 㖊	⺕ over 寸
 39068	愣字邊 · right side of 愣	罒 over 方
-39070	㘌字中 · middle of 㘌	㔧字旁部件 around 豕
-39074	㙤字邊 · right side of 㙤	㔧字旁部件 around 乎
+39070	㘌字中 · middle of 㘌	卜加冂七 around 豕
+39074	㙤字邊 · right side of 㙤	卜加冂七 around 乎
 39078	㙹字邊 · right side of 㙹	𦭝 over 夕
 39092	㜴字邊 · right side of 㜴	艹 over 罒 over 目
 39097	㠟字邊 · right side of 㠟	𥝢 over (人 over 氺)
 39099	㠨字邊 · right side of 㠨	(棥 over 罒) over 𡬠
 39109	㡪字邊 · right side of 㡪	爪 over 㡪字邊部件
-39140	㨿字邊 · right side of 㨿	㔧字旁部件 around (夂 around 几)
-39141	㩀字邊 · right side of 㩀	㔧字旁部件 around 匆
+39140	㨿字邊 · right side of 㨿	卜加冂七 around (夂 around 几)
+39141	㩀字邊 · right side of 㩀	卜加冂七 around 匆
 39143	㩃字邊 · right side of 㩃	宑 over (㇐ (horizontal) over 八) over ⺀
 39146	㩞字邊 · right side of 㩞	𤇾 over 木
-39150	㩦字邊 · right side of 㩦	隹 over 㓏字邊
+39150	㩦字邊 · right side of 㩦	隹 over 冂儿圍口
 39151	㩱字邊 · right side of 㩱	(爪 over 罒) over 𡬠
 39162	㪿字旁 · left side of 㪿	two 屮 stacked
 39165	㝲字底部件 · part of the bottom of 㝲	彐 over (⺆ over 巾)
 39167	㫻字邊 · right side of 㫻	亼 over (⺆ with 卄 inside)
 39176	㮨字邊 · right side of 㮨	(田 over 儿) over 夂
 39184	㯠字邊 · right side of 㯠	亠 over (幺 and ⺆ interlocked) over 牛
-39186	㯭字邊 · right side of 㯭	㔧字旁部件 around (母 over 方)
+39186	㯭字邊 · right side of 㯭	卜加冂七 around (母 over 方)
 39188	㯷字邊 · right side of 㯷	业 over (羊 over 八)
 39189	㯸字邊 · right side of 㯸	(彐 and ㇑ (vertical) interlocked) over ㇐ (horizontal) over 灬 over 皿
 39190	㯽字邊 · right side of 㯽	宀 over (眉 around 八)
@@ -3804,7 +3804,7 @@
 39216	㳤字邊 · right side of 㳤	卄 with (four ㇔ (dot) in a square) inside
 39221	㳿字邊 · right side of 㳿	亠 over 𠫡
 39231	㵁字邊 · right side of 㵁	艹 over 㲙字心
-39235	㵝字邊 · right side of 㵝	衣 over 㓏字邊
+39235	㵝字邊 · right side of 㵝	衣 over 冂儿圍口
 39236	㵥字邊 · right side of 㵥	宀 over 𥁑
 39237	㵼字邊 · right side of 㵼	⺆ over 舄
 39241	㶖字邊 · right side of 㶖	⺙ over 黑
@@ -3838,7 +3838,7 @@
 39491	㦝字頭部件 · part of the top of 㦝	(⺤ over ㇒ (left-falling)) over 勿
 39525	䮿字邊 · right side of 䮿	𡨄 over 足
 39530	䰪字旁 · left side of 䰪	䰪字旁部件 over 月
-39541	䲐字邊 · right side of 䲐	㔧字旁部件 around 男
+39541	䲐字邊 · right side of 䲐	卜加冂七 around 男
 39543	䲛字邊 · right side of 䲛	(𦭝 over ⺆) over 目
 39557	䶦字邊 · right side of 䶦	丰 over 貝
 39565	𠐃字邊 · right side of 𠐃	(夂 over 羽) over 心
@@ -3848,7 +3848,7 @@
 39582	𠈍字邊 · right side of 𠈍	夂 over 女
 39584	𠈓字邊 · right side of 𠈓	㇐ (horizontal) over (⺆ and 山 interlocked)
 39591	𠈩字邊 · right side of 𠈩	⺁ around 帀
-39595	疑字邊 · right side of 疑	龴 over 疋
+39595	龴下加疋 · 龴 over 疋	龴 over 疋
 39601	𠉀字邊 · right side of 𠉀	(匚 mirrored left to right) over 天
 39610	𠉻字邊 · right side of 𠉻	𠥼 around 火
 39612	𠊂字邊 · right side of 𠊂	(山 over 儿) over 夂
@@ -3886,11 +3886,11 @@
 39743	𠑞字邊 · right side of 𠑞	退 around 臾
 39748	𪜭字邊 · right side of 𪜭	囗 with (匚 mirrored left to right) inside
 39750	𨜆字旁 · left side of 𨜆	𡗜 over 亐
-39752	候字旁 · left side of 候	亻 with ㇑ (vertical) inside
+39752	亻中一豎 · 亻 with a vertical inside	亻 with ㇑ (vertical) inside
 39753	𠈦字邊 · right side of 𠈦	山 over 夂
 39754	𢸹字邊部件 · part of the right side of 𢸹	夂 over 木
 39759	懐字邊部件 · part of the right side of 懐	罒 over 衣
-39760	𡢢字邊 · right side of 𡢢	㔧字旁部件 around 吳
+39760	𡢢字邊 · right side of 𡢢	卜加冂七 around 吳
 39761	䉦字底 · bottom of 䉦	辶 around 䙴
 39773	栵字旁部件 · part of the left side of 栵	勹 over (⺆ around 儿) over 大
 39777	𠘄字邊 · right side of 𠘄	人 over (良 beside 夂)
@@ -3926,11 +3926,11 @@
 39881	𠳠字邊 · right side of 𠳠	𠀉 over 兀
 39884	𠳰字邊 · right side of 𠳰	止 over 夂
 39895	𠁵字邊 · right side of 𠁵	𠁵字邊部件 over (㇐ (horizontal) over 八)
-39900	𠶪字邊 · right side of 𠶪	㔧字旁部件 around 刀
+39900	𠶪字邊 · right side of 𠶪	卜加冂七 around 刀
 39902	𠶭字邊 · right side of 𠶭	(口 with 十 inside) over 女
 39911	𠷪字邊 · right side of 𠷪	宀 over 𠮷
 39913	𠷲字邊 · right side of 𠷲	彐 over 吋
-39921	𠸺字邊 · right side of 𠸺	辶 around 㖾字底
+39921	𠸺字邊 · right side of 𠸺	辶 around 八橫下加屮
 39929	𠹘字邊 · right side of 𠹘	卜 over 𡕥
 39933	𠺍字邊 · right side of 𠺍	⺁ around 具
 39959	𠾆字邊 · right side of 𠾆	𥝢 over 牛
@@ -3940,7 +3940,7 @@
 39973	𠿆字邊 · right side of 𠿆	(厶 over 大) over 丰 over 夂
 39974	𠿋字邊 · right side of 𠿋	𠿋字邊部件 over 亏
 39975	澷字邊 · right side of 澷	日 over (罒 over 方)
-39976	𠿖字中 · middle of 𠿖	㔧字旁部件 around 巾
+39976	𠿖字中 · middle of 𠿖	卜加冂七 around 巾
 39993	𡀘字邊 · right side of 𡀘	𤇾 over 女
 39998	𡁆字邊 · right side of 𡁆	𤇾 over 牛
 40003	𡁦字邊 · right side of 𡁦	(十 with 吅 inside) over (⺆ over 月)
@@ -3950,11 +3950,11 @@
 40012	𡂋字邊 · right side of 𡂋	𤇾 over 火
 40023	𡂭字邊 · right side of 𡂭	辶 around 庻
 40028	𡃂字邊 · right side of 𡃂	宀 over 舃
-40029	𠣊字旁部件 · part of the left side of 𠣊	㔧字旁部件 around 思
+40029	𠣊字旁部件 · part of the left side of 𠣊	卜加冂七 around 思
 40033	𡃱字邊 · right side of 𡃱	辶 around 𦊽
 40046	𡄩字邊 · right side of 𡄩	𡄩字邊部件 over 心
-40051	𡅁字邊 · right side of 𡅁	齊字頭 over 果
-40052	𡅈字邊 · right side of 𡅈	㔧字旁部件 around 手
+40051	𡅁字邊 · right side of 𡅁	齊去下部 over 果
+40052	𡅈字邊 · right side of 𡅈	卜加冂七 around 手
 40057	𡅛字邊 · right side of 𡅛	勹 over (匚 beside its mirror image) over 比 over 兔
 40059	𡅣字邊 · right side of 𡅣	竹 over 㩋字邊
 40066	𡆅字邊 · right side of 𡆅	竹 over 𡆅字邊部件
@@ -3966,12 +3966,12 @@
 40084	𪡦字邊 · right side of 𪡦	冫 beside (广 around 𪠀)
 40086	𡟰字邊 · right side of 𡟰	⺆ over 兔
 40087	𤯶字旁 · left side of 𤯶	𠁵字邊 over 扌
-40094	𪢙字邊 · right side of 𪢙	㇐ (horizontal) over 面字底部件 over 鬲
+40094	𪢙字邊 · right side of 𪢙	㇐ (horizontal) over 兩豎夾二橫 over 鬲
 40102	𡊬字邊 · right side of 𡊬	⺆ over (几 and ㇐ (horizontal) interlocked)
 40106	𡌐字邊 · right side of 𡌐	⺁ around 占
 40109	𡌝字邊 · right side of 𡌝	⺆ over 幼
 40114	𡌾字邊 · right side of 𡌾	(𦉫 with ㇔ (dot) inside) over 工
-40122	𡎪字邊 · right side of 𡎪	㔧字旁部件 around 土
+40122	𡎪字邊 · right side of 𡎪	卜加冂七 around 土
 40123	𡎹字邊 · right side of 𡎹	㝲字底部件 over 又
 40124	𡎽字邊 · right side of 𡎽	爪 over (龴 over 木)
 40126	𡏓字邊 · right side of 𡏓	㯶字邊部件 over 匕
@@ -3982,17 +3982,17 @@
 40144	𡐫字邊 · right side of 𡐫	巛 over (𠔿 over 冋)
 40145	𡐬字邊 · right side of 𡐬	士 over ⺆ over (㇓ (vertical-left-falling) over 虫)
 40146	𡐴字邊 · right side of 𡐴	㐭 over 月
-40147	𡐸字邊 · right side of 𡐸	㔧字旁部件 around 兆
+40147	𡐸字邊 · right side of 𡐸	卜加冂七 around 兆
 40152	𡑕字邊 · right side of 𡑕	(⺆ around 儿) over 林
 40159	𡑮字邊 · right side of 𡑮	𡨄 over 土
-40161	𡑾字邊 · right side of 𡑾	㔧字旁部件 around 吴
+40161	𡑾字邊 · right side of 𡑾	卜加冂七 around 吴
 40166	𠠈字旁 · left side of 𠠈	艹 over 䅮字邊
-40169	𡒾字中 · middle of 𡒾	㔧字旁部件 around 丘
+40169	𡒾字中 · middle of 𡒾	卜加冂七 around 丘
 40171	𡓅字邊 · right side of 𡓅	艹 over 陰
 40173	𡓌字邊 · right side of 𡓌	(凵 around 米) over (公 over 夂)
 40178	𡓟字邊 · right side of 𡓟	(束 beside 夂) over 正
 40179	𡓣字邊 · right side of 𡓣	(亠 over 口) over 回 over (口 over 十)
-40180	𡓰字邊部件 · part of the right side of 𡓰	㔧字旁部件 around 隹
+40180	𡓰字邊部件 · part of the right side of 𡓰	卜加冂七 around 隹
 40181	𡓹字邊 · right side of 𡓹	尸 around 𡓹字邊部件
 40182	𡓻字邊 · right side of 𡓻	(臼 with 爻 inside) over 㓁 over 夂
 40183	𡔄字邊 · right side of 𡔄	竹 over 睪
@@ -4015,7 +4015,7 @@
 40272	𡡫字邊 · right side of 𡡫	亠 over 兼
 40274	𡡷字邊 · right side of 𡡷	艹 over 土 over (八 over 夂)
 40276	𡢊字邊 · right side of 𡢊	罒 over 旲
-40279	𡢙字邊 · right side of 𡢙	㔧字旁部件 around (爪 over 寸)
+40279	𡢙字邊 · right side of 𡢙	卜加冂七 around (爪 over 寸)
 40281	𡢠字邊 · right side of 𡢠	穴 over (口 over 冋)
 40284	𡢩字邊 · right side of 𡢩	厂 around (肙 beside 夂)
 40285	𡢯字邊 · right side of 𡢯	艹 over 𠀉 over 𡉓
@@ -4028,7 +4028,7 @@
 40318	𡤰字邊 · right side of 𡤰	𤇾 over 鳥
 40323	𡤷字邊 · right side of 𡤷	竹 over (㦰 around 韭)
 40327	𪦂字邊 · right side of 𪦂	𪦂字邊部件 over 大
-40329	𠋵字邊 · right side of 𠋵	㔧字旁部件 around 文
+40329	𠋵字邊 · right side of 𠋵	卜加冂七 around 文
 40331	𪦖字邊 · right side of 𪦖	六 over 𣎾
 40332	𪦗字邊 · right side of 𪦗	(百 over ⺆) over 女
 40336	𡥢字邊 · right side of 𡥢	凵 around 不
@@ -4060,7 +4060,7 @@
 40461	𢒓字旁 · left side of 𢒓	彐 over 勿
 40464	𢒪字旁 · left side of 𢒪	(卜 over ⺆) over 豕
 40468	𡈪字心部件 · part of the inside of 𡈪	白 over (勹 over 巾)
-40475	複字邊部件 · part of the right side of 複	日 over 夂
+40475	日下加夂 · 日 over 夂	日 over 夂
 40479	𢔃字邊 · right side of 𢔃	𢔃字邊部件 over 夂
 40485	𢔨字邊 · right side of 𢔨	𦉭 over 寸
 40487	𢔹字邊 · right side of 𢔹	戓 around 山
@@ -4088,9 +4088,9 @@
 40557	𢟭字邊 · right side of 𢟭	完 around 夂
 40563	𠍌字邊 · right side of 𠍌	宀 over (two 心 stacked)
 40567	𡂅字邊部件 · part of the right side of 𡂅	(龱 with ㇔ (dot) inside) over (八 over 夂)
-40573	𢡍字邊 · right side of 𢡍	㇐ (horizontal) over 面字底部件 over 𢡍字邊部件
-40575	𢡓字邊 · right side of 𢡓	(勹 over 𠔿) over 焉字底
-40577	𢡤字邊 · right side of 𢡤	㇐ (horizontal) over 面字底部件 over 𢡤字邊部件
+40573	𢡍字邊 · right side of 𢡍	㇐ (horizontal) over 兩豎夾二橫 over 𢡍字邊部件
+40575	𢡓字邊 · right side of 𢡓	(勹 over 𠔿) over 反己圍四點
+40577	𢡤字邊 · right side of 𢡤	㇐ (horizontal) over 兩豎夾二橫 over 𢡤字邊部件
 40584	𢢟字邊 · right side of 𢢟	屮 over 𢢟字邊部件
 40597	𢣙字邊 · right side of 𢣙	𤇾 over 王
 40603	𢤪字邊 · right side of 𢤪	辶 around 䆥
@@ -4122,11 +4122,11 @@
 40705	𢐽字邊部件 · part of the right side of 𢐽	弓 around (囗 around 夂)
 40706	𢰚字邊 · right side of 𢰚	(彐 mirrored left to right) over 而
 40708	𢰪字邊 · right side of 𢰪	龹 over 口
-40712	𢰵字邊 · right side of 𢰵	㔧字旁部件 around 于
+40712	𢰵字邊 · right side of 𢰵	卜加冂七 around 于
 40731	𢲍字邊 · right side of 𢲍	勹 over (⺆ around 八) over 月
 40742	𢳒字邊 · right side of 𢳒	戊 around (大 over 女)
 40743	𢳗字邊 · right side of 𢳗	(歹 around 夂) over 木
-40745	𢳛字邊 · right side of 𢳛	㔧字旁部件 around 旦
+40745	𢳛字邊 · right side of 𢳛	卜加冂七 around 旦
 40747	𢳢字邊 · right side of 𢳢	𢳢字邊部件 over 見
 40756	𢳷字邊 · right side of 𢳷	(勹 over 𠔿) over 皿
 40761	𢴖字邊 · right side of 𢴖	(户 beside 夂) over 口
@@ -4148,7 +4148,7 @@
 40801	𢷥字邊 · right side of 𢷥	米 over (丗 over 夫)
 40803	𢷬字邊 · right side of 𢷬	(韦 over 中) over ㇐ (horizontal) over 吋
 40813	𢸈字中 · middle of 𢸈	六 over (六 around 古)
-40814	𢸉字邊 · right side of 𢸉	㔧字旁部件 around (䀠 over ㇐ (horizontal))
+40814	𢸉字邊 · right side of 𢸉	卜加冂七 around (䀠 over ㇐ (horizontal))
 40815	𢸌字邊 · right side of 𢸌	(手 beside 阝) over 帛
 40817	𢸏字邊 · right side of 𢸏	龹 over 軍
 40823	𢸨字邊 · right side of 𢸨	㯱字頭 over 䂞
@@ -4159,7 +4159,7 @@
 40840	𢹤字邊 · right side of 𢹤	走 around 芻
 40842	𡄳字邊 · right side of 𡄳	艹 over (阝 beside 產)
 40843	囃字邊部件 · part of the right side of 囃	𠅃 over 木
-40848	𢺂字邊 · right side of 𢺂	㔧字旁部件 around (辶 around 𦍒)
+40848	𢺂字邊 · right side of 𢺂	卜加冂七 around (辶 around 𦍒)
 40849	𢺃字邊 · right side of 𢺃	艹 over 𢺃字邊部件
 40850	𢺊字邊 · right side of 𢺊	艹 over 𤕨
 40853	𢺕字邊 · right side of 𢺕	㇐ (horizontal) over (止 beside 自 beside 巳) over 儿 over 夂
@@ -4184,16 +4184,16 @@
 40896	𢾾字旁 · left side of 𢾾	(十 over 田) over 方
 40900	𢿯字旁 · left side of 𢿯	艹 over 畀
 40901	𢿰字旁 · left side of 𢿰	(士 over ⺆ over ㇐ (horizontal)) over 米
-40905	𣀅字旁 · left side of 𣀅	业 over 㢼字邊
+40905	𣀅字旁 · left side of 𣀅	业 over 巾中四點
 40908	𣀸字旁 · left side of 𣀸	艹 over 繭字底
 40910	𪯒字旁 · left side of 𪯒	(亠 over 口) over ⺆ over 乇
-40911	𢠀字頭部件 · part of the top of 𢠀	六 over 㓏字邊
+40911	𢠀字頭部件 · part of the top of 𢠀	六 over 冂儿圍口
 40913	𪯜字旁 · left side of 𪯜	㐭 over 米
 40916	𢼐字旁 · left side of 𢼐	⺆ over 凡
 40918	𢙌字頭 · top of 𢙌	屮 over 王
 40919	𢼱字旁 · left side of 𢼱	⺆ around 仌
 40927	𡓛字頭部件 · part of the top of 𡓛	宀 over 𢀛
-40933	㔧字旁部件 · part of the left side of 㔧	㔧字旁部件 around 田
+40933	㔧字旁部件 · part of the left side of 㔧	卜加冂七 around 田
 40934	𢿑字旁 · left side of 𢿑	(卜 over 龱) over 禸
 40936	𢿝字旁 · left side of 𢿝	卜 over 𠔿 over (⺆ around 厶)
 40939	𢿮字旁 · left side of 𢿮	爪 over (匚 mirrored left to right) over 𢿮字旁部件
@@ -4228,7 +4228,7 @@
 41034	𪱪字邊 · right side of 𪱪	龹 over 火
 41038	𢜓字頭部件 · part of the top of 𢜓	勺 with ㇔ (dot) inside
 41046	𣐧字邊 · right side of 𣐧	⺁ around (力 and ㇒ (left-falling) interlocked)
-41053	甫字框 · frame of 甫	十 over 用
+41053	甫去點 · 甫 without its dot	十 over 用
 41054	𣑪字邊 · right side of 𣑪	⺆ over (𠘨 and 十 interlocked)
 41061	𣒘字邊 · right side of 𣒘	㇐ (horizontal) over 𣒘字邊部件
 41064	𣒯字邊 · right side of 𣒯	二 with (⺆ around 巳) inside
@@ -4242,9 +4242,9 @@
 41088	𣖅字邊 · right side of 𣖅	⺁ around 辛
 41090	𣖓字邊 · right side of 𣖓	丰 over 儿 over 夂
 41092	𣖣字邊 · right side of 𣖣	勹 around 𣖣字邊部件
-41093	𣖪字邊 · right side of 𣖪	㔧字旁部件 around 木
+41093	𣖪字邊 · right side of 𣖪	卜加冂七 around 木
 41095	𣖱字邊 · right side of 𣖱	山 over (允 over 夂)
-41097	𣖳字邊 · right side of 𣖳	㔧字旁部件 around 夂
+41097	𣖳字邊 · right side of 𣖳	卜加冂七 around 夂
 41100	𣗀字邊 · right side of 𣗀	止 over (𠂎 beside 又)
 41103	𣗠字邊 · right side of 𣗠	其 over ⺀
 41104	𣗦字邊 · right side of 𣗦	𫈛 over 方
@@ -4252,7 +4252,7 @@
 41106	𣗫字邊 · right side of 𣗫	𣗫字邊部件 over ㇐ (horizontal)
 41111	𣘔字邊 · right side of 𣘔	宀 over 旲
 41114	㨮字邊 · right side of 㨮	㨮字邊部件 over 儿
-41116	𣘭字邊 · right side of 𣘭	㔧字旁部件 around 甲
+41116	𣘭字邊 · right side of 𣘭	卜加冂七 around 甲
 41117	𣘷字邊 · right side of 𣘷	竹 over 戋
 41120	𣙆字邊 · right side of 𣙆	𠫓 over (丗 over 木)
 41121	𣙋字邊 · right side of 𣙋	山 over (𦉰 around 山)
@@ -4361,7 +4361,7 @@
 41443	𣶕字邊 · right side of 𣶕	匚 around (屮 over 王)
 41444	𣶠字邊 · right side of 𣶠	七 over 𠇍
 41447	𣶧字邊 · right side of 𣶧	凶 over (夂 with ㇒ (left-falling) inside)
-41448	𣶭字邊 · right side of 𣶭	㔧字旁部件 around 力
+41448	𣶭字邊 · right side of 𣶭	卜加冂七 around 力
 41450	𣶳字邊 · right side of 𣶳	夂 over 玉
 41454	𣶿字邊 · right side of 𣶿	(卝 with ㇑ (vertical) inside) over 干
 41457	𣷑字邊 · right side of 𣷑	(卜 over 彐) over 女
@@ -4407,7 +4407,7 @@
 41582	𣿷字邊 · right side of 𣿷	𫀴 over 土
 41583	𣿻字邊 · right side of 𣿻	艹 over 宀 over (two 小 side by side)
 41584	𣿼字邊 · right side of 𣿼	(卜 over ⺆) around 叡字旁部件
-41587	𤀃字邊 · right side of 𤀃	㔧字旁部件 around 言
+41587	𤀃字邊 · right side of 𤀃	卜加冂七 around 言
 41588	𤀆字邊 · right side of 𤀆	山 over 竝
 41594	𤀥字邊 · right side of 𤀥	竹 over 畀
 41595	𤀮字邊 · right side of 𤀮	亠 over (two 𠫡 side by side)
@@ -4417,7 +4417,7 @@
 41604	𤁆字邊 · right side of 𤁆	罒 over 哀
 41605	𤁊字邊 · right side of 𤁊	𦭝 over 𡞬字邊部件
 41606	𤁌字邊 · right side of 𤁌	𠆇字底部件 over ⺿
-41607	𤁜字邊 · right side of 𤁜	齊字頭 over 牛
+41607	𤁜字邊 · right side of 𤁜	齊去下部 over 牛
 41608	𤁟字邊 · right side of 𤁟	士 over 𢄛字邊
 41617	𤂇字邊 · right side of 𤂇	(八 over ㇐ (horizontal)) over 𤂇字邊部件
 41618	𤂈字邊 · right side of 𤂈	𡅿字邊部件 over 木
@@ -4425,7 +4425,7 @@
 41628	𤂾字邊 · right side of 𤂾	大 over 歳
 41630	𤃂字邊 · right side of 𤃂	艹 over 尋
 41633	𤃏字邊 · right side of 𤃏	(束 beside 夂) over 石
-41634	𤃒字邊 · right side of 𤃒	㔧字旁部件 around 㲊字旁部件
+41634	𤃒字邊 · right side of 𤃒	卜加冂七 around 㲊字旁部件
 41635	𤃔字邊 · right side of 𤃔	㨿字邊 over 目
 41637	𤃚字邊 · right side of 𤃚	夕 over 𡩟
 41639	𤃟字邊 · right side of 𤃟	㽫字頭 over 土
@@ -4436,7 +4436,7 @@
 41655	𤄞字邊 · right side of 𤄞	亡 over 罒 over (䏎 with 女 inside)
 41656	𤄠字邊 · right side of 𤄠	艹 over 䧬字邊
 41657	𤄢字邊 · right side of 𤄢	罒 over (辶 around 𦍒)
-41658	𤄦字邊 · right side of 𤄦	㔧字旁部件 around (口 over 思)
+41658	𤄦字邊 · right side of 𤄦	卜加冂七 around (口 over 思)
 41662	𤄸字邊 · right side of 𤄸	㯸字邊 over 火
 41665	𤅃字邊 · right side of 𤅃	竹 over 𢅖字邊
 41669	𤅒字邊 · right side of 𤅒	雨 over 叅
@@ -4446,10 +4446,10 @@
 41677	𤅨字邊 · right side of 𤅨	木 over 𤅨字邊部件
 41678	𤅪字邊 · right side of 𤅪	(爪 over 罒) over 𤅪字邊部件
 41681	𤅯字邊 · right side of 𤅯	木 over 𤅯字邊部件
-41687	𤅽字中 · middle of 𤅽	難字旁 over 土
+41687	𤅽字中 · middle of 𤅽	廿下加中夫 over 土
 41694	𪶷字邊 · right side of 𪶷	穴 over 𠫝
 41696	𪷃字邊 · right side of 𪷃	㑠字邊部件 over 見
-41699	㢚字心 · inside of 㢚	㔧字旁部件 around (母 over 力)
+41699	㢚字心 · inside of 㢚	卜加冂七 around (母 over 力)
 41700	𪷞字邊 · right side of 𪷞	艹 over 𪾹
 41704	𪷱字邊 · right side of 𪷱	𡨄 over 贝
 41708	㩷字邊 · right side of 㩷	𡨄 over 馬
@@ -4480,7 +4480,7 @@
 41811	𪹼字邊 · right side of 𪹼	日 over 恭
 41814	𪺅字邊 · right side of 𪺅	宀 over 壬 over (罒 over 心)
 41815	𪺆字邊 · right side of 𪺆	(爪 over 罒) over 郞
-41817	㩵字邊部件 · part of the right side of 㩵	㔧字旁部件 around 鬲
+41817	㩵字邊部件 · part of the right side of 㩵	卜加冂七 around 鬲
 41822	𤖄字邊 · right side of 𤖄	卜 over 冖 over 亓
 41824	𤖊字邊 · right side of 𤖊	卜 over (⺆ over 元)
 41825	𤖍字邊 · right side of 𤖍	务 over 王
@@ -4497,9 +4497,9 @@
 41888	𪺴字邊 · right side of 𪺴	𫈛 over 目
 41890	𤟜字旁 · left side of 𤟜	𤟜字旁部件 around 口
 41894	𤣉字旁 · left side of 𤣉	雨 over 口 over (⺆ around 𦍍)
-41895	䱷字旁 · left side of 䱷	㔧字旁部件 around 魚
+41895	䱷字旁 · left side of 䱷	卜加冂七 around 魚
 41899	𤜿字邊 · right side of 𤜿	㇠ (horizontal-slant-bend-hook) around 屮
-41900	夜字底部件 · part of the bottom of 夜	夂 with ㇔ (dot) inside
+41900	夂中一點 · 夂 with a dot inside	夂 with ㇔ (dot) inside
 41916	𤟺字邊 · right side of 𤟺	由 over (㇐ (horizontal) over 夂)
 41930	𢴕字邊 · right side of 𢴕	㝉 over 皿 over 丁
 41931	𤡞字邊 · right side of 𤡞	艹 over 𤡞字邊部件
@@ -4533,7 +4533,7 @@
 42014	𤩖字邊 · right side of 𤩖	士 over ⺆ over 亜
 42016	𤩞字邊 · right side of 𤩞	勹 over 囚 over 儿 over 夂
 42017	𤩡字邊 · right side of 𤩡	卜 over (𠔼 around 谷)
-42021	𤩩字邊 · right side of 𤩩	㔧字旁部件 around ㇐ (horizontal)
+42021	𤩩字邊 · right side of 𤩩	卜加冂七 around ㇐ (horizontal)
 42023	𤩷字邊 · right side of 𤩷	宀 over 㲊字旁部件
 42025	𤩻字邊 · right side of 𤩻	辶 around (广 around 年)
 42027	𤪁字邊 · right side of 𤪁	罒 over 京
@@ -4544,7 +4544,7 @@
 42039	𤪫字邊 · right side of 𤪫	𤪫字邊部件 around 目
 42040	𤪶字邊 · right side of 𤪶	䒤 over 大 over 㣺
 42043	𤪻字邊 · right side of 𤪻	𤟜字旁部件 over 叡字旁部件
-42044	䞊字邊 · right side of 䞊	㔧字旁部件 around 叡字旁部件
+42044	䞊字邊 · right side of 䞊	卜加冂七 around 叡字旁部件
 42047	𤫓字邊 · right side of 𤫓	亠 over 𡚐
 42049	𣠦字邊 · right side of 𣠦	宀 over 玨 over 貝
 42050	𤫗字邊 · right side of 𤫗	𡓰字邊部件 around 分
@@ -4560,8 +4560,8 @@
 42076	㯛字邊 · right side of 㯛	士 over (⺆ over 亞)
 42080	𤭄字旁 · left side of 𤭄	⺆ around 王
 42084	𤮔字旁 · left side of 𤮔	𡐲字頭 over 土
-42086	𤮝字旁 · left side of 𤮝	㔧字旁部件 around 角
-42087	𤮣字旁 · left side of 𤮣	㔧字旁部件 around 胃
+42086	𤮝字旁 · left side of 𤮝	卜加冂七 around 角
+42087	𤮣字旁 · left side of 𤮣	卜加冂七 around 胃
 42088	㔧字旁 · left side of 㔧	㔧字旁部件 around 皿
 42089	𤮩字旁 · left side of 𤮩	亯 over (从 over 干)
 42091	𤮷字旁 · left side of 𤮷	雨 over 𢍐字頭 over 田
@@ -4576,7 +4576,7 @@
 42149	𥇵字邊 · right side of 𥇵	尸 around 凷
 42156	𥈚字邊 · right side of 𥈚	辶 around 庂
 42157	𥈞字邊 · right side of 𥈞	(艹 over ㇐ (horizontal)) over (山 and ⺆ interlocked)
-42160	𥈴字邊 · right side of 𥈴	㔧字旁部件 around 𠀉
+42160	𥈴字邊 · right side of 𥈴	卜加冂七 around 𠀉
 42167	𥉢字邊 · right side of 𥉢	𥉢字邊部件 over 土
 42178	𥊔字邊 · right side of 𥊔	六 over (⺆ around 㕣)
 42183	𥋂字邊 · right side of 𥋂	勹 over 罒 over (八 over 夂)
@@ -4682,13 +4682,13 @@
 42669	𦈽字邊 · right side of 𦈽	爪 over ⺆ over 又
 42670	𦈾字邊 · right side of 𦈾	卜 over (⺆ around 手)
 42672	𦉅字邊 · right side of 𦉅	吅 over 亐
-42676	𦉛字邊 · right side of 𦉛	㔧字旁部件 around 𦉬
+42676	𦉛字邊 · right side of 𦉛	卜加冂七 around 𦉬
 42687	𦏍字邊 · right side of 𦏍	㢴 over 土
 42692	㨀字邊 · right side of 㨀	禾 with 彐 inside
 42702	𦑲字旁 · left side of 𦑲	罒 over (two 小 stacked)
-42704	𦒂字旁 · left side of 𦒂	㖾字底 over 日
+42704	𦒂字旁 · left side of 𦒂	八橫下加屮 over 日
 42705	𦒈字旁 · left side of 𦒈	人 over 𠀷
-42707	𠾌字邊 · right side of 𠾌	㖾字底 over 臼
+42707	𠾌字邊 · right side of 𠾌	八橫下加屮 over 臼
 42719	𦒓字邊 · right side of 𦒓	夭 over 口 over ⺆
 42749	𦖂字邊 · right side of 𦖂	㇐ (horizontal) over 𢍐字頭
 42751	𦖓字邊 · right side of 𦖓	穴 over 亐
@@ -4710,7 +4710,7 @@
 42847	𦜺字邊 · right side of 𦜺	彐 over 𡁳字邊
 42848	𢑩字旁 · left side of 𢑩	彑 over 𢃁字底部件
 42855	𦞃字邊 · right side of 𦞃	𡗜 over 㣺
-42861	𦞬字邊 · right side of 𦞬	㔧字旁部件 around 夕
+42861	𦞬字邊 · right side of 𦞬	卜加冂七 around 夕
 42868	𦟨字邊 · right side of 𦟨	(亠 over 凶) over (八 over 夂)
 42871	𦟽字邊 · right side of 𦟽	宓 over 山
 42877	𣚇字頭 · top of 𣚇	㯱字頭 over 包
@@ -4735,13 +4735,13 @@
 42958	𧉲字邊 · right side of 𧉲	⺁ around 干
 42963	𧊼字邊 · right side of 𧊼	(巾 over 儿) around ⺀
 42969	𧌡字邊 · right side of 𧌡	㇠ (horizontal-slant-bend-hook) around (㇓ (vertical-left-falling) over 虫)
-42970	𧌧字邊 · right side of 𧌧	㔧字旁部件 around 丁
+42970	𧌧字邊 · right side of 𧌧	卜加冂七 around 丁
 42973	𧍐字邊 · right side of 𧍐	亠 over 列
 42979	𧍹字邊 · right side of 𧍹	凵 around 𦣻
 42988	𧏉字邊 · right side of 𧏉	龹 over 夫
 42991	𧏥字邊 · right side of 𧏥	艹 over 𠇍
 42995	𧏭字邊 · right side of 𧏭	爪 over 㞪
-43007	𢳵字邊 · right side of 𢳵	㔧字旁部件 around 正
+43007	𢳵字邊 · right side of 𢳵	卜加冂七 around 正
 43008	𧐬字邊 · right side of 𧐬	小 over (⺆ around 会)
 43009	𧐲字邊 · right side of 𧐲	(夂 over 罒) over 巾
 43013	𧑑字邊 · right side of 𧑑	艹 over (𡗗 over 扌)
@@ -4770,7 +4770,7 @@
 43124	𧜩字邊 · right side of 𧜩	𢢺字邊部件 over ⺆ over 夕
 43127	禤字邊 · right side of 禤	罒 over 羽
 43135	𧝲字邊 · right side of 𧝲	𤟜字旁部件 around 豕
-43137	𧞌字邊 · right side of 𧞌	八 over 罒 over 焉字底
+43137	𧞌字邊 · right side of 𧞌	八 over 罒 over 反己圍四點
 43140	𧞘字邊 · right side of 𧞘	辶 around 𧞘字邊部件
 43141	𧞝字邊 · right side of 𧞝	𧞝字邊部件 around (⺆ over 巾)
 43149	𣟋字邊 · right side of 𣟋	𡨄 over 衣
@@ -4793,7 +4793,7 @@
 43279	𧩽字邊 · right side of 𧩽	髙字頭 over 子
 43287	𧪥字邊 · right side of 𧪥	⺁ around 𧌧字邊
 43298	𧫨字邊 · right side of 𧫨	广 around (屮 around 目)
-43299	𧫪字邊 · right side of 𧫪	㔧字旁部件 around (𠀉 beside 人)
+43299	𧫪字邊 · right side of 𧫪	卜加冂七 around (𠀉 beside 人)
 43300	𠪘字心部件 · part of the inside of 𠪘	彐 over 月
 43305	𧫵字邊 · right side of 𧫵	龹 over 卉
 43313	𧬚字中 · middle of 𧬚	由 over 方
@@ -4806,15 +4806,15 @@
 43349	𧮎字心 · inside of 𧮎	𡨄 over 言
 43352	𫍓字邊 · right side of 𫍓	六 over 𫍓字邊部件
 43353	𡡗字邊 · right side of 𡡗	爪 over 龴 over 𡡗字邊部件
-43359	㚀字邊部件 · part of the right side of 㚀	㔧字旁部件 around 豆
+43359	㚀字邊部件 · part of the right side of 㚀	卜加冂七 around 豆
 43360	𫍝字邊 · right side of 𫍝	a variant of 东
-43362	㜘字邊 · right side of 㜘	㔧字旁部件 around 且
+43362	㜘字邊 · right side of 㜘	卜加冂七 around 且
 43365	𧮷字邊 · right side of 𧮷	(two 屮 stacked) around ㇠ (horizontal-slant-bend-hook)
 43366	𧯐字邊 · right side of 𧯐	日 over 罒 over 万
 43367	𧯔字邊 · right side of 𧯔	自 over 𢊵字心部件
 43369	𧯖字邊 · right side of 𧯖	卜 over 𧯖字邊部件
 43372	𧰏字邊 · right side of 𧰏	白 over (⺆ around 儿) over 口
-43378	𧱊字邊 · right side of 𧱊	雋字底 with 又 inside
+43378	𧱊字邊 · right side of 𧱊	𠁢旁加折鉤 with 又 inside
 43380	䈁字底 · bottom of 䈁	亼 over (⺆ around 卄)
 43387	𧲌字邊 · right side of 𧲌	竹 over 䑖字邊
 43397	𧳱字邊 · right side of 𧳱	𧳱字邊部件 over 儿
@@ -4856,7 +4856,7 @@
 43599	𨏵字邊 · right side of 𨏵	爪 over 𡖀字底
 43601	𨐂字邊 · right side of 𨐂	爪 over 𨐂字邊部件
 43607	𤔺字旁部件 · part of the left side of 𤔺	爪 over 龴 over 𠕁
-43614	𨝞字旁 · left side of 𨝞	㔧字旁部件 around (亐 with 八 inside)
+43614	𨝞字旁 · left side of 𨝞	卜加冂七 around (亐 with 八 inside)
 43625	𨚄字旁 · left side of 𨚄	𠚤 over ㇐ (horizontal)
 43626	𨚛字旁 · left side of 𨚛	匕 over 亐
 43635	𨛞字旁 · left side of 𨛞	𠀉 over (㇑ (vertical) with 儿 inside)
@@ -4869,7 +4869,7 @@
 43667	𨞍字旁 · left side of 𨞍	吅 over 𨞍字旁部件
 43672	𨞥字旁 · left side of 𨞥	㐭 over (口 over 十)
 43674	𨞵字旁 · left side of 𨞵	戼 over 貝
-43675	𨞹字旁 · left side of 𨞹	㔧字旁部件 around 林
+43675	𨞹字旁 · left side of 𨞹	卜加冂七 around 林
 43676	𦢋字邊 · right side of 𦢋	羔 over 𡗗
 43678	𨟁字旁 · left side of 𨟁	𦭝 over 方
 43682	𨟌字中 · middle of 𨟌	彐 over (吅 over 寸)
@@ -4893,17 +4893,17 @@
 43754	𨦤字邊 · right side of 𨦤	(亠 over 土) over ㇠ (horizontal-slant-bend-hook)
 43759	𨧌字邊 · right side of 𨧌	⺁ around 令
 43764	𨧵字邊 · right side of 𨧵	(凵 around 又) over 壬
-43767	𨨍字邊 · right side of 𨨍	㔧字旁部件 around 乃
+43767	𨨍字邊 · right side of 𨨍	卜加冂七 around 乃
 43768	𨨳字邊 · right side of 𨨳	夂 over 缶
-43774	𧎍字邊 · right side of 𧎍	㔧字旁部件 around 子
-43776	𦞐字邊 · right side of 𦞐	㔧字旁部件 around 彐
+43774	𧎍字邊 · right side of 𧎍	卜加冂七 around 子
+43776	𦞐字邊 · right side of 𦞐	卜加冂七 around 彐
 43778	𨩡字邊 · right side of 𨩡	罒 over 歹
 43780	𥔒字邊 · right side of 𥔒	(⺆ over 元) around 寸
 43782	𨩻字邊 · right side of 𨩻	(凵 around 又) over (八 over 夂)
 43785	𨩾字邊 · right side of 𨩾	𨩾字邊部件 over ㇠ (horizontal-slant-bend-hook)
 43787	𨪐字邊 · right side of 𨪐	(𠂎 beside 卩) over 壺字底
 43791	𨪡字邊 · right side of 𨪡	(亠 over 凶) over 比
-43792	𨪨字邊 · right side of 𨪨	㔧字旁部件 around 牛
+43792	𨪨字邊 · right side of 𨪨	卜加冂七 around 牛
 43793	𨪪字邊 · right side of 𨪪	𫈛 over 木
 43796	𨪴字邊 · right side of 𨪴	尤 over 𣅀
 43802	𨫍字邊 · right side of 𨫍	(十 over 田) over 心
@@ -4911,16 +4911,16 @@
 43809	𨫰字邊 · right side of 𨫰	吅 over 央
 43810	𡻹字邊 · right side of 𡻹	艹 over 夆
 43811	𨫳字邊 · right side of 𨫳	艹 over (允 over 夂)
-43812	𨫴字邊 · right side of 𨫴	㔧字旁部件 around (口 over 𠀁)
-43813	𨫶字邊 · right side of 𨫶	㔧字旁部件 around 目
+43812	𨫴字邊 · right side of 𨫴	卜加冂七 around (口 over 𠀁)
+43813	𨫶字邊 · right side of 𨫶	卜加冂七 around 目
 43814	𨬀字邊 · right side of 𨬀	丅 over 𨬀字邊部件
 43815	𧑇字邊 · right side of 𧑇	𥝢 over 木
 43820	𨬧字邊 · right side of 𨬧	㐭 over 𨬧字邊部件
 43821	𨬨字邊 · right side of 𨬨	(亠 over 厶) over ⺆ over 牟
 43823	𥽦字頭部件 · part of the top of 𥽦	业 over (凵 around 𦍍)
-43824	𨬲字邊 · right side of 𨬲	㔧字旁部件 around 羊
+43824	𨬲字邊 · right side of 𨬲	卜加冂七 around 羊
 43825	𨬴字邊 · right side of 𨬴	㪫字旁部件 over 目
-43826	𨬷字邊 · right side of 𨬷	㔧字旁部件 around 𠯂
+43826	𨬷字邊 · right side of 𨬷	卜加冂七 around 𠯂
 43830	𨭂字邊 · right side of 𨭂	帀 with 𠈌 inside
 43831	𨭄字邊 · right side of 𨭄	𨭄字邊部件 over 八
 43832	𨭅字邊 · right side of 𨭅	山 over 𣕛字邊
@@ -4929,14 +4929,14 @@
 43839	𨭤字邊 · right side of 𨭤	(广 around 覀) around 舛
 43840	𨭫字邊 · right side of 𨭫	辶 around 面
 43841	𨭯字中 · middle of 𨭯	廿 over 口 over 丰
-43842	𨭴字邊 · right side of 𨭴	㔧字旁部件 around 𠰅
+43842	𨭴字邊 · right side of 𨭴	卜加冂七 around 𠰅
 43843	𨭵字邊 · right side of 𨭵	罒 over 取
 43845	𨭾字邊 · right side of 𨭾	臼 over (𠘨 around 氺)
 43846	𨮄字邊 · right side of 𨮄	宀 over 兼
-43850	𣝛字邊 · right side of 𣝛	㔧字旁部件 around 𣝛字邊部件
-43853	𨮡字邊 · right side of 𨮡	㔧字旁部件 around 𡏷字邊部件
-43854	𨮣字邊 · right side of 𨮣	㔧字旁部件 around 𨮣字邊部件
-43856	𨮦字邊 · right side of 𨮦	㔧字旁部件 around 彔
+43850	𣝛字邊 · right side of 𣝛	卜加冂七 around 𣝛字邊部件
+43853	𨮡字邊 · right side of 𨮡	卜加冂七 around 𡏷字邊部件
+43854	𨮣字邊 · right side of 𨮣	卜加冂七 around 𨮣字邊部件
+43856	𨮦字邊 · right side of 𨮦	卜加冂七 around 彔
 43857	𨮩字邊 · right side of 𨮩	⺹ around 𢄛字邊
 43873	𨯱字中 · middle of 𨯱	甘 over (⺆ around 𦍍)
 43874	𨯴字邊 · right side of 𨯴	罒 over 𧯞
@@ -4947,7 +4947,7 @@
 43903	𫒸字邊 · right side of 𫒸	吉 over 㓁
 43907	𫓃字邊 · right side of 𫓃	宀 over 具
 43909	𫓊字中 · middle of 𫓊	止 over 天
-43912	𫓗字邊 · right side of 𫓗	㔧字旁部件 around 幸
+43912	𫓗字邊 · right side of 𫓗	卜加冂七 around 幸
 43913	𫓞字邊 · right side of 𫓞	林 over 㐭
 43916	𫓱字邊 · right side of 𫓱	夭 over 介
 43927	𨲐字邊 · right side of 𨲐	夂 over 丕
@@ -4970,7 +4970,7 @@
 43968	𨺼字邊 · right side of 𨺼	夂 over (干 over 止)
 43969	𨻅字邊 · right side of 𨻅	允 over (夂 over 山)
 43973	𨻎字邊 · right side of 𨻎	山 over 六 over 夂
-43975	𨻛字邊 · right side of 𨻛	㇐ (horizontal) over 面字底部件 over 冋
+43975	𨻛字邊 · right side of 𨻛	㇐ (horizontal) over 兩豎夾二橫 over 冋
 43976	𠢄字旁部件 · part of the left side of 𠢄	中 over 土
 43977	𨻠字邊 · right side of 𨻠	目 over 冋
 43978	𨻦字邊 · right side of 𨻦	夂 over (㇐ (horizontal) over 虫)
@@ -4982,7 +4982,7 @@
 43990	𨼜字邊 · right side of 𨼜	䒘 over 生
 43991	𤏓字邊 · right side of 𤏓	𠆇字底部件 over 丂
 43996	𨼺字邊 · right side of 𨼺	米 over 𨼺字邊部件
-43997	𨼻字邊 · right side of 𨼻	齊字頭 over 女
+43997	𨼻字邊 · right side of 𨼻	齊去下部 over 女
 43999	𨽌字邊 · right side of 𨽌	(爪 over 工) over 彐 over 木
 44001	𨽘字邊 · right side of 𨽘	齊 over 女
 44007	𨽯字邊 · right side of 𨽯	two 𢊐字心 side by side
@@ -5000,12 +5000,12 @@
 44084	𩎆字邊 · right side of 𩎆	(每 beside 夂) over 糹
 44087	𩎋字邊 · right side of 𩎋	爪 over 罪 over (丅 around 又)
 44097	𥢦字邊 · right side of 𥢦	备 over 灬
-44103	𩐮字邊 · right side of 𩐮	㔧字旁部件 around 十
+44103	𩐮字邊 · right side of 𩐮	卜加冂七 around 十
 44115	𩒩字旁 · left side of 𩒩	广 around 夂
 44120	𠵤字頭 · top of 𠵤	十 over 田
 44121	𩓕字旁 · left side of 𩓕	耒 with ㇒ (left-falling) inside
 44125	𩔅字旁 · left side of 𩔅	(龱 with ㇔ (dot) inside) over 丌
-44132	𩔺字旁 · left side of 𩔺	㔧字旁部件 around (凵 around 扌)
+44132	𩔺字旁 · left side of 𩔺	卜加冂七 around (凵 around 扌)
 44134	𩔿字旁 · left side of 𩔿	匚 around 𩔿字旁部件
 44140	𩕤字旁 · left side of 𩕤	穴 over 㐭
 44141	𩕨字旁 · left side of 𩕨	止 over (three 二 side by side) over 小
@@ -5027,7 +5027,7 @@
 44283	𩤍字邊 · right side of 𩤍	勹 around (two 屮 stacked)
 44284	𩤑字邊 · right side of 𩤑	亠 over 羊
 44288	𩤬字邊 · right side of 𩤬	𠮛 over 冋
-44289	𢍐字頭 · top of 𢍐	㇐ (horizontal) over 壺字底部件
+44289	𢍐字頭 · top of 𢍐	㇐ (horizontal) over 亞去二
 44298	𩥘字邊 · right side of 𩥘	山 over 㛜字頭
 44300	𤕚字頭 · top of 𤕚	亠 over 隹
 44302	𩥨字邊 · right side of 𩥨	(㇉ (vertical-turn-bend-hook) with ㇒ (left-falling) inside) with 𠈌 inside
@@ -5070,7 +5070,7 @@
 44539	𪈣字旁 · left side of 𪈣	竹 over 𪈣字旁部件
 44547	𪁯字邊 · right side of 𪁯	⺁ around 卡
 44549	䆼字底部件 · part of the bottom of 䆼	(⺆ around 厂) over 冋
-44558	𪆔字邊 · right side of 𪆔	島字框 around 火
+44558	𪆔字邊 · right side of 𪆔	鳥去腳 around 火
 44563	𪇐字邊 · right side of 𪇐	㮶字邊 over 大
 44578	𪋷字邊 · right side of 𪋷	米 over 罒 over 舛
 44585	𩓁字旁 · left side of 𩓁	土 over 方
@@ -5096,9 +5096,9 @@
 44718	𪡘字旁 · left side of 𪡘	爻 over 口
 44720	𠢂字旁 · left side of 𠢂	土 over (two ㇑ (vertical) side by side)
 44726	𠤀字旁 · left side of 𠤀	勹 over 𡕥
-44734	䁣字邊部件 · part of the right side of 䁣	十 over 申
+44734	十下加申 · 十 over 申	十 over 申
 44741	𡥺字邊 · right side of 𡥺	㞢 over 子
-44744	𡦦字旁 · left side of 𡦦	亠 over 面字底部件 over 子
+44744	𡦦字旁 · left side of 𡦦	亠 over 兩豎夾二橫 over 子
 44758	𡫹字旁 · left side of 𡫹	宓 over 屮
 44769	𡭒字旁 · left side of 𡭒	爪 over (尸 around 𠕁) over 寸
 44779	𡰔字旁 · left side of 𡰔	亠 over 吕 over 小
@@ -5147,7 +5147,7 @@
 44950	𣆸字旁 · left side of 𣆸	彐 over 日
 44952	𢑢字底 · bottom of 𢑢	彐 over 𢃁字底部件
 44953	𡧸字底 · bottom of 𡧸	夂 over 山
-44956	𣋮字邊 · right side of 𣋮	㔧字旁部件 around 亏
+44956	𣋮字邊 · right side of 𣋮	卜加冂七 around 亏
 44962	𢿅字邊 · right side of 𢿅	(卜 over 又) over 足
 44968	𣍜字邊 · right side of 𣍜	(臼 with 爻 inside) over ⺆ over 黄
 44979	𣚯字旁 · left side of 𣚯	士 over ⺆ over 束
@@ -5185,8 +5185,8 @@
 45091	𤚶字邊 · right side of 𤚶	勿 over 牛
 45093	𤛿字邊 · right side of 𤛿	勺 over 牛
 45095	𤜕字邊 · right side of 𤜕	覀 over 相
-45098	𥃋字邊 · right side of 𥃋	㔧字旁部件 around 与
-45100	𥃓字旁 · left side of 𥃓	㔧字旁部件 around (只 over ㇐ (horizontal))
+45098	𥃋字邊 · right side of 𥃋	卜加冂七 around 与
+45100	𥃓字旁 · left side of 𥃓	卜加冂七 around (只 over ㇐ (horizontal))
 45104	𥆸字旁 · left side of 𥆸	目 over 女
 45107	𥈷字旁 · left side of 𥈷	(十 over ⺆) over 示
 45111	𪾝字邊 · right side of 𪾝	(凵 around 米) over (八 over 夂)
@@ -5216,7 +5216,7 @@
 45190	𠑻字底 · bottom of 𠑻	亠 over 儿
 45197	𦧨字旁 · left side of 𦧨	亠 over 呂
 45212	𡂷字邊 · right side of 𡂷	宀 over 𡂷字邊部件
-45215	䌨字邊 · right side of 䌨	艹 over 㡜字邊
+45215	䌨字邊 · right side of 䌨	艹 over 勿卩下加示
 45217	𣟿字邊 · right side of 𣟿	艹 over 䃯字邊
 45219	𦷻字旁 · left side of 𦷻	two (屮 over 忄) side by side
 45223	𧁡字旁 · left side of 𧁡	(艹 over ㇐ (horizontal)) over 八 over 𧁡字旁部件
@@ -5225,7 +5225,7 @@
 45227	𧃭字邊 · right side of 𧃭	卜 over 困
 45237	𧇣字部件 · part of 𧇣	two 且 side by side
 45250	𧈒字邊 · right side of 𧈒	小 over 兔
-45251	𧈓字旁 · left side of 𧈓	㔧字旁部件 around 卜
+45251	𧈓字旁 · left side of 𧈓	卜加冂七 around 卜
 45254	𧈚字旁 · left side of 𧈚	𧈚字旁部件 around 豆
 45256	𡐉字邊 · right side of 𡐉	士 over ⺆ over 虫
 45258	𧏚字旁 · left side of 𧏚	(士 over ⺆ over ㇐ (horizontal)) over 虫
@@ -5252,7 +5252,7 @@
 45330	𩏻字邊 · right side of 𩏻	殳 over 韋
 45333	𩐔字邊 · right side of 𩐔	(艹 over 曲) over (刁 beside 卩) over 韭
 45337	𩔒字邊 · right side of 𩔒	又 over 頁
-45338	𩕻字旁 · left side of 𩕻	㖾字底 over 𣄼
+45338	𩕻字旁 · left side of 𩕻	八橫下加屮 over 𣄼
 45344	𩟜字旁 · left side of 𩟜	山 over 食
 45345	𩟜字邊 · right side of 𩟜	出 over (㇐ (horizontal) over 𠫝)
 45346	𪬿字頭部件 · part of the top of 𪬿	几 and (two ㇓ (vertical-left-falling) stacked) interlocked
@@ -5283,7 +5283,7 @@
 45461	㦟字頭 · top of 㦟	㦝字頭部件 beside 里
 45472	㷺字頭 · top of 㷺	(勹 over 臼) beside 夂
 45481	㽫字頭部件 · part of the top of 㽫	乡 around 隹
-45482	㩋字邊部件 · part of the right side of 㩋	彐 and ㇑ (vertical) interlocked
+45482	彐穿一豎 · 彐 with a vertical through	彐 and ㇑ (vertical) interlocked
 45486	䁈字頭 · top of 䁈	戶 beside 夂
 45495	䆼字底 · bottom of 䆼	辶 around 䆼字底部件
 45502	䈀字底 · bottom of 䈀	(⺆ and 卄 interlocked) beside 刂
@@ -5302,7 +5302,7 @@
 45581	㦩字邊 · right side of 㦩	阝 beside 㥯
 45582	䨹字底 · bottom of 䨹	(亻 beside ㇑ (vertical)) beside (夂 over 黑)
 45589	𠅂字底 · bottom of 𠅂	(⺄ around ㇑ (vertical)) with ㇒ (left-falling) inside
-45591	革字底 · bottom of 革	中 over 十
+45591	革去上部 · 革 without its top	中 over 十
 45597	𠅨字底 · bottom of 𠅨	先 around 夂
 45630	𠖌字底 · bottom of 𠖌	䉱字底部件 beside 寸
 45631	𠖜字底 · bottom of 𠖜	㢴 around 土
@@ -5312,7 +5312,7 @@
 45636	𠘽字頭 · top of 𠘽	凵 around 小
 45642	傚字邊 · right side of 傚	交 beside 夂
 45644	𠙧字頭 · top of 𠙧	𠙧字頭部件 with 白 inside
-45651	𠤛字底 · bottom of 𠤛	壺字底部件 with ㇐ (horizontal) inside
+45651	𠤛字底 · bottom of 𠤛	亞去二 with ㇐ (horizontal) inside
 45656	𡉡字心 · inside of 𡉡	㐃字頭 beside 人
 45657	𡉢字頭 · top of 𡉢	(㇓ (vertical-left-falling) with ㇔ (dot) inside) beside 又
 45671	𡍵字頭 · top of 𡍵	阝 beside (允 over 夂)
@@ -5336,7 +5336,7 @@
 45721	𡕍字底 · bottom of 𡕍	(a variant of 干) with 吉 inside
 45722	𡕡字頭 · top of 𡕡	(匚 mirrored left to right) over 儿
 45732	㡪字邊部件 · part of the right side of 㡪	止 beside (two ㇑ (vertical) side by side) beside 巳
-45736	㢼字邊 · right side of 㢼	巾 with (four ㇔ (dot) in a square) inside
+45736	巾中四點 · 巾 with four dots inside	巾 with (four ㇔ (dot) in a square) inside
 45743	𡙞字底 · bottom of 𡙞	(a variant of 干) over ㇐ (horizontal)
 45750	𡝽字頭 · top of 𡝽	十 over 串
 45754	𠢐字頭 · top of 𠢐	牙 beside 夂
@@ -5379,7 +5379,7 @@
 45894	𡿹字底 · bottom of 𡿹	凵 and (口 over ㇑ (vertical)) interlocked
 45897	𢀂字底 · bottom of 𢀂	𠔿 over (𠘨 around 氺)
 45913	𢄕字中 · middle of 𢄕	凵 around (文 with 八 inside)
-45925	㮶字邊 · right side of 㮶	㖾字底 beside 月
+45925	㮶字邊 · right side of 㮶	八橫下加屮 beside 月
 45929	𢍴字頭 · top of 𢍴	𦣞 beside its mirror image
 45932	𢗂字頭 · top of 𢗂	(匚 mirrored left to right) over 丂
 45943	𢚓字頭 · top of 𢚓	巳 beside 夂
@@ -5436,7 +5436,7 @@
 46146	𤒿字頭 · top of 𤒿	(革 over ㇐ (horizontal)) beside 隹
 46156	㡔字頭 · top of 㡔	矛 beside 夂
 46166	𤒐字頭 · top of 𤒐	𤒐字頭部件 over ⺆
-46167	𢅸字頭 · top of 𢅸	㢛字心 beside 夂
+46167	𢅸字頭 · top of 𢅸	僉的變形 beside 夂
 46169	𤓤字頭 · top of 𤓤	two 㨿字邊 side by side
 46181	𤔠字底 · bottom of 𤔠	屮 beside 夂
 46183	𤔬字底 · bottom of 𤔬	巾 around 𪠵
@@ -5486,7 +5486,7 @@
 46404	𥱙字底 · bottom of 𥱙	而 beside 夂
 46407	𥱥字底 · bottom of 𥱥	阝 beside (夂 over 木)
 46417	𥲖字底 · bottom of 𥲖	(卜 over 𠕁) beside 夂
-46419	𥲜字底 · bottom of 𥲜	㔧字旁部件 around 皿
+46419	𥲜字底 · bottom of 𥲜	卜加冂七 around 皿
 46420	𥲝字底 · bottom of 𥲝	𢑑 beside 皮
 46423	𥲮字底 · bottom of 𥲮	亯 beside 刂
 46424	𥲳字底 · bottom of 𥲳	扌 beside 㝲字底部件
@@ -5557,7 +5557,7 @@
 46788	𦻉字底 · bottom of 𦻉	舟 beside 𠬩
 46789	𦻕字底 · bottom of 𦻕	阝 beside (勹 over 彐 over 心)
 46791	𦻚字底 · bottom of 𦻚	子 beside 耶
-46797	𦻾字中 · middle of 𦻾	㢼字邊 beside 又
+46797	𦻾字中 · middle of 𦻾	巾中四點 beside 又
 46798	𦻿字底 · bottom of 𦻿	㦝字頭部件 beside 田
 46801	𦼡字中 · middle of 𦼡	幺 beside 夂
 46807	𢶋字邊 · right side of 𢶋	𢦏 around 呈
@@ -5572,7 +5572,7 @@
 46839	𦾪字中 · middle of 𦾪	止 beside 𣅗
 46841	𦾹字底 · bottom of 𦾹	酉 beside (允 over 夂)
 46843	䜚字邊 · right side of 䜚	辶 around (罒 over 氺)
-46846	𦿊字底 · bottom of 𦿊	㔧字旁部件 around 甾
+46846	𦿊字底 · bottom of 𦿊	卜加冂七 around 甾
 46847	𦿎字底 · bottom of 𦿎	祟 beside 夂
 46850	𦿚字底 · bottom of 𦿚	罒 around (two 小 stacked)
 46855	𦿯字底 · bottom of 𦿯	益 beside (勹 around 乂)
@@ -5589,13 +5589,13 @@
 46900	𧂇字底 · bottom of 𧂇	爻 beside 尋
 46904	𧂗字底 · bottom of 𧂗	仌 beside 尋
 46909	𧂝字底 · bottom of 𧂝	目 beside 戈
-46914	𧂹字底 · bottom of 𧂹	阝 beside 㢛字心
+46914	𧂹字底 · bottom of 𧂹	阝 beside 僉的變形
 46915	𧂻字底 · bottom of 𧂻	耒 beside (罒 over 戊)
 46916	𧃁字底 · bottom of 𧃁	門 around 𧃁字底部件
 46917	𧃍字中 · middle of 𧃍	此 with 自 inside
 46920	𧃒字底 · bottom of 𧃒	糹 beside 𡝤
 46922	𧃘字底 · bottom of 𧃘	缶 beside 㜘字邊
-46926	𧃢字底 · bottom of 𧃢	㔧字旁部件 around 異
+46926	𧃢字底 · bottom of 𧃢	卜加冂七 around 異
 46937	𧄆字底 · bottom of 𧄆	禾 beside (丅 over 耳) beside 夂
 46939	𧄢字底 · bottom of 𧄢	氵 beside (彐 over ⺆ over 取 over 人)
 46950	𧅐字中 · middle of 𧅐	淳 beside 夂
@@ -5611,8 +5611,8 @@
 47013	𧏇字頭 · top of 𧏇	㦝字頭部件 beside 刂
 47019	𧓤字頭 · top of 𧓤	𢦏 around (八 over 虫)
 47021	𧕤字頭 · top of 𧕤	㦝字頭部件 beside 莫
-47044	𣫛字旁部件 · part of the left side of 𣫛	亠 over 面字底部件 over ⺆
-47045	齊字頭部件 · part of the top of 齊	卩 beside its mirror image
+47044	𣫛字旁部件 · part of the left side of 𣫛	亠 over 兩豎夾二橫 over ⺆
+47045	兩卩相對 · two 卩 facing each other	卩 beside its mirror image
 47047	𧖚字中 · middle of 𧖚	缶 over 木
 47050	𧚡字頭 · top of 𧚡	宀 around 王
 47052	𧛲字頭 · top of 𧛲	宀 around 圭
@@ -5665,7 +5665,7 @@
 47342	𠀸字底 · bottom of 𠀸	(⺆ around 夂) beside 乞
 47343	𠁈字底 · bottom of 𠁈	𠘨 around (平 over 口)
 47353	𠃻字中 · middle of 𠃻	二 with ㇐ (horizontal) inside
-47366	𠔐字頭 · top of 𠔐	二 with 面字底部件 inside
+47366	𠔐字頭 · top of 𠔐	二 with 兩豎夾二橫 inside
 47368	𠔛字頭 · top of 𠔛	凵 around 𪠵
 47369	㢘字心部件 · part of the inside of 㢘	彐 and (two ㇑ (vertical) side by side) interlocked
 47370	𠔰字中 · middle of 𠔰	(二 and 川 interlocked) over ⺆
@@ -5729,7 +5729,7 @@
 47630	𣆼字頭 · top of 𣆼	(匚 beside its mirror image) with 日 inside
 47631	𣇑字底 · bottom of 𣇑	(two ㇑ (vertical) side by side) with 丰 inside
 47641	𢾨字底 · bottom of 𢾨	厂 around (卜 over 又)
-47652	聲字頭部件 · part of the top of 聲	(匚 mirrored left to right) with ㇑ (vertical) inside
+47652	反匚夾豎 · mirrored 匚 around a vertical	(匚 mirrored left to right) with ㇑ (vertical) inside
 47657	𡡎字邊部件 · part of the right side of 𡡎	十 over (a variant of 中)
 47660	𣘬字底 · bottom of 𣘬	厂 around 木
 47666	𣞆字底 · bottom of 𣞆	three 木 side by side
@@ -5740,7 +5740,7 @@
 47701	𣶚字邊 · right side of 𣶚	侃字邊 over 水
 47716	𤉴字頭 · top of 𤉴	火 beside 夂
 47722	𤎟字底 · bottom of 𤎟	垔 beside 火
-47723	𤎬字頭 · top of 𤎬	炏 with 㖾字底 inside
+47723	𤎬字頭 · top of 𤎬	炏 with 八橫下加屮 inside
 47734	𤰒字底 · bottom of 𤰒	(口 over ㇑ (vertical)) with 丷 inside
 47737	𤱫字底 · bottom of 𤱫	𠀉 beside 人
 47743	𢛮字頭 · top of 𢛮	牛 beside 夂
@@ -5772,7 +5772,7 @@
 47851	𧈌字頭 · top of 𧈌	𢮨字邊 beside 殳
 47852	𧏝字底 · bottom of 𧏝	(two ㇑ (vertical) side by side) with 𧏝字底部件 inside
 47854	𧐘字底 · bottom of 𧐘	(⺆ with ㇑ (vertical) inside) with 䖵 inside
-47855	𧕣字底 · bottom of 𧕣	雋字底 around 䖵
+47855	𧕣字底 · bottom of 𧕣	𠁢旁加折鉤 around 䖵
 47864	𧭿字底 · bottom of 𧭿	two (刀 over 言) side by side
 47866	𦌽字底 · bottom of 𦌽	two (人 over 言) side by side
 47871	𧰳字底 · bottom of 𧰳	(匚 mirrored left to right) over (厂 around 豕)
@@ -5798,7 +5798,7 @@
 47974	𠚔字底 · bottom of 𠚔	凵 around 合
 47975	𠨌字中 · middle of 𠨌	⺆ around 条
 47976	𠨌字底 · bottom of 𠨌	two 票 side by side
-47984	𣀽字頭 · top of 𣀽	㢼字邊 beside 夂
+47984	𣀽字頭 · top of 𣀽	巾中四點 beside 夂
 47985	𣀽字底 · bottom of 𣀽	氣 around 田
 47987	𦣔字底 · bottom of 𦣔	腂 beside 凡
 47989	𩰨字底 · bottom of 𩰨	尸 around 𩰨字底部件
@@ -5811,7 +5811,7 @@
 48038	䢩字心 · inside of 䢩	吾 beside 夂
 48049	𠕘字心 · inside of 𠕘	𡭔 over 小
 48050	𠙘字心 · inside of 𠙘	小 over 𠙘字心部件
-48059	𠢅字框 · frame of 𠢅	㔧字旁部件 around (a variant of 夕)
+48059	𠢅字框 · frame of 𠢅	卜加冂七 around (a variant of 夕)
 48062	𠣲字心 · inside of 𠣲	艹 over 𠙽
 48071	𠥑字心 · inside of 𠥑	(亻 beside ㇑ (vertical)) beside 条
 48083	𠩯字心 · inside of 𠩯	厶 over (甲 with ㇔ (dot) inside)
@@ -5822,7 +5822,7 @@
 48095	𠪯字框 · frame of 𠪯	厂 around 罒
 48096	𠪱字心 · inside of 𠪱	㇟ (vertical-bend-hook) and (two ㇔ (dot) side by side) interlocked
 48099	𠪹字框 · frame of 𠪹	厂 around 𠪹字框部件
-48108	流字邊部件 · part of the right side of 流	亠 over 厶
+48108	亠加厶 · lid over 厶	亠 over 厶
 48110	𡇦字心 · inside of 𡇦	丰 over 女
 48111	𡇫字心 · inside of 𡇫	夂 over 灬
 48115	𡈘字心 · inside of 𡈘	(八 over ㇐ (horizontal)) over (儿 with ㇑ (vertical) inside) over 兀 over ⺆
@@ -5831,7 +5831,7 @@
 48126	㝙字頭 · top of 㝙	宀 over 王
 48130	𡬋字底 · bottom of 𡬋	爿 beside (勹 over 罒 over ⺆ over 𠮷)
 48141	𡲋字心 · inside of 𡲋	龴 over 又
-48145	酸字邊部件 · part of the right side of 酸	八 over 夂
+48145	夋去厶 · 夋 without its top	八 over 夂
 48148	𡱕字心 · inside of 𡱕	七 with (four ㇐ (horizontal) in a square) inside
 48166	𡲦字心 · inside of 𡲦	(十 over 中) over 心
 48175	𡳉字心 · inside of 𡳉	炎 over 夂
@@ -5842,7 +5842,7 @@
 48200	𢉈字心 · inside of 𢉈	士 over 𠙼
 48201	𢉊字心 · inside of 𢉊	辶 around 立
 48203	𢉔字心 · inside of 𢉔	亻 beside (龴 over 𡭕)
-48206	𢉫字心 · inside of 𢉫	快字邊部件 over 束
+48206	𢉫字心 · inside of 𢉫	夬去人 over 束
 48207	𢉹字心 · inside of 𢉹	宀 over (龴 over 木)
 48215	𢊋字心 · inside of 𢊋	㒏字邊部件 over 夂
 48220	𢊝字心 · inside of 𢊝	屮 beside 炎
@@ -5875,10 +5875,10 @@
 48307	𤷸字心 · inside of 𤷸	瓜 beside 阝
 48310	𤸕字心 · inside of 𤸕	辶 around (千 over 止)
 48317	𤹒字心 · inside of 𤹒	䉱字底部件 beside 去
-48325	𤹱字心 · inside of 𤹱	镸 beside 假字邊部件
+48325	𤹱字心 · inside of 𤹱	镸 beside 反匚下加又
 48327	𤹹字心 · inside of 𤹹	勹 over 罒 over 支
 48331	𤺝字心 · inside of 𤺝	虎 around 𠀉
-48338	𤺿字心 · inside of 𤺿	㔧字旁部件 around (毌 over 力)
+48338	𤺿字心 · inside of 𤺿	卜加冂七 around (毌 over 力)
 48347	𪽹字心 · inside of 𪽹	丬 beside 隅
 48353	𧆧字心 · inside of 𧆧	𠀉 beside 儿
 48356	𧇏字心 · inside of 𧇏	𡿧 over 𠙽
@@ -5889,7 +5889,7 @@
 48371	𧞗字心 · inside of 𧞗	(吅 over 亞) beside 斤
 48374	𧢙字心 · inside of 𧢙	⺻ over 灬 over 皿
 48375	𧢠字心 · inside of 𧢠	崔 beside 夂
-48378	為字框部件 · part of the frame of 為	㇓ (vertical-left-falling) with ㇔ (dot) inside
+48378	撇裡一點 · falling stroke with a dot inside	㇓ (vertical-left-falling) with ㇔ (dot) inside
 48393	𧽔字心 · inside of 𧽔	宀 over (石 beside 又)
 48398	𧽰字心 · inside of 𧽰	日 over 罒 over 丂
 48405	㡢字邊 · right side of 㡢	冃 over 罒 over 万
@@ -6000,7 +6000,7 @@
 48817	𡎓字部件 · part of 𡎓	土 over 𡭔
 48818	𡔘字框 · frame of 𡔘	three 𡔘字框部件 in a triangle
 48821	𢑰字部件 · part of 𢑰	𢑰字部件 beside 彐
-48830	𡙝字框 · frame of 𡙝	勹 over 聲字頭部件 over (尸 with ㇑ (vertical) inside)
+48830	𡙝字框 · frame of 𡙝	勹 over 反匚夾豎 over (尸 with ㇑ (vertical) inside)
 48831	𡙷字框 · frame of 𡙷	(two 罒 stacked) and 厂 interlocked
 48834	𢞢字框 · frame of 𢞢	广 around (⺺ over 八)
 48835	𢧠字框 · frame of 𢧠	戈 around 旧
@@ -6036,7 +6036,7 @@
 48957	𨏜字底 · bottom of 𨏜	(厂 around 工) around 車
 48958	𨐄字框 · frame of 𨐄	two (車 over 田) side by side
 48959	𨐄字心 · inside of 𨐄	爪 over 龴 over (⺆ around 厶) over 冈
-48971	𢋿字心部件 · part of the inside of 𢋿	齊字頭 over (two ㇑ (vertical) side by side)
+48971	𢋿字心部件 · part of the inside of 𢋿	齊去下部 over (two ㇑ (vertical) side by side)
 48973	𩺸字底 · bottom of 𩺸	厂 around 魚
 48975	𪊁字底 · bottom of 𪊁	厂 around 鹵
 48976	𪎍字框 · frame of 𪎍	王 over 夂
@@ -6074,7 +6074,7 @@
 49578	𠏄字邊部件 · part of the right side of 𠏄	耳 around 口
 49584	𠏒字邊部件 · part of the right side of 𠏒	川 and ⺆ interlocked
 49598	𠐄字邊部件 · part of the right side of 𠐄	叵 beside 又
-49608	壞字邊部件 · part of the right side of 壞	罒 over 氺
+49608	罒下加氺 · 罒 over 氺	罒 over 氺
 49611	𠐫字邊部件 · part of the right side of 𠐫	工 beside 寸
 49626	𠑛字邊部件 · part of the right side of 𠑛	止 beside 夂
 49627	𠏾字邊 · right side of 𠏾	臾 over 艮
@@ -6083,7 +6083,7 @@
 49683	𠟱字旁部件 · part of the left side of 𠟱	(彐 and ㇑ (vertical) interlocked) over 木
 49684	𠟵字旁部件 · part of the left side of 𠟵	⺆ and 王 interlocked
 49685	𠟷字旁部件 · part of the left side of 𠟷	(彐 and ㇑ (vertical) interlocked) over 氺
-49706	長字頭部件 · part of the top of 長	彐 mirrored left to right
+49706	反彐 · 彐 mirrored left to right	彐 mirrored left to right
 49709	𠱏字邊部件 · part of the right side of 𠱏	㇠ (horizontal-slant-bend-hook) and 二 interlocked
 49710	𠃨字心 · inside of 𠃨	two 屮 stacked
 49733	𠸼字邊部件 · part of the right side of 𠸼	万 beside 十
@@ -6095,7 +6095,7 @@
 49893	㯶字邊部件 · part of the right side of 㯶	凶 with (four ㇔ (dot) in a square) inside
 49918	𡒅字邊部件 · part of the right side of 𡒅	丰 over 回
 49939	𡓹字邊部件 · part of the right side of 𡓹	(士 over 罒) over 辛
-49954	齊字頭部件 · part of the top of 齊	(卩 beside its mirror image) with 丫 inside
+49954	兩卩夾丫 · two 卩 around 丫	(卩 beside its mirror image) with 丫 inside
 49983	𡟉字邊部件 · part of the right side of 𡟉	𡆪 with ㇔ (dot) inside
 49994	𡠡字邊部件 · part of the right side of 𡠡	(⺆ around 三) beside 刂
 49996	𡠴字邊部件 · part of the right side of 𡠴	(囗 around 夂) with ㇔ (dot) inside
@@ -6149,13 +6149,13 @@
 50623	𣖣字邊部件 · part of the right side of 𣖣	(two 屮 stacked) and ㇐ (horizontal) interlocked
 50629	𣗀字邊部件 · part of the right side of 𣗀	𠂎 beside 又
 50633	𣗫字邊部件 · part of the right side of 𣗫	丂 with (four ㇔ (dot) in a square) inside
-50655	𡄡字邊部件 · part of the right side of 𡄡	面字底部件 around 小
+50655	𡄡字邊部件 · part of the right side of 𡄡	兩豎夾二橫 around 小
 50659	𣙾字邊部件 · part of the right side of 𣙾	(⺆ around 米) with ㇔ (dot) inside
 50665	𣚠字邊部件 · part of the right side of 𣚠	巾 with 八 inside
 50670	𣛄字邊部件 · part of the right side of 𣛄	𠘨 around (㇐ (horizontal) over 虫)
 50671	𣛉字邊部件 · part of the right side of 𣛉	⺆ around (儿 over 丅)
 50707	𣞬字邊部件 · part of the right side of 𣞬	辶 around 丙
-50778	曹字頭 · top of 曹	艹 over 曲
+50778	艹下加曲 · 艹 over 曲	艹 over 曲
 50783	𪴢字邊部件 · part of the right side of 𪴢	戊 around 𡵩
 50825	𠃬字心 · inside of 𠃬	匚 repeated
 50830	𣫚字旁部件 · part of the left side of 𣫚	扌 over 豕
@@ -6192,7 +6192,7 @@
 51163	𤓀字邊部件 · part of the right side of 𤓀	⺆ around 井
 51164	𤓄字邊部件 · part of the right side of 𤓄	⺆ around 𢋺字心
 51175	䓻字底部件 · part of the bottom of 䓻	⺆ over 元
-51179	惰字邊 · right side of 惰	左 over 月
+51179	左下加月 · 左 over 月	左 over 月
 51184	𣌸字底 · bottom of 𣌸	艮 beside 卩
 51189	夔字底部件 · part of the bottom of 夔	(止 beside 巳) with 自 inside
 51198	𤖚字邊部件 · part of the right side of 𤖚	two 夂 stacked
@@ -6222,7 +6222,7 @@
 51541	𥕈字邊部件 · part of the right side of 𥕈	⺁ around 歹
 51544	𥕑字邊部件 · part of the right side of 𥕑	卜 over (七 around 且)
 51547	𤋺字邊 · right side of 𤋺	卜 over 貝
-51550	𤰍字旁部件 · part of the left side of 𤰍	㇐ (horizontal) over 㢼字邊
+51550	𤰍字旁部件 · part of the left side of 𤰍	㇐ (horizontal) over 巾中四點
 51552	𢕶字邊部件 · part of the right side of 𢕶	⺆ over (㇐ (horizontal) over 夂)
 51570	𥗰字邊部件 · part of the right side of 𥗰	臼 with 𠕀 inside
 51573	𥗸字邊部件 · part of the right side of 𥗸	臼 with (冈 with ㇔ (dot) inside) inside
@@ -6272,7 +6272,7 @@
 52180	𧜑字邊部件 · part of the right side of 𧜑	𠁱字頭 over 巾
 52203	𧞘字邊部件 · part of the right side of 𧞘	尸 around 𧞘字邊部件
 52204	𧞝字邊部件 · part of the right side of 𧞝	厂 around (two 廿 side by side)
-52205	㑴字邊部件 · part of the right side of 㑴	⺆ over 巾
+52205	冂下加巾 · a bracket over 巾	⺆ over 巾
 52248	㗻字邊部件 · part of the right side of 㗻	⺆ around 厂
 52270	㩸字邊部件 · part of the right side of 㩸	夕 over ㇐ (horizontal)
 52303	𧫨字邊部件 · part of the right side of 𧫨	屮 around 目
@@ -6312,7 +6312,7 @@
 52868	𫕕字邊部件 · part of the right side of 𫕕	⺆ around (儿 over 口)
 52908	𤎏字邊部件 · part of the right side of 𤎏	㇑ (vertical) with 从 inside
 52923	𩍳字邊部件 · part of the right side of 𩍳	尸 around (此 over 夂)
-52965	𩔿字旁部件 · part of the left side of 𩔿	𠀐 over 兼字底部件
+52965	𩔿字旁部件 · part of the left side of 𩔿	𠀐 over 兩豎夾八
 52972	𩕨字旁部件 · part of the left side of 𩕨	three 二 side by side
 52976	𩕴字旁部件 · part of the left side of 𩕴	㇑ (vertical) with (four ㇐ (horizontal) in a square) inside
 52982	𡊘字邊 · right side of 𡊘	厂 around 大
@@ -6326,7 +6326,7 @@
 53239	乕字心 · inside of 乕	(二 and ㇑ (vertical) interlocked) over 巾
 53276	𧃯字頭部件 · part of the top of 𧃯	阝 beside 𤯿字邊
 53288	𪒧字邊部件 · part of the right side of 𪒧	勹 over (厂 around 儿)
-53302	𦁭字邊 · right side of 𦁭	㔧字旁部件 around 又
+53302	𦁭字邊 · right side of 𦁭	卜加冂七 around 又
 53336	𠄛字邊部件 · part of the right side of 𠄛	宀 around (two ㇓ (vertical-left-falling) stacked)
 53343	𠕯字旁部件 · part of the left side of 𠕯	巾 with 艹 inside
 53350	𠟳字邊部件 · part of the right side of 𠟳	刀 over 干
@@ -6388,7 +6388,7 @@
 54210	𥂶字中部件 · part of the middle of 𥂶	⺆ around 凵
 54216	𥃊字頭部件 · part of the top of 𥃊	幺 over 㚔
 54219	𥃏字頭部件 · part of the top of 𥃏	𪢺 over 𦍍
-54230	𥅀字底部件 · part of the bottom of 𥅀	(two ㇑ (vertical) side by side) with 水字心 inside
+54230	𥅀字底部件 · part of the bottom of 𥅀	(two ㇑ (vertical) side by side) with 水去中豎 inside
 54233	𥋩字頭部件 · part of the top of 𥋩	㝉 over 谷
 54243	𠖣字底部件 · part of the bottom of 𠖣	(two ㇓ (vertical-left-falling) stacked) and ⺀ interlocked
 54245	𥨄字底部件 · part of the bottom of 𥨄	工 over 月
@@ -6396,7 +6396,7 @@
 54255	𥦻字底部件 · part of the bottom of 𥦻	𠘨 around 巾
 54261	𥨲字底部件 · part of the bottom of 𥨲	罒 over (勹 around 女)
 54265	𥩒字底部件 · part of the bottom of 𥩒	𥩒字底部件 over ⺆ over 炎
-54285	𠊤字邊 · right side of 𠊤	㔧字旁部件 around 人
+54285	𠊤字邊 · right side of 𠊤	卜加冂七 around 人
 54308	𥴂字底部件 · part of the bottom of 𥴂	廿 and ㇑ (vertical) interlocked
 54327	𥵯字底部件 · part of the bottom of 𥵯	䑖字邊部件 over 疋
 54343	𥷠字底部件 · part of the bottom of 𥷠	囗 around 𥷠字底部件
@@ -6454,9 +6454,9 @@
 55082	𪗄字頭部件 · part of the top of 𪗄	夕 beside 𠂎
 55093	𩰨字底部件 · part of the bottom of 𩰨	𩰨字底部件 beside 寸
 55100	㢴字心部件 · part of the inside of 㢴	(two ㇓ (vertical-left-falling) stacked) and ㇔ (dot) interlocked
-55103	面字底部件 · part of the bottom of 面	(two ㇑ (vertical) side by side) with 二 inside
+55103	兩豎夾二橫 · two horizontals between verticals	(two ㇑ (vertical) side by side) with 二 inside
 55142	𠙘字心部件 · part of the inside of 𠙘	⺆ and (二 and 川 interlocked) interlocked
-55163	鬼字框 · frame of 鬼	甲 with ㇔ (dot) inside
+55163	甲加一點 · 甲 with a dot	甲 with ㇔ (dot) inside
 55164	𠩳字心部件 · part of the inside of 𠩳	⺆ around (㇐ (horizontal) over 巳)
 55179	𠪹字框部件 · part of the frame of 𠪹	艹 over (丰 over 貝)
 55193	𡫺字框部件 · part of the frame of 𡫺	爿 beside (𦭝 over ⺆)
@@ -6480,9 +6480,9 @@
 55486	𨗤字心部件 · part of the inside of 𨗤	二 with 卅 inside
 55496	𨘄字心部件 · part of the inside of 𨘄	艹 over 㢘字心部件
 55507	𨘹字心部件 · part of the inside of 𨘹	月 beside (屮 beside 又)
-55512	芻字部件 · part of 芻	勹 around 屮
+55512	勹圍屮 · 勹 around 屮	勹 around 屮
 55517	𦱴字中 · middle of 𦱴	㇐ (horizontal) over 屮
-55526	㡜字邊部件 · part of the right side of 㡜	勿 beside 卩
+55526	勿旁加卩 · 勿 beside 卩	勿 beside 卩
 55528	𨶾字心部件 · part of the inside of 𨶾	(囗 around 夂) over 土
 55530	𦌡字底部件 · part of the bottom of 𦌡	a variant of 黽
 55550	𩙎字心部件 · part of the inside of 𩙎	田 over 龶
@@ -6540,7 +6540,7 @@
 56779	𨐂字邊部件 · part of the right side of 𨐂	(臼 with 白 inside) over (八 over 夂)
 56816	𨦤字邊部件 · part of the right side of 𨦤	亠 over 土
 56825	𨬀字邊部件 · part of the right side of 𨬀	土 over 匆
-56871	非字部件 · part of 非	㇑ (vertical) beside 三
+56871	非的左半 · left half of 非, not	㇑ (vertical) beside 三
 56893	𩍳字邊部件 · part of the right side of 𩍳	此 over 夂
 56920	𡟘字中 · middle of 𡟘	厶 over 夫
 56975	𪈣字旁部件 · part of the left side of 𪈣	𠅃 over 干
@@ -6556,7 +6556,7 @@
 57241	𥨲字底部件 · part of the bottom of 𥨲	勹 around 女
 57245	𥩒字底部件 · part of the bottom of 𥩒	艹 over 丳字部件
 57273	𥷠字底部件 · part of the bottom of 𥷠	two 䖇字底部件 stacked
-57347	尋字頭部件 · part of the top of 尋	工 beside 口
+57347	工旁加口 · 工 beside 口	工 beside 口
 57353	𧃁字底部件 · part of the bottom of 𧃁	(十 over 中) over 八
 57356	𡝤字頭 · top of 𡝤	串 with ㇐ (horizontal) inside
 57368	𢋰字心部件 · part of the inside of 𢋰	㇐ (horizontal) and (㇑ (vertical) repeated) interlocked
@@ -6568,7 +6568,7 @@
 57485	𩰨字底部件 · part of the bottom of 𩰨	口 over (𠚍 over 匕)
 57504	𠔰字中部件 · part of the middle of 𠔰	二 and 川 interlocked
 57511	𠩳字心部件 · part of the inside of 𠩳	㇐ (horizontal) over 巳
-57516	㝱字底部件 · part of the bottom of 㝱	𦭝 over ⺆
+57516	𦭝下加冂 · 𦭝 over a bracket	𦭝 over ⺆
 57588	𧽫字心部件 · part of the inside of 𧽫	戈 around 口
 57642	𠭳字底部件 · part of the bottom of 𠭳	屮 over (two ㇓ (vertical-left-falling) stacked)
 57643	𠭳字底部件 · part of the bottom of 𠭳	又 over 二
@@ -6583,8 +6583,8 @@
 57793	𦅳字邊部件 · part of the right side of 𦅳	⺀ and (two ㇓ (vertical-left-falling) stacked) interlocked
 57821	𪬸字邊部件 · part of the right side of 𪬸	𪬸字邊部件 with 八 inside
 57830	𤅁字邊部件 · part of the right side of 𤅁	臼 with 白 inside
-57929	無字頭部件 · part of the top of 無	㇑ (vertical) repeated
-57988	肅字部件 · part of 肅	片 beside its mirror image
+57929	四豎 · four vertical strokes	㇑ (vertical) repeated
+57988	兩片相對 · two 片 facing each other	片 beside its mirror image
 58031	𪬸字邊部件 · part of the right side of 𪬸	(㇐ (horizontal) over 彐) and (two ㇑ (vertical) side by side) interlocked
 58084	𪬸字邊部件 · part of the right side of 𪬸	㇐ (horizontal) over 彐
 59001	㾅字心部件 · part of the inside of 㾅	(㇓ (vertical-left-falling) over ㇉ (vertical-turn-bend-hook)) and ㇑ (vertical) interlocked
@@ -6641,44 +6641,44 @@
 59148	䁣字邊 · right side of 䁣	䁣字邊部件 over 寸
 59150	𪡚字邊 · right side of 𪡚	㝳字心 over 生
 59152	𪏾字邊 · right side of 𪏾	(㇉ (vertical-turn-bend-hook) and ㇑ (vertical) interlocked) over 女
-59156	𢶑字邊 · right side of 𢶑	島字框 around 衣
+59156	𢶑字邊 · right side of 𢶑	鳥去腳 around 衣
 59158	𩐈字頭 · top of 𩐈	𠂔 beside 夂
 59160	𨹢字邊 · right side of 𨹢	㇐ (horizontal) over 㝳字心 over 工
 59161	𨬥字邊 · right side of 𨬥	㝳字心 over ⺆ over 見
-59163	𨖂字心 · inside of 𨖂	島字框 around 口
-59164	𨕙字心 · inside of 𨕙	島字框 around 力
+59163	𨖂字心 · inside of 𨖂	鳥去腳 around 口
+59164	𨕙字心 · inside of 𨕙	鳥去腳 around 力
 59165	𨁳字邊 · right side of 𨁳	𠴁字邊部件 around 方
 59167	𤫐字邊 · right side of 𤫐	辶 around 䴉字旁
 59168	𡁴字邊 · right side of 𡁴	囗 around 䁣字邊
 59171	𧇳字旁 · left side of 𧇳	㝳字心 over (⺆ over 元)
 59172	𦹗字底 · bottom of 𦹗	𦹗字底部件 beside 頁
-59175	𦋱字底 · bottom of 𦋱	馬字框 around 中
+59175	𦋱字底 · bottom of 𦋱	馬去四點 around 中
 59177	𦀱字旁 · left side of 𦀱	(彐 and ㇑ (vertical) interlocked) over 𦀱字旁部件
 59178	𥶸字底 · bottom of 𥶸	䁣字邊 beside 瓦
-59179	𥧈字底 · bottom of 𥧈	島字框 around 八
+59179	𥧈字底 · bottom of 𥧈	鳥去腳 around 八
 59185	𤱑字心 · inside of 𤱑	田 beside (𠂈 over 八)
 59192	𤇟字框 · frame of 𤇟	𤇟字框部件 with 人 inside
-59193	𤀴字邊 · right side of 𤀴	島字框 around 豕
-59198	𣚝字邊 · right side of 𣚝	馬字框 around 衣
+59193	𤀴字邊 · right side of 𤀴	鳥去腳 around 豕
+59198	𣚝字邊 · right side of 𣚝	馬去四點 around 衣
 59201	𣍫字邊 · right side of 𣍫	七 over 𣍫字邊部件
-59204	𢴶字邊 · right side of 𢴶	衣 with 馬字框 inside
+59204	𢴶字邊 · right side of 𢴶	衣 with 馬去四點 inside
 59206	𢭐字邊 · right side of 𢭐	㝳字心 over ⺆ over 力
 59207	𢏻字旁 · left side of 𢏻	勹 over 𢏻字旁部件
 59210	𠆭字底部件 · part of the bottom of 𠆭	a variant of ㇣ (circle)
 59211	𠇬字頭 · top of 𠇬	二 with 㝳字心 inside
-59212	𡷊字框 · frame of 𡷊	鸡字邊部件 with ㇐ (horizontal) inside
+59212	𡷊字框 · frame of 𡷊	簡體鳥去底橫 with ㇐ (horizontal) inside
 59216	𡭏字底 · bottom of 𡭏	舌 beside 寸
 59228	𠴁字邊 · right side of 𠴁	𠴁字邊部件 around 口
 59231	𠪳字心 · inside of 𠪳	(a variant of ㇣ (circle)) with 臼 inside
 59232	𠦖字底 · bottom of 𠦖	厂 around 十
 59234	𠙥字頭 · top of 𠙥	𠌩字邊部件 around 艹
-59235	𠌩字邊部件 · part of the right side of 𠌩	冫 beside 馬字框
-59236	𠗦字邊 · right side of 𠗦	馬字框 around 卄
+59235	𠌩字邊部件 · part of the right side of 𠌩	冫 beside 馬去四點
+59236	𠗦字邊 · right side of 𠗦	馬去四點 around 卄
 59239	𠌏字邊 · right side of 𠌏	㝳字心 over ㇐ (horizontal) over 舛
 59243	𠂶字心 · inside of 𠂶	㇐ (horizontal) beside ㇓ (vertical-left-falling)
 59246	䪡字頭 · top of 䪡	𠂔 beside 次
 59247	䪠字頭 · top of 䪠	𠂔 beside 欠
-59248	䦄字邊 · right side of 䦄	䁣字邊部件 over 㐮字底部件
+59248	䦄字邊 · right side of 䦄	䁣字邊部件 over 匚圍反冫
 59254	㐠字頭 · top of 㐠	(爪 over 子) beside ㇟ (vertical-bend-hook)
 59257	㑠字邊 · right side of 㑠	㑠字邊部件 over 土
 59263	㓒字頭 · top of 㓒	冫 beside 七
@@ -6695,12 +6695,12 @@
 59300	㭚字邊 · right side of 㭚	匚 over 𠂉
 59304	㯶字邊 · right side of 㯶	㯶字邊部件 over 儿 over 夂
 59308	㰓字邊 · right side of 㰓	㰓字邊部件 over 貝
-59312	旋字邊 · right side of 旋	𠂉 over 疋
+59312	旋去方 · 旋 without its 方	𠂉 over 疋
 59315	㴴字邊 · right side of 㴴	two (㇗ (vertical-turn) around 火) stacked
-59316	㶛字邊 · right side of 㶛	𠂉 over 㐦字頭部件
+59316	㶛字邊 · right side of 㶛	𠂉 over 臼与下加八橫
 59317	㷗字頭 · top of 㷗	㇑ (vertical) beside 㠯 beside 巳
 59318	㷥字邊 · right side of 㷥	㇖ (horizontal-hook) over 𣱲
-59328	㿊字框 · frame of 㿊	疒 around 㔆字旁部件
+59328	㿊字框 · frame of 㿊	疒 around 並排兩組㐄儿
 59331	䀋字頭 · top of 䀋	土 beside (𠂉 over 鹵)
 59334	䂋字旁 · left side of 䂋	古 over 㐄
 59343	㲱字心部件 · part of the inside of 㲱	(three ㇟ (vertical-bend-hook) side by side) with (four ㇐ (horizontal) in a square) inside
@@ -6721,7 +6721,7 @@
 59415	𠅺字中 · middle of 𠅺	㇗ (vertical-turn) around 𠅺字中部件
 59418	𠇪字邊 · right side of 𠇪	𠂉 over 扌
 59423	𠈥字邊 · right side of 𠈥	(⺆ around ㇕ (horizontal-turn)) over ⺆
-59424	𠈧字邊 · right side of 𠈧	雋字底 over 又
+59424	𠈧字邊 · right side of 𠈧	𠁢旁加折鉤 over 又
 59425	𠈯字邊 · right side of 𠈯	干 over 𠬞
 59426	𠈼字邊 · right side of 𠈼	(八 over ㇐ (horizontal)) over 𠬞
 59427	𠉝字邊部件 · part of the right side of 𠉝	卜 over ㇎ (horizontal-turn-turn-turn)
@@ -6729,8 +6729,8 @@
 59432	𠋓字底 · bottom of 𠋓	𡰣 and 凵 interlocked
 59436	𠍑字邊 · right side of 𠍑	艹 over 𠨍 over 夂
 59439	𠎕字邊 · right side of 𠎕	夂 over 艹 over 㐄
-59440	𠎗字邊 · right side of 𠎗	齊字頭 over 𠎗字邊部件
-59441	𠎱字邊 · right side of 𠎱	㔆字旁部件 over 心
+59440	𠎗字邊 · right side of 𠎗	齊去下部 over 𠎗字邊部件
+59441	𠎱字邊 · right side of 𠎱	並排兩組㐄儿 over 心
 59445	𠏢字中 · middle of 𠏢	爪 over 龴 over 𠏢字中部件
 59452	歸字旁 · left side of 歸	𠂤 over 止
 59455	𠑥字邊 · right side of 𠑥	竹 over (士 over ㇆ (horizontal-turn-hook) over 工 over ㇐ (horizontal) over 吋)
@@ -6750,10 +6750,10 @@
 59480	𠝉字旁 · left side of 𠝉	𠝉字旁部件 around ㇒ (left-falling)
 59481	𠞵字旁 · left side of 𠞵	罒 over 伐
 59484	𠟼字旁 · left side of 𠟼	衣 with (亠 over 罒 over 𠫔) inside
-59487	𠠭字底 · bottom of 𠠭	亻 beside 㔆字旁
+59487	𠠭字底 · bottom of 𠠭	亻 beside 並排㐄儿下日
 59489	𠡌字框 · frame of 𠡌	亠 over 𠃔
 59497	𠤶字心 · inside of 𠤶	(扌 with ㇔ (dot) inside) beside ㇉ (vertical-turn-bend-hook)
-59500	𠥛字心 · inside of 𠥛	八 over 快字邊部件 over 口 over (㐄 over 八)
+59500	𠥛字心 · inside of 𠥛	八 over 夬去人 over 口 over (㐄 over 八)
 59502	𠦥字頭 · top of 𠦥	冫 beside 𠂤
 59505	𠧅字旁 · left side of 𠧅	(⺆ around ㇕ (horizontal-turn)) over 冋
 59509	𠧟字心 · inside of 𠧟	卜 over 龱
@@ -6772,7 +6772,7 @@
 59540	𠯺字頭 · top of 𠯺	冫 beside 匕
 59541	𠰇字底 · bottom of 𠰇	⺆ and (己 mirrored left to right) interlocked
 59545	𠲑字邊 · right side of 𠲑	口 over ㇎ (horizontal-turn-turn-turn)
-59548	曼字底 · bottom of 曼	罒 over 又
+59548	曼去日 · 曼 without its 日	罒 over 又
 59549	𠵄字邊 · right side of 𠵄	罒 over 于
 59551	𠵰字邊 · right side of 𠵰	𠂉 over 光
 59553	𠶫字邊 · right side of 𠶫	𪥊 over 水
@@ -6785,8 +6785,8 @@
 59573	𡁮字邊 · right side of 𡁮	穴 over 𠧅字旁
 59578	𡂤字頭 · top of 𡂤	干 with 㗊 inside
 59580	𡄊字邊 · right side of 𡄊	𡄊字邊部件 over 皿
-59584	𡄡字邊 · right side of 𡄡	齊字頭 over 𡄡字邊部件
-59586	𡅎字邊 · right side of 𡅎	竹 over 㔆字旁
+59584	𡄡字邊 · right side of 𡄡	齊去下部 over 𡄡字邊部件
+59586	𡅎字邊 · right side of 𡅎	竹 over 並排㐄儿下日
 59587	𡅓字邊 · right side of 𡅓	亠 over 𡅓字邊部件
 59593	𡈭字心 · inside of 𡈭	狺 beside 犬
 59598	𡋈字頭 · top of 𡋈	冫 beside 斤
@@ -6844,7 +6844,7 @@
 59749	𡾦字底 · bottom of 𡾦	𡶫 beside 辛
 59753	𡿗字邊 · right side of 𡿗	㔑字頭 over 木
 59754	𠐽字邊 · right side of 𠐽	(𠂤 over 止) beside 㝲字底部件
-59756	長字頭 · top of 長	(彐 mirrored left to right) over ㇐ (horizontal)
+59756	長去下部 · 長 without its lower part	(彐 mirrored left to right) over ㇐ (horizontal)
 59762	𢀾字頭 · top of 𢀾	㇖ (horizontal-hook) over (水 with 二 inside)
 59764	𢁇字頭 · top of 𢁇	㇖ (horizontal-hook) over 承
 59766	𠂰字心部件 · part of the inside of 𠂰	𠂰字心部件 and ㇑ (vertical) interlocked
@@ -6873,9 +6873,9 @@
 59825	𢞾字頭 · top of 𢞾	冫 beside 不 beside 夂
 59827	𢠀字頭 · top of 𢠀	㇗ (vertical-turn) around 𢠀字頭部件
 59832	𢢑字頭 · top of 𢢑	(亻 beside ㇑ (vertical)) beside 备
-59837	𢣼字邊 · right side of 𢣼	亠 over 㡜字邊
+59837	𢣼字邊 · right side of 𢣼	亠 over 勿卩下加示
 59839	𢥊字邊 · right side of 𢥊	䜿字頭 over 見
-59841	𢧝字旁 · left side of 𢧝	㔧字旁部件 around 㠯
+59841	𢧝字旁 · left side of 𢧝	卜加冂七 around 㠯
 59842	𢧰字旁 · left side of 𢧰	㇗ (vertical-turn) around 軍
 59843	𢨆字心 · inside of 𢨆	㇗ (vertical-turn) around 非
 59847	𢪜字邊 · right side of 𢪜	厂 around (㇆ (horizontal-turn-hook) over ㇉ (vertical-turn-bend-hook))
@@ -6918,9 +6918,9 @@
 59952	𣒰字邊 · right side of 𣒰	𠂉 over 冉
 59955	𣔫字邊 · right side of 𣔫	𠂉 over 圭
 59958	𣖈字中 · middle of 𣖈	㇗ (vertical-turn) around (囗 around 久)
-59962	𣘺字邊 · right side of 𣘺	𠂉 over 面字底部件 over 冋
+59962	𣘺字邊 · right side of 𣘺	𠂉 over 兩豎夾二橫 over 冋
 59963	𣙘字邊 · right side of 𣙘	艹 over (𠂉 over 矢)
-59964	𣚹字邊 · right side of 𣚹	(㇖ (horizontal-hook) over 水) over 㓏字邊
+59964	𣚹字邊 · right side of 𣚹	(㇖ (horizontal-hook) over 水) over 冂儿圍口
 59965	𣛋字頭 · top of 𣛋	𣏐 beside 㐄
 59966	𣝘字邊 · right side of 𣝘	艹 over 逄
 59967	𣞚字邊 · right side of 𣞚	𠂹 over (厂 around 工)
@@ -6929,7 +6929,7 @@
 59970	𣞣字底 · bottom of 𣞣	林 with 亡 inside
 59973	𢸽字邊 · right side of 𢸽	竹 over (勿 beside 卩) over 丰
 59974	𣠅字邊 · right side of 𣠅	艹 over (冫 beside 臣) over 皿
-59977	𣠟字邊 · right side of 𣠟	㔆字旁部件 over 鬲
+59977	𣠟字邊 · right side of 𣠟	並排兩組㐄儿 over 鬲
 59978	勧字旁 · left side of 勧	𠂉 over (十 over 隹)
 59980	鹽字頭 · top of 鹽	臣 beside (𠂉 over 鹵)
 59981	𣡅字邊 · right side of 𣡅	𠂉 over 卅 over (䏎 with 羊 inside)
@@ -6956,10 +6956,10 @@
 60031	𣼦字邊 · right side of 𣼦	日 over (刁 beside 卩) over 扌
 60032	𣽩字邊 · right side of 𣽩	(方 beside 𠂉) around 㲙字心
 60033	𣽵字邊 · right side of 𣽵	山 over (刁 beside 卩) over 本
-60036	𣾤字邊 · right side of 𣾤	㔆字旁部件 over 灬
+60036	𣾤字邊 · right side of 𣾤	並排兩組㐄儿 over 灬
 60039	𣿱字邊 · right side of 𣿱	𪜣 over (㇉ (vertical-turn-bend-hook) around 灬)
 60043	𤂟字頭 · top of 𤂟	臣 beside 𤂟字頭部件
-60044	𤂯字邊 · right side of 𤂯	㔆字旁部件 over 貝
+60044	𤂯字邊 · right side of 𤂯	並排兩組㐄儿 over 貝
 60046	𤃳字邊 · right side of 𤃳	(方 beside 𠂉) around 畨
 60049	𤄪字邊 · right side of 𤄪	釆 over 𤄪字邊部件
 60050	𤄫字邊 · right side of 𤄫	(方 beside 𠂉) around 番
@@ -6980,15 +6980,15 @@
 60086	𤓽字底 · bottom of 𤓽	㇖ (horizontal-hook) over 木
 60087	𤔞字底 · bottom of 𤔞	(口 and ㇟ (vertical-bend-hook) interlocked) with (𠂎 beside 厶) inside
 60089	𤕁字邊 · right side of 𤕁	爪 over 㠯
-60091	師字旁部件 · part of the left side of 師	匚 beside ㇑ (vertical)
+60091	匚旁加豎 · 匚 beside a vertical	匚 beside ㇑ (vertical)
 60092	族字邊 · right side of 族	𠂉 over 矢
 60097	𤘎字邊 · right side of 𤘎	(力 over ㇐ (horizontal)) over 㠯
 60099	旄字邊 · right side of 旄	𠂉 over 毛
 60101	𤜓字邊 · right side of 𤜓	巛 over 𤜓字邊部件
 60103	𤞄字邊 · right side of 𤞄	八 over (㐄 over 儿)
 60108	𤠛字邊 · right side of 𤠛	艹 over 㠩
-60110	𡗇字框 · frame of 𡗇	巛 over 𠔿 over 㯿字邊部件
-60111	𤢱字邊 · right side of 𤢱	㝐 over 㯿字邊部件
+60110	𡗇字框 · frame of 𡗇	巛 over 𠔿 over 三豎鉤圍四點
+60111	𤢱字邊 · right side of 𤢱	㝐 over 三豎鉤圍四點
 60112	𤣟字邊 · right side of 𤣟	㯺字頭 over 見
 60114	𤣧字邊 · right side of 𤣧	山 over (𠂉 over 卜)
 60117	𤦴字邊 · right side of 𤦴	从 over (㇗ (vertical-turn) around 日)
@@ -7016,7 +7016,7 @@
 60183	𥇽字邊 · right side of 𥇽	㇟ (vertical-bend-hook) around 目
 60188	𥋀字邊 · right side of 𥋀	(㇉ (vertical-turn-bend-hook) mirrored left to right) with 𥋀字邊部件 inside
 60190	𥋯字邊 · right side of 𥋯	(勿 beside 卩) over 言
-60197	𥎣字邊 · right side of 𥎣	𥨥 over 㯿字邊部件
+60197	𥎣字邊 · right side of 𥎣	𥨥 over 三豎鉤圍四點
 60198	𥎥字邊 · right side of 𥎥	亠 over (臼 with 同 inside) over (⺆ over 林) over 𤆍
 60199	𥎨字頭 · top of 𥎨	㇘ (vertical-bend-turn) around ㇐ (horizontal)
 60200	𣤻字旁 · left side of 𣤻	(匚 mirrored left to right) over 矢
@@ -7074,7 +7074,7 @@
 60304	𥴍字底 · bottom of 𥴍	木 beside (癶 over 扌)
 60309	𥶫字底 · bottom of 𥶫	女 beside 𤩣字邊
 60312	𥷷字底 · bottom of 𥷷	臣 beside 𥷷字底部件
-60313	𥸄字底 · bottom of 𥸄	言 beside 㔆字旁
+60313	𥸄字底 · bottom of 𥸄	言 beside 並排㐄儿下日
 60316	𥸸字頭 · top of 𥸸	㇉ (vertical-turn-bend-hook) around 米
 60320	𢕃字邊 · right side of 𢕃	(㇗ (vertical-turn) around 口) over 耳
 60323	㯺字頭 · top of 㯺	臣 beside 㯺字頭部件
@@ -7175,7 +7175,7 @@
 60602	𧬖字邊 · right side of 𧬖	艹 over 癶 over 文
 60606	𧬶字邊 · right side of 𧬶	𦏲 over 㐱
 60610	𧭕字邊 · right side of 𧭕	𠂉 over 𢁝
-60612	𧭞字邊 · right side of 𧭞	巛 over (囗 over 乂) over 㯿字邊部件
+60612	𧭞字邊 · right side of 𧭞	巛 over (囗 over 乂) over 三豎鉤圍四點
 60614	𡔑字邊 · right side of 𡔑	𡅞字邊部件 over 見
 60617	𧰍字頭 · top of 𧰍	儿 with 丱 inside
 60618	𧰍字底 · bottom of 𧰍	夕 beside 豆 beside 又
@@ -7217,7 +7217,7 @@
 60720	𨣎字邊 · right side of 𨣎	𤰗 over 皿
 60721	𨣩字頭 · top of 𨣩	𠂹 over (兀 around ㇐ (horizontal))
 60726	𨤓字頭 · top of 𨤓	乎 with 𠬞 inside
-60732	𨩞字邊 · right side of 𨩞	㔧字旁部件 around 㐄
+60732	𨩞字邊 · right side of 𨩞	卜加冂七 around 㐄
 60733	𨪬字邊 · right side of 𨪬	(卜 over ㇆ (horizontal-turn-hook)) over ㇐ (horizontal) over 廿 over 十
 60735	𨫁字邊 · right side of 𨫁	癶 over 𪠵
 60736	𤹫字心 · inside of 𤹫	𠰞 over 夂
@@ -7229,7 +7229,7 @@
 60751	𨴶字心 · inside of 𨴶	犭 beside 分
 60753	𨶥字心 · inside of 𨶥	𢏈 over 大
 60761	𨽆字邊 · right side of 𨽆	𨽆字邊部件 over 豆
-60763	𥸢字底 · bottom of 𥸢	㔆字旁 over 䖵
+60763	𥸢字底 · bottom of 𥸢	並排㐄儿下日 over 䖵
 60775	𩄩字底 · bottom of 𩄩	犭 beside (㇑ (vertical) beside 𠃧)
 60782	段字旁 · left side of 段	㇑ (vertical) beside (㇐ (horizontal) repeated)
 60788	𩊨字邊 · right side of 𩊨	(㇖ (horizontal-hook) over 水) over ㇐ (horizontal)
@@ -7249,10 +7249,10 @@
 60834	𩣓字邊 · right side of 𩣓	𠂉 over (卜 over 又)
 60836	𩣛字邊 · right side of 𩣛	㇒ (left-falling) over 𩣛字邊部件
 60837	𩤗字邊 · right side of 𩤗	癶 over 毛
-60838	𥰠字底 · bottom of 𥰠	(方 beside 𠂉) around 㐮字底部件
+60838	𥰠字底 · bottom of 𥰠	(方 beside 𠂉) around 匚圍反冫
 60844	𡢓字邊 · right side of 𡢓	𡢓字邊部件 around 㐄
 60848	𩦻字底 · bottom of 𩦻	𡣍字框部件 with 馬 inside
-60849	𡂏字邊 · right side of 𡂏	巛 over 囚 over 㯿字邊部件
+60849	𡂏字邊 · right side of 𡂏	巛 over 囚 over 三豎鉤圍四點
 60851	𩧞字邊 · right side of 𩧞	勺 over 㐄
 60854	𩨺字邊 · right side of 𩨺	𠂉 over (㇐ (horizontal) and 几 interlocked)
 60876	𩷸字邊 · right side of 𩷸	𠂉 over (勹 around 方)
@@ -7285,10 +7285,10 @@
 60949	𪦧字邊 · right side of 𪦧	(用 flipped top to bottom) over (𠔽 and ㇑ (vertical) interlocked) over 用
 60951	𡅞字邊部件 · part of the right side of 𡅞	臣 beside 𡅞字邊部件
 60952	㒏字邊 · right side of 㒏	𡨄 over 冫
-60954	年字底部件 · part of the bottom of 年	㇗ (vertical-turn) and ㇑ (vertical) interlocked
+60954	豎折穿豎 · vertical-turn crossed by vertical	㇗ (vertical-turn) and ㇑ (vertical) interlocked
 60958	𢚞字底部件 · part of the bottom of 𢚞	甶 over 𠀁
 60960	𪭻字邊 · right side of 𪭻	𠂉 over 正
-60966	㔆字旁 · left side of 㔆	㔆字旁部件 over 日
+60966	並排㐄儿下日 · two 㐄-over-儿 over 日	並排兩組㐄儿 over 日
 60967	𠭕字邊 · right side of 𠭕	𠂉 over 又
 60969	游字邊部件 · part of the right side of 游	𠂉 over 子
 60970	𪲁字頭 · top of 𪲁	冫 beside 夕
@@ -7299,8 +7299,8 @@
 60979	飾字邊 · right side of 飾	𠂉 over 巾
 60981	陋字邊 · right side of 陋	㇗ (vertical-turn) around 丙
 60982	𪷎字邊 · right side of 𪷎	貢 beside (㇂ (slant-hook) + ㇐ (horizontal) + ㇒ (left-falling))
-60985	㡜字邊 · right side of 㡜	(勿 beside 卩) over 示
-60986	䃰字邊 · right side of 䃰	宀 over 㡜字邊
+60985	勿卩下加示 · 勿卩 over 示	(勿 beside 卩) over 示
+60986	䃰字邊 · right side of 䃰	宀 over 勿卩下加示
 60987	𪺙字旁 · left side of 𪺙	爪 over (幺 over 夂)
 60988	𪺙字邊 · right side of 𪺙	(十 over 田) with ㇔ (dot) inside
 60989	𪻟字底 · bottom of 𪻟	㇆ (horizontal-turn-hook) around 布
@@ -7310,7 +7310,7 @@
 60996	𫁴字底 · bottom of 𫁴	冫 beside 人
 60997	㗻字邊 · right side of 㗻	迥 around (⺆ around 厂)
 61001	𫈍字底 · bottom of 𫈍	𠂈 beside 冬
-61004	𫈿字底 · bottom of 𫈿	𠂤 beside 假字邊部件
+61004	𫈿字底 · bottom of 𫈿	𠂤 beside 反匚下加又
 61006	𫉭字底 · bottom of 𫉭	(冫 beside 广) around 𣏟
 61007	𫉽字底 · bottom of 𫉽	辶 around (𠂤 beside 殳)
 61012	𫍆字邊 · right side of 𫍆	(𠂉 over ㇐ (horizontal)) over 彐 over 心
@@ -7331,7 +7331,7 @@
 61045	㑅字邊 · right side of 㑅	𠂉 over 上
 61047	㞛字心 · inside of 㞛	(㇒ (left-falling) over 亻) beside 旨
 61048	㞜字心 · inside of 㞜	(㇒ (left-falling) over 亻) beside 委
-61050	婁字頭 · top of 婁	(口 with 十 inside) over (a variant of 中)
+61050	婁去女 · 婁 without its 女	(口 with 十 inside) over (a variant of 中)
 61052	㧼字邊 · right side of 㧼	丰 over (冫 mirrored left to right)
 61053	㨬字邊 · right side of 㨬	𠮷 over (冫 mirrored left to right)
 61055	㭛字邊 · right side of 㭛	⺁ around (冫 mirrored left to right)
@@ -7350,20 +7350,20 @@
 61100	派字邊部件 · part of the right side of 派	匚 around (冫 mirrored left to right)
 61102	𠅆字底 · bottom of 𠅆	𠂈 beside (冫 mirrored left to right)
 61104	𠈷字邊 · right side of 𠈷	田 over (㇗ (vertical-turn) and ㇑ (vertical) interlocked)
-61105	𠊗字邊 · right side of 𠊗	會字頭部件 over 又
+61105	𠊗字邊 · right side of 𠊗	兩點加口豎 over 又
 61106	𠌔字邊 · right side of 𠌔	㚖 over (卩 over ㇟ (vertical-bend-hook))
 61109	𠐛字邊 · right side of 𠐛	罒 over 㨬字邊
-61110	𠑚字邊 · right side of 𠑚	㇐ (horizontal) over (止 beside 自 beside 巳) over 八 over 㐮字底部件
+61110	𠑚字邊 · right side of 𠑚	㇐ (horizontal) over (止 beside 自 beside 巳) over 八 over 匚圍反冫
 61113	𠕮字底 · bottom of 𠕮	糹 beside (㇒ (left-falling) over 亻) beside 于
 61115	𠖢字底 · bottom of 𠖢	(㇒ (left-falling) over 亻) beside (𠫓 over 月) beside 夂
 61118	𠠤字旁 · left side of 𠠤	勹 over (口 with ㇑ (vertical) inside) over 比 over 免
 61119	𠠥字旁 · left side of 𠠥	勹 over (口 with ㇑ (vertical) inside) over 比 over 兔
-61120	𠢰字旁 · left side of 𠢰	勹 over (口 with ㇑ (vertical) inside) over 焉字底
+61120	𠢰字旁 · left side of 𠢰	勹 over (口 with ㇑ (vertical) inside) over 反己圍四點
 61121	𠤇字心 · inside of 𠤇	(㇒ (left-falling) over 亻) beside 𡕨
 61122	𠤺字心 · inside of 𠤺	𠤺字心部件 beside (刁 mirrored left to right)
 61125	𠧆字旁 · left side of 𠧆	𠔁 with (二 with 卄 inside) inside
 61126	𠧹字底 · bottom of 𠧹	㇑ (vertical) with 𠧹字底部件 inside
-61127	𠨁字底 · bottom of 𠨁	⺆ around 㐮字底部件
+61127	𠨁字底 · bottom of 𠨁	⺆ around 匚圍反冫
 61130	𠨨字頭 · top of 𠨨	臼 with 𠨨字頭部件 inside
 61133	𠪍字心 · inside of 𠪍	𠥌字心 beside (卩 over ㇟ (vertical-bend-hook))
 61136	𠮪字邊 · right side of 𠮪	丩 over ㇟ (vertical-bend-hook)
@@ -7374,12 +7374,12 @@
 61152	𡄞字底 · bottom of 𡄞	𢑑 beside (卩 over ㇟ (vertical-bend-hook))
 61153	㶎字邊 · right side of 㶎	辶 around 㶎字邊部件
 61156	𡈵字心 · inside of 𡈵	王 beside 䴉字旁
-61157	𡊮字底 · bottom of 𡊮	𠂈 over 㐮字底部件
+61157	𡊮字底 · bottom of 𡊮	𠂈 over 匚圍反冫
 61159	𡋞字底 · bottom of 𡋞	月 beside (卩 over ㇟ (vertical-bend-hook))
 61161	𡋩字頭 · top of 𡋩	(㇒ (left-falling) over 亻) beside 士
 61164	𡑰字邊 · right side of 𡑰	囗 around 𡑰字邊部件
 61166	𡔌字頭 · top of 𡔌	囗 with 凵 inside
-61167	𡔅字中 · middle of 𡔅	two 會字頭部件 stacked
+61167	𡔅字中 · middle of 𡔅	two 兩點加口豎 stacked
 61170	𡕴字頭 · top of 𡕴	(㇒ (left-falling) over 亻) beside (勹 around 吕)
 61172	𡘁字底 · bottom of 𡘁	匕 beside 𠺂字邊部件
 61177	𡡎字邊 · right side of 𡡎	𡡎字邊部件 over 女
@@ -7418,11 +7418,11 @@
 61247	𢬽字邊 · right side of 𢬽	田 over (㇗ (vertical-turn) and ㇑ (vertical) interlocked)
 61248	𢱄字邊 · right side of 𢱄	爪 over 𠂘字心 over 又
 61251	𢳦字邊 · right side of 𢳦	穴 over 𢳦字邊部件
-61254	𢷭字邊 · right side of 𢷭	馬 over 㐮字底部件
+61254	𢷭字邊 · right side of 𢷭	馬 over 匚圍反冫
 61259	𡳷字心 · inside of 𡳷	覀 over 䨱字底
-61260	𢺖字邊 · right side of 𢺖	旦 over 吅 over 𠀎 over 㐮字底部件
+61260	𢺖字邊 · right side of 𢺖	旦 over 吅 over 𠀎 over 匚圍反冫
 61261	𢼠字框 · frame of 𢼠	八 over 𠃔
-61263	𢾸字旁 · left side of 𢾸	耳 over 㐮字底部件
+61263	𢾸字旁 · left side of 𢾸	耳 over 匚圍反冫
 61274	𣍴字邊 · right side of 𣍴	歹 around (卩 over ㇟ (vertical-bend-hook))
 61275	𣎦字邊 · right side of 𣎦	日 over 㐮字底
 61277	𣙝字邊 · right side of 𣙝	尸 around 𣙝字邊部件
@@ -7450,12 +7450,12 @@
 61332	𠗭字底 · bottom of 𠗭	士 over 寸
 61336	𣘱字邊 · right side of 𣘱	(㇒ (left-falling) over 亻) beside 㝵
 61337	𤺇字心 · inside of 𤺇	(㇒ (left-falling) over 亻) beside 扁
-61338	𤺠字心 · inside of 𤺠	會字頭 over 山
+61338	𤺠字心 · inside of 𤺠	會去日 over 山
 61339	𤺸字心 · inside of 𤺸	犭 beside 𤺸字心部件
 61341	𤽪字邊 · right side of 𤽪	㇓ (vertical-left-falling) over 𤽪字邊部件
 61342	𤾮字邊 · right side of 𤾮	辶 around 㝨字底
 61343	𡲛字心 · inside of 𡲛	(㇒ (left-falling) over 亻) beside 夅
-61345	𥊷字頭 · top of 𥊷	黑字頭 beside 犬
+61345	𥊷字頭 · top of 𥊷	黑去四點 beside 犬
 61347	𡛣字邊 · right side of 𡛣	厂 around 𠂘字心
 61348	𥔠字邊 · right side of 𥔠	𠂢 over 口
 61353	𥗨字邊 · right side of 𥗨	䒤 over 㐮字底
@@ -7493,9 +7493,9 @@
 61443	𧃸字底 · bottom of 𧃸	(㇒ (left-falling) over 亻) beside 𢾰字旁 beside 夂
 61444	𧅡字底 · bottom of 𧅡	𪐗 beside 吉
 61445	𧆔字中 · middle of 𧆔	(十 over ⺆) with 㗊 inside
-61446	㐮字底 · bottom of 㐮	𠀎 over 㐮字底部件
+61446	㐮字底 · bottom of 㐮	𠀎 over 匚圍反冫
 61447	𧆝字心 · inside of 𧆝	㇗ (vertical-turn) around (冫 mirrored left to right)
-61448	𧈘字心 · inside of 𧈘	勹 over 會字頭部件 over 灬 over 日
+61448	𧈘字心 · inside of 𧈘	勹 over 兩點加口豎 over 灬 over 日
 61450	𧑩字邊 · right side of 𧑩	罒 over 𧑩字邊部件
 61452	𧒯字邊 · right side of 𧒯	亼 over 𧒯字邊部件 over 日
 61453	𧒶字邊 · right side of 𧒶	㝨字底 beside 戈
@@ -7503,10 +7503,10 @@
 61460	𧕡字邊 · right side of 𧕡	西 over 䨱字底
 61462	𤨔字邊部件 · part of the right side of 𤨔	㇐ (horizontal) over 𡊮字底
 61464	𠽱字邊 · right side of 𠽱	𡨄 over (卩 over ㇟ (vertical-bend-hook))
-61465	𧞦字邊 · right side of 𧞦	勹 over 會字頭部件 over 焉字底
+61465	𧞦字邊 · right side of 𧞦	勹 over 兩點加口豎 over 反己圍四點
 61467	𧠅字旁 · left side of 𧠅	(a variant of 覀) over 䨱字底
 61472	㠞字頭 · top of 㠞	(㇒ (left-falling) over 亻) beside 徵字邊
-61475	㝨字底 · bottom of 㝨	𠮷 over 㐮字底部件
+61475	㝨字底 · bottom of 㝨	𠮷 over 匚圍反冫
 61477	𧭱字邊 · right side of 𧭱	辶 around 𧭱字邊部件
 61482	𡇬字心 · inside of 𡇬	八 over 正
 61483	𧲓字邊 · right side of 𧲓	𠈌 over 止
@@ -7519,7 +7519,7 @@
 61509	𨒢字心 · inside of 𨒢	𠂈 over 𨒢字心部件
 61510	𥼟字邊 · right side of 𥼟	(罒 with ㇔ (dot) inside) over 𧰨
 61513	𨘏字心 · inside of 𨘏	艹 over 㝨字底
-61514	𨘒字心 · inside of 𨘒	婁字頭 over (木 over 女)
+61514	𨘒字心 · inside of 𨘒	婁去女 over (木 over 女)
 61517	𨘳字心 · inside of 𨘳	(㇒ (left-falling) over 亻) beside (㞱 over 夯)
 61519	𨘻字心 · inside of 𨘻	竹 over 㝨字底
 61521	𨙈字心 · inside of 𨙈	(尸 around 氺) around 韋
@@ -7531,8 +7531,8 @@
 61536	𨯬字邊 · right side of 𨯬	囗 around 䴉字旁
 61538	𨱗字頭 · top of 𨱗	匚 with 人 inside
 61540	𨴳字心 · inside of 𨴳	亻 beside 𨴳字心部件
-61541	䭝字邊部件 · part of the right side of 䭝	會字頭部件 over 日
-61542	𨷅字心 · inside of 𨷅	黑字頭 over (儿 over 土)
+61541	䭝字邊部件 · part of the right side of 䭝	兩點加口豎 over 日
+61542	𨷅字心 · inside of 𨷅	黑去四點 over (儿 over 土)
 61544	𨷭字心 · inside of 𨷭	广 around 𨷭字心部件
 61546	𨺀字邊 · right side of 𨺀	𨺀字邊部件 over ㇆ (horizontal-turn-hook)
 61554	𩄦字底 · bottom of 𩄦	(㇒ (left-falling) over 亻) beside 夆
@@ -7541,7 +7541,7 @@
 61563	𩍫字邊 · right side of 𩍫	爪 over 𩍫字邊部件 over 夂
 61566	𩕂字底 · bottom of 𩕂	𠥌字心 beside 又
 61579	𩥾字邊 · right side of 𩥾	亼 over (a variant of 中) over 从
-61583	𩨶字邊 · right side of 𩨶	㇓ (vertical-left-falling) over 㐮字底部件
+61583	𩨶字邊 · right side of 𩨶	㇓ (vertical-left-falling) over 匚圍反冫
 61588	𩭔字底 · bottom of 𩭔	(㇒ (left-falling) over 亻) beside 方
 61589	𩭬字底 · bottom of 𩭬	(㇒ (left-falling) over 亻) beside 弗
 61590	𩮟字底 · bottom of 𩮟	干 over 𢋦字心
@@ -7562,7 +7562,7 @@
 61635	𫊏字底 · bottom of 𫊏	(㇒ (left-falling) over 亻) beside 睪
 61638	䭝字邊 · right side of 䭝	亼 over 䭝字邊部件
 61641	𫒯字邊 · right side of 𫒯	厶 over 晩字邊部件
-61642	𫖐字旁 · left side of 𫖐	卉 over 本 over 㐮字底部件
+61642	𫖐字旁 · left side of 𫖐	卉 over 本 over 匚圍反冫
 61644	𠥌字心 · inside of 𠥌	(㇒ (left-falling) over 亻) beside 皮
 61645	𫚺字旁 · left side of 𫚺	(⺁ repeated) around (冫 mirrored left to right)
 61646	㾅字心部件 · part of the inside of 㾅	㇓ (vertical-left-falling) over ㇉ (vertical-turn-bend-hook)
@@ -7644,20 +7644,20 @@
 62273	𣞞字邊部件 · part of the right side of 𣞞	羊 with 𠬞 inside
 62278	𣠅字邊部件 · part of the right side of 𣠅	冫 beside 臣
 62288	𣤷字旁部件 · part of the left side of 𣤷	two 㠯 side by side
-62291	㔆字旁部件 · part of the left side of 㔆	㐄 over 儿
+62291	㐄下加儿 · 㐄 over 儿	㐄 over 儿
 62300	𣴫字邊部件 · part of the right side of 𣴫	尸 beside (匚 mirrored left to right)
 62304	𠥛字心部件 · part of the inside of 𠥛	㐄 over 八
 62306	𪠈字心 · inside of 𪠈	口 over (中 over ㇟ (vertical-bend-hook))
-62307	㫊字框 · frame of 㫊	方 beside 𠂉
+62307	方旁加𠂉 · 方 beside 𠂉	方 beside 𠂉
 62321	䘮字底 · bottom of 䘮	㇗ (vertical-turn) around (冫 mirrored left to right)
 62326	獡字邊部件 · part of the right side of 獡	㇉ (vertical-turn-bend-hook) around 灬
 62330	𤂟字頭部件 · part of the top of 𤂟	(𠂉 over ㇐ (horizontal)) over 回
 62336	𤄪字邊部件 · part of the right side of 𤄪	𤄪字邊部件 with 𠬞 inside
-62354	𤐈字頭部件 · part of the top of 𤐈	𠂉 over 黑字頭
+62354	𤐈字頭部件 · part of the top of 𤐈	𠂉 over 黑去四點
 62359	𤓑字頭部件 · part of the top of 𤓑	𠈥字邊 around 目
 62360	𠨰字心 · inside of 𠨰	口 and ㇟ (vertical-bend-hook) interlocked
 62361	𤔞字底部件 · part of the bottom of 𤔞	𠂎 beside 厶
-62369	𤜓字邊部件 · part of the right side of 𤜓	龜字框部件 around 目
+62369	𤜓字邊部件 · part of the right side of 𤜓	龜去龱去點 around 目
 62380	𤣧字邊部件 · part of the right side of 𤣧	𠂉 over 卜
 62383	𤨜字邊部件 · part of the right side of 𤨜	㇗ (vertical-turn) around (日 over 八)
 62384	𤩉字邊部件 · part of the right side of 𤩉	㇆ (horizontal-turn-hook) around 臣
@@ -7669,7 +7669,7 @@
 62407	𥂭字頭部件 · part of the top of 𥂭	(𠂉 over ㇐ (horizontal)) over 口
 62410	𥃅字頭部件 · part of the top of 𥃅	㇂ (slant-hook) + 日 + ㇔ (dot)
 62412	𥃉字頭部件 · part of the top of 𥃉	𠂉 over 二
-62413	𥃡字頭部件 · part of the top of 𥃡	𠂉 over 㢛字心
+62413	𥃡字頭部件 · part of the top of 𥃡	𠂉 over 僉的變形
 62419	𥋀字邊部件 · part of the right side of 𥋀	(彐 repeated) over 又
 62447	𥟞字邊部件 · part of the right side of 𥟞	㇖ (horizontal-hook) over 丌
 62449	𥟯字邊部件 · part of the right side of 𥟯	㇒ (left-falling) over ㇟ (vertical-bend-hook)
@@ -7733,7 +7733,7 @@
 62889	𪦧字邊部件 · part of the right side of 𪦧	用 flipped top to bottom
 62890	𤲥字中 · middle of 𤲥	𠔽 and ㇑ (vertical) interlocked
 62891	𡅞字邊部件 · part of the right side of 𡅞	(𠂉 over ㇔ (dot)) over 罒
-62899	㔆字旁部件 · part of the left side of 㔆	two (㐄 over 儿) side by side
+62899	並排兩組㐄儿 · two 㐄-over-儿 side by side	two (㐄 over 儿) side by side
 62913	䜿字頭 · top of 䜿	臣 beside (𠂉 over ㇐ (horizontal))
 62938	𫙇字心部件 · part of the inside of 𫙇	two 冫 side by side
 62953	䕂字底部件 · part of the bottom of 䕂	台 over 䕂字底部件
@@ -7762,7 +7762,7 @@
 63108	𣡬字邊部件 · part of the right side of 𣡬	户 around 氺
 63116	𣰓字心部件 · part of the inside of 𣰓	𠫓 over 几
 63146	𤺸字心部件 · part of the inside of 𤺸	(田 over ㇐ (horizontal)) over 䘮字底
-63160	㞡字心 · inside of 㞡	㠭 over 㐮字底部件
+63160	㞡字心 · inside of 㞡	㠭 over 匚圍反冫
 63168	𥨡字底部件 · part of the bottom of 𥨡	穴 over 㐱
 63210	𦖴字頭部件 · part of the top of 𦖴	人 repeated
 63221	𧁶字底部件 · part of the bottom of 𧁶	𦆑字邊部件 around 八
@@ -7774,11 +7774,11 @@
 63262	𧭱字邊部件 · part of the right side of 𧭱	(西 over 大) over (卩 over ㇟ (vertical-bend-hook))
 63277	𨂼字邊部件 · part of the right side of 𨂼	⺤ over 𧰨
 63286	𨍿字邊部件 · part of the right side of 𨍿	(㇒ (left-falling) over 亻) beside (卜 over 又)
-63289	𨒢字心部件 · part of the inside of 𨒢	a variant of 㐮字底部件
+63289	𨒢字心部件 · part of the inside of 𨒢	a variant of 匚圍反冫
 63297	𨘳字心部件 · part of the inside of 𨘳	㞱 over 夯
 63309	𨯣字邊部件 · part of the right side of 𨯣	(㇒ (left-falling) over 亻) beside (千 over 止) beside 卩
 63312	𨴳字心部件 · part of the inside of 𨴳	⺁ around 䘮字底
-63317	𨷭字心部件 · part of the inside of 𨷭	黑字頭 over 𡉀
+63317	𨷭字心部件 · part of the inside of 𨷭	黑去四點 over 𡉀
 63318	𨺀字邊部件 · part of the right side of 𨺀	千 with (four ㇔ (dot) in a square) inside
 63330	𤽪字邊部件 · part of the right side of 𤽪	(口 with ㇑ (vertical) inside) over 儿
 63334	𩍫字邊部件 · part of the right side of 𩍫	(匕 mirrored left to right) beside 几 beside (卩 over ㇟ (vertical-bend-hook))
@@ -7798,12 +7798,12 @@
 63523	𠝉字旁部件 · part of the left side of 𠝉	㇟ (vertical-bend-hook) around 彡
 63545	𠆋字中 · middle of 𠆋	癶 with 丫 inside
 63551	𡑥字邊部件 · part of the right side of 𡑥	⺢ over ㇟ (vertical-bend-hook)
-63569	免字底 · bottom of 免	中 around ㇟ (vertical-bend-hook)
+63569	免去頭 · 免 without its top	中 around ㇟ (vertical-bend-hook)
 63571	𡮼字旁部件 · part of the left side of 𡮼	𠂉 over ⺀
 63582	𠂰字心部件 · part of the inside of 𠂰	㇆ (horizontal-turn-hook) around ⺆
 63601	𢴞字邊部件 · part of the right side of 𢴞	a variant of 亻
 63616	𣒝字邊部件 · part of the right side of 𣒝	冫 beside 又
-63648	黑字頭 · top of 黑	會字頭部件 over 土
+63648	黑去四點 · 黑 without its four dots	兩點加口豎 over 土
 63664	𤫋字邊部件 · part of the right side of 𤫋	王 beside 尓
 63667	𠤝字底 · bottom of 𠤝	二 over 匕
 63688	𣀴字底部件 · part of the bottom of 𣀴	a variant of ㇟ (vertical-bend-hook)
@@ -7815,16 +7815,16 @@
 63798	𩘂字心部件 · part of the inside of 𩘂	氺 over ㇟ (vertical-bend-hook)
 63803	𩣛字邊部件 · part of the right side of 𩣛	土 beside 匕
 63815	𪇹字旁部件 · part of the left side of 𪇹	three ㇆ (horizontal-turn-hook) side by side
-63835	氣字框部件 · part of the frame of 氣	𠂉 over ㇐ (horizontal)
+63835	气去底筆 · 气 without its bottom stroke	𠂉 over ㇐ (horizontal)
 63869	𠨨字頭部件 · part of the top of 𠨨	𠔼 around (匚 mirrored left to right)
 63890	𡻽字邊部件 · part of the right side of 𡻽	𠂈 over 䕂字底部件
 63906	𣟳字邊部件 · part of the right side of 𣟳	匚 around (a variant of 中)
 63909	𣠯字邊部件 · part of the right side of 𣠯	罒 over 𠫔 over 𣟳字邊部件
-63953	𦆑字邊部件 · part of the right side of 𦆑	厂 around 黑字頭
+63953	𦆑字邊部件 · part of the right side of 𦆑	厂 around 黑去四點
 63956	𡺒字底部件 · part of the bottom of 𡺒	巳 around (冫 mirrored left to right)
 63993	𩍫字邊部件 · part of the right side of 𩍫	匕 mirrored left to right
 64037	𠂏字心 · inside of 𠂏	㇐ (horizontal) over ㇆ (horizontal-turn-hook)
-64052	會字頭部件 · part of the top of 會	(口 with ㇑ (vertical) inside) with 丷 inside
+64052	兩點加口豎 · two dots over boxed vertical	(口 with ㇑ (vertical) inside) with 丷 inside
 64071	𦧄字框部件 · part of the frame of 𦧄	𠂈 around 二
 65001	𢑂字頭部件 · part of the top of 𢑂	月 over 系
 65002	𫆎字頭 · top of 𫆎	彳 beside 𣥕
@@ -7855,16 +7855,16 @@
 65061	𦰨字底 · bottom of 𦰨	日 beside 又
 65062	𦴃字底 · bottom of 𦴃	糹 and 冖 interlocked
 65065	𢰑字邊 · right side of 𢰑	几 over 疋
-65071	㢭字邊 · right side of 㢭	卜 over 又
+65071	卜下加又 · 卜 over 又	卜 over 又
 65077	𤪝字邊 · right side of 𤪝	(厶 and ㇐ (horizontal) interlocked) over (儿 with ㇑ (vertical) inside)
-65083	𡏭字邊 · right side of 𡏭	島字框 and 木 interlocked
+65083	𡏭字邊 · right side of 𡏭	鳥去腳 and 木 interlocked
 65085	䢲字心 · inside of 䢲	䀠 over 隻
 65088	𢷳字邊 · right side of 𢷳	(勹 over 𠔿) over 𡕥
 65090	𤅰字邊 · right side of 𤅰	竹 over 龠
 65093	𤣈字邊 · right side of 𤣈	𢆶 over 从
 65103	𩳙字旁 · left side of 𩳙	乂 over 朮
 65105	𣓲字邊 · right side of 𣓲	(六 over ⺆) over 力
-65106	嵕字邊 · right side of 嵕	凶 over (八 over 夂)
+65106	凶下加八夂 · 凶 over 八 and 夂	凶 over (八 over 夂)
 65109	𤀈字邊 · right side of 𤀈	𤀈字邊部件 over 大
 65119	㰽字旁 · left side of 㰽	匚 around 妟
 65121	𨔻字心 · inside of 𨔻	(力 over ㇐ (horizontal)) over 吊
@@ -7901,7 +7901,7 @@
 65231	𥨪字底 · bottom of 𥨪	身 beside 邑
 65232	𧅓字底 · bottom of 𧅓	身 beside 呂
 65233	𦄨字邊 · right side of 𦄨	(士 over 冖) over 糹
-65236	𧇂字旁 · left side of 𧇂	㔧字旁部件 around 比
+65236	𧇂字旁 · left side of 𧇂	卜加冂七 around 比
 65239	𦲃字底 · bottom of 𦲃	久 around 厶
 65242	扥字邊 · right side of 扥	七 with ㇒ (left-falling) inside
 65244	𥡌字邊 · right side of 𥡌	勹 over 𥡌字邊部件
@@ -7921,7 +7921,7 @@
 65286	㩠字邊 · right side of 㩠	鹿 around 灬
 65288	玂字邊部件 · part of the right side of 玂	單 beside 斤
 65291	𠋛字邊 · right side of 𠋛	(卜 over 又) over 月
-65292	𣽐字邊 · right side of 𣽐	㇐ (horizontal) over 面字底部件 over (⺆ around 𦍍)
+65292	𣽐字邊 · right side of 𣽐	㇐ (horizontal) over 兩豎夾二橫 over (⺆ around 𦍍)
 65293	𦇪字邊 · right side of 𦇪	艹 over (two 罒 stacked) over 冖 over 戍
 65294	𩝩字旁 · left side of 𩝩	宀 over 𦈢
 65296	𥢰字邊 · right side of 𥢰	壬 with 𠈌 inside
@@ -7937,7 +7937,7 @@
 65316	𧃻字心 · inside of 𧃻	(土 with 从 inside) over 回
 65320	䉫字底 · bottom of 䉫	䄪 over (人 over 氺)
 65321	䕺字底 · bottom of 䕺	业 over (羊 over 取)
-65322	䕿字底 · bottom of 䕿	難字旁 beside 鳥
+65322	䕿字底 · bottom of 䕿	廿下加中夫 beside 鳥
 65323	𡴧字底 · bottom of 𡴧	人 over 亡
 65326	𣄄字邊 · right side of 𣄄	艹 over 斤
 65327	𣄅字邊 · right side of 𣄅	(人 over 二) over (㇑ (vertical) over 口)
@@ -7946,31 +7946,31 @@
 65336	𠆮字邊 · right side of 𠆮	㇐ (horizontal) over 力
 65345	㡨字邊 · right side of 㡨	㦰 around 韭
 65346	侃字邊 · right side of 侃	口 over (儿 with ㇑ (vertical) inside)
-65347	侵字邊 · right side of 侵	彐 over (冖 over 又)
+65347	彐下加冖又 · 彐 over 冖 and 又	彐 over (冖 over 又)
 65349	𤃙字邊 · right side of 𤃙	(业 over 八) over (干 with 艹 inside)
 65356	𪡂字邊 · right side of 𪡂	厶 over (匚 and ㇑ (vertical) interlocked)
-65362	假字邊部件 · part of the right side of 假	(匚 mirrored left to right) over 又
+65362	反匚下加又 · mirrored 匚 over 又	(匚 mirrored left to right) over 又
 65366	㯷字邊部件 · part of the right side of 㯷	羊 over 八
 65370	㗪字邊 · right side of 㗪	此 over 糹
 65373	𪰀字心 · inside of 𪰀	(㇐ (horizontal) over 田) over 卄
 65374	𪰄字心 · inside of 𪰄	日 beside 虹
 65379	𤣙字邊部件 · part of the right side of 𤣙	正 beside 夂
 65381	𦺆字底 · bottom of 𦺆	十 with (four ㇐ (horizontal) in a square) inside
-65382	㯿字邊 · right side of 㯿	(巛 over 龱) over 㯿字邊部件
+65382	㯿字邊 · right side of 㯿	(巛 over 龱) over 三豎鉤圍四點
 65383	𠼍字中 · middle of 𠼍	白 over 万
 65390	𦙛字邊 · right side of 𦙛	(巾 over ㇟ (vertical-bend-hook)) with ㇒ (left-falling) inside
 65392	䄇字邊 · right side of 䄇	口 over 壬
-65393	㐦字頭部件 · part of the top of 㐦	(臼 with 与 inside) over (㇐ (horizontal) over 八)
-65395	㢳字邊 · right side of 㢳	𠂉 over 㐮字底部件
+65393	臼与下加八橫 · 臼 with 与 over 八 and bar	(臼 with 与 inside) over (㇐ (horizontal) over 八)
+65395	㢳字邊 · right side of 㢳	𠂉 over 匚圍反冫
 65397	旖字邊 · right side of 旖	𠂉 over 奇
 65398	㷸字邊 · right side of 㷸	日 over 㷸字邊部件
 65399	𢳦字邊部件 · part of the right side of 𢳦	⺁ around 䕂字底部件
-65403	䴉字旁 · left side of 䴉	罒 over 𠮛 over 㐮字底部件
+65403	䴉字旁 · left side of 䴉	罒 over 𠮛 over 匚圍反冫
 65404	𧏜字邊 · right side of 𧏜	𠮷 over (㇉ (vertical-turn-bend-hook) over 大)
 65405	𥣓字邊 · right side of 𥣓	(八 over ㇐ (horizontal)) over (𢆶 over 心)
 65409	𢖎字邊 · right side of 𢖎	䙲 over 㠯
-65412	㦞字頭 · top of 㦞	士 over ㇆ (horizontal-turn-hook) over 工 over ㇐ (horizontal) over 吋
-65415	㞛字心部件 · part of the inside of 㞛	㇒ (left-falling) over 亻
+65412	士橫折鉤工橫吋 · 士, hook-turn, 工, bar, 吋 stacked	士 over ㇆ (horizontal-turn-hook) over 工 over ㇐ (horizontal) over 吋
+65415	撇下加亻 · a falling stroke over 亻	㇒ (left-falling) over 亻
 65416	𦂵字邊 · right side of 𦂵	𠀺字部件 over ㇝ (rising-right-falling)
 65417	㒓字邊 · right side of 㒓	辶 around 𦍒
 65420	𥳁字底 · bottom of 𥳁	𥳁字底部件 around (丱 over ㇐ (horizontal))
@@ -7980,25 +7980,25 @@
 65431	𦸩字底部件 · part of the bottom of 𦸩	凵 and 扌 interlocked
 65432	𦎅字底 · bottom of 𦎅	人 with 厸 inside
 65437	𧑺字邊部件 · part of the right side of 𧑺	⺆ around 正
-65438	能字邊 · right side of 能	two 匕 stacked
+65438	兩匕疊起 · two 匕 stacked	two 匕 stacked
 65439	𠅴字中部件 · part of the middle of 𠅴	a variant of 凡
 65444	𠃴字旁部件 · part of the left side of 𠃴	厶 and ㇐ (horizontal) interlocked
 65456	𤀈字邊部件 · part of the right side of 𤀈	(囗 with ㇔ (dot) inside) with 䖇字底部件 inside
-65460	五字底 · bottom of 五	力 over ㇐ (horizontal)
+65460	韋去下部 · 韋 without its lower part	力 over ㇐ (horizontal)
 65470	𡪼字底部件 · part of the bottom of 𡪼	(彐 and ㇑ (vertical) interlocked) over 米
 65471	𠑯字中 · middle of 𠑯	土 over 韭
 65479	𦻍字底部件 · part of the bottom of 𦻍	申 over 土
-65481	㔧字旁部件 · part of the left side of 㔧	⺊ over (⺆ around 七)
+65481	卜加冂七 · 卜 over bracket-around-七	⺊ over (⺆ around 七)
 65483	𥡌字邊部件 · part of the right side of 𥡌	勹 over 𥡌字邊部件
 65485	𠹂字邊部件 · part of the right side of 𠹂	冫 beside 广
-65492	𠎖字邊部件 · part of the right side of 𠎖	夕 beside 快字邊部件
+65492	𠎖字邊部件 · part of the right side of 𠎖	夕 beside 夬去人
 65499	𡁑字邊部件 · part of the right side of 𡁑	⺆ around 𦍍
 65505	𨝒字旁部件 · part of the left side of 𨝒	扌 with 八 inside
 65507	𡀣字邊部件 · part of the right side of 𡀣	中 over 龶
-65510	慶字框部件 · part of the frame of 慶	广 around 覀
-65512	㙭字邊部件 · part of the right side of 㙭	㖾字底 beside 欠
+65510	鹿去比 · 鹿 without its 比	广 around 覀
+65512	㙭字邊部件 · part of the right side of 㙭	八橫下加屮 beside 欠
 65516	䕺字底部件 · part of the bottom of 䕺	羊 over 取
-65522	事字頭部件 · part of the top of 事	十 over 中
+65522	十下加中 · 十 over 中	十 over 中
 65525	𦺅字底部件 · part of the bottom of 𦺅	从 over (二 with 非 inside)
 65531	𣍄字底部件 · part of the bottom of 𣍄	匚 and ㇑ (vertical) interlocked
 65543	𦙛字邊部件 · part of the right side of 𦙛	巾 over ㇟ (vertical-bend-hook)
@@ -8007,16 +8007,16 @@
 65553	吳字心 · inside of 吳	㇉ (vertical-turn-bend-hook) over 大
 65558	徵字邊部件 · part of the right side of 徵	山 over (㇐ (horizontal) over 王)
 65560	𥳁字底部件 · part of the bottom of 𥳁	(⺆ with ㇔ (dot) inside) around 七
-65571	總字邊部件 · part of the right side of 總	囗 with ㇔ (dot) inside
-65577	㔧字旁部件 · part of the left side of 㔧	⺆ around 七
-65580	㒨字部件 · part of 㒨	龱 with ㇔ (dot) inside
+65571	囗中一點 · box with a dot inside	囗 with ㇔ (dot) inside
+65577	冂圍七 · bracket around 七	⺆ around 七
+65580	龱中一點 · 龱 with a dot inside	龱 with ㇔ (dot) inside
 65582	𠍻字邊部件 · part of the right side of 𠍻	two 工 stacked
 65588	𡤪字邊部件 · part of the right side of 𡤪	二 with 非 inside
 65594	㷸字邊部件 · part of the right side of 㷸	三 over ㇑ (vertical)
 65596	㮚字頭部件 · part of the top of 㮚	囗 around 仌
 65706	𠕢字框 · frame of 𠕢	巾 with 儿 inside
 65707	𠕢字心 · inside of 𠕢	川 and 二 interlocked
-65711	𫓕字邊 · right side of 𫓕	亠 over 面字底部件 over (⺆ with 亓 inside) over ㇐ (horizontal)
+65711	𫓕字邊 · right side of 𫓕	亠 over 兩豎夾二橫 over (⺆ with 亓 inside) over ㇐ (horizontal)
 65712	𦷣字底 · bottom of 𦷣	𦷣字底部件 and 丁 interlocked
 65713	𠩐字心 · inside of 𠩐	𠩐字心部件 around (冫 mirrored left to right)
 65714	𨑄字心 · inside of 𨑄	二 over 𨑄字心部件
@@ -8033,10 +8033,10 @@
 65729	𦲳字底 · bottom of 𦲳	厂 around 𦲳字底部件
 65730	𦱼字底 · bottom of 𦱼	厂 around 𦱼字底部件
 65731	𦮆字底 · bottom of 𦮆	(㔿 with ㇐ (horizontal) inside) beside 又
-65732	㖾字底 · bottom of 㖾	(八 over ㇐ (horizontal)) over 屮
+65732	八橫下加屮 · 八 and bar over 屮	(八 over ㇐ (horizontal)) over 屮
 65733	𦥺字框 · frame of 𦥺	𦥺字框部件 with 臼 inside
 65736	𥬜字底 · bottom of 𥬜	勹 around (㇗ (vertical-turn) around ㇐ (horizontal))
-65737	㷏字頭部件 · part of the top of 㷏	宀 over 儿
+65737	宀下加儿 · 宀 over 儿	宀 over 儿
 65738	𥙥字邊 · right side of 𥙥	𠃚 over ㇐ (horizontal)
 65739	𥎇字邊 · right side of 𥎇	𡲡字旁部件 over 日 over (㇟ (vertical-bend-hook) around 人)
 65740	𤬣字頭 · top of 𤬣	𤔘字底 with (龱 with ㇔ (dot) inside) inside
@@ -8129,7 +8129,7 @@
 70023	𫞺字底 · bottom of 𫞺	采 beside 咼
 70024	𫟁字邊 · right side of 𫟁	𡰥 beside 殳
 70025	𫝕字心 · inside of 𫝕	巳 around (冫 mirrored left to right)
-70026	𫝓字邊 · right side of 𫝓	力 over 求字底部件
+70026	𫝓字邊 · right side of 𫝓	力 over 左右兩點
 70027	𫟘字部件 · part of 𫟘	𫝀 over 吊
 70028	𫟙字部件 · part of 𫟙	吾 over 帀
 70029	𫟨字心 · inside of 𫟨	土 over 衣
@@ -8163,18 +8163,18 @@
 70057	𫠚字旁 · left side of 𫠚	止 over ⻭
 70058	𫞎字邊部件 · part of the right side of 𫞎	冂 around 口
 70059	𫞎字邊 · right side of 𫞎	有 over (冂 around 口)
-70060	𫞏字邊部件 · part of the right side of 𫞏	𠂇 over 面字底部件
+70060	𫞏字邊部件 · part of the right side of 𫞏	𠂇 over 兩豎夾二橫
 70061	𫞏字邊 · right side of 𫞏	𫞏字邊部件 over 冋
 70062	𫞇字邊 · right side of 𫞇	⺍ over (几 with 扌 inside)
 70063	𫝯字框 · frame of 𫝯	(臼 with 与 inside) over ⺆
-70064	𫝖字心 · inside of 𫝖	罒 over 亦字底
+70064	𫝖字心 · inside of 𫝖	罒 over 亦去頭
 90002	𠚟字中部件 · part of the middle of 𠚟	刁 mirrored left to right
 90007	㯋字旁 · left side of 㯋	匕 over 木
 90009	㐺字旁 · left side of 㐺	two 亻 side by side
-90011	還字心部件 · part of the inside of 還	冫 mirrored left to right
-90012	會字頭部件 · part of the top of 會	口 with ㇑ (vertical) inside
-90014	㕀字底 · bottom of 㕀	卩 over ㇟ (vertical-bend-hook)
-90015	婁字頭部件 · part of the top of 婁	a variant of 中
+90011	反冫 · 冫 mirrored left to right	冫 mirrored left to right
+90012	口穿一豎 · box with a vertical through	口 with ㇑ (vertical) inside
+90014	卩下加豎鉤 · 卩 over a hooked vertical	卩 over ㇟ (vertical-bend-hook)
+90015	分開的中 · split 中 shape	a variant of 中
 90016	㠛字邊 · right side of 㠛	艹 over 隻
 90017	㝳字心 · inside of 㝳	㇓ (vertical-left-falling) beside (two ㇔ (dot) side by side)
 90018	⻕字部件 · part of ⻕	three (匚 beside ㇑ (vertical)) stacked
@@ -8193,10 +8193,10 @@
 90060	㖴字邊 · right side of 㖴	艹 over 勿
 90104	㙯字頭部件 · part of the top of 㙯	圥 over 土
 90116	㜭字邊 · right side of 㜭	尚 over 田
-90118	㜶字邊 · right side of 㜶	㲋 over 兔
+90118	㲋下加兔 · 㲋 over 兔	㲋 over 兔
 90119	㜼字邊 · right side of 㜼	畾 over 宜
 90122	㟌字邊 · right side of 㟌	尤 around 彡
-90135	㡊字邊 · right side of 㡊	勹 over 臼
+90135	勹下加臼 · 勹 over 臼	勹 over 臼
 90141	㣆字邊 · right side of 㣆	爾 over 王
 90142	㣏字旁 · left side of 㣏	大 over 早
 90151	㤾字邊 · right side of 㤾	欠 over 木
@@ -8662,7 +8662,7 @@
 92241	𢺪字邊 · right side of 𢺪	three 辰 in a triangle
 92245	𢃛字底 · bottom of 𢃛	大 over 巾
 92249	𪭹字邊 · right side of 𪭹	九 around 包
-92250	將字邊 · right side of 將	月 over 寸
+92250	將去爿 · 將 without its 爿	月 over 寸
 92251	𤥦字邊 · right side of 𤥦	压 with ㇔ (dot) inside
 92253	𠙔字心 · inside of 𠙔	白 over 工
 92254	𪮇字邊 · right side of 𪮇	包 over 口
@@ -9881,7 +9881,7 @@
 97642	䖙字底 · bottom of 䖙	厂 around 虎
 97649	䵖字頭 · top of 䵖	巨 beside 又
 97650	㶗字頭 · top of 㶗	每 beside 糹
-97658	㐦字頭部件 · part of the top of 㐦	臼 with 与 inside
+97658	臼中有与 · 臼 with 与 inside	臼 with 与 inside
 97660	㔟字頭 · top of 㔟	生 beside 丸
 97679	㝪字底 · bottom of 㝪	辛 beside 丸
 97708	㷩字頭 · top of 㷩	(㇑ (vertical) beside 臣) beside 己
@@ -10270,13 +10270,13 @@
 99701	䆋字邊 · right side of 䆋	䆋字邊部件 around 日
 99702	⻎字頭 · top of ⻎	㇋ (horizontal-turn-turn-left-falling) with ㇔ (dot) inside
 99703	𩭁字底 · bottom of 𩭁	two 川 side by side
-99707	龜字框 · frame of 龜	龜字框部件 with ㇔ (dot) inside
+99707	龜字框 · frame of 龜	龜去龱去點 with ㇔ (dot) inside
 99710	𪚨字底部件 · part of the bottom of 𪚨	(㇐ (horizontal) over ㇟ (vertical-bend-hook)) with 𢑑 inside
 99713	𧰞字邊部件 · part of the right side of 𧰞	㇂ (slant-hook) + 三 + ㇔ (dot)
 99715	𡹻字邊部件 · part of the right side of 𡹻	厂 around 工
 99716	𥤛字邊部件 · part of the right side of 𥤛	𥤛字邊部件 with 𢑑 inside
 99719	𤗣字邊部件 · part of the right side of 𤗣	凵 over ㇗ (vertical-turn)
-99721	事字頭部件 · part of the top of 事	匚 mirrored left to right
+99721	反匚 · 匚 mirrored left to right	匚 mirrored left to right
 99722	𣪃字旁部件 · part of the left side of 𣪃	(㇉ (vertical-turn-bend-hook) over ㇒ (left-falling)) mirrored left to right
 99731	𣷻字邊部件 · part of the right side of 𣷻	㇟ (vertical-bend-hook) over ㇆ (horizontal-turn-hook)
 99732	𠤞字底部件 · part of the bottom of 𠤞	⺆ over (two ㇐ (horizontal) side by side)
@@ -10286,7 +10286,7 @@
 99740	𩹚字頭 · top of 𩹚	耒 beside 女
 99741	𨢏字頭 · top of 𨢏	月 beside 刑
 99742	𤗣字邊部件 · part of the right side of 𤗣	扌 and (凵 over ㇗ (vertical-turn)) interlocked
-99743	慕字底部件 · part of the bottom of 慕	two ㇏ (right-falling) side by side
+99743	兩捺 · two right-falling strokes	two ㇏ (right-falling) side by side
 99744	𤄪字邊部件 · part of the right side of 𤄪	(凵 and 二 interlocked) over 十
 99746	𢁄字旁部件 · part of the left side of 𢁄	㇘ (vertical-bend-turn) around ㇐ (horizontal)
 99747	斷字旁部件 · part of the left side of 斷	㇗ (vertical-turn) around ㇐ (horizontal)
@@ -10296,7 +10296,7 @@
 99751	𤅌字邊部件 · part of the right side of 𤅌	䍏字部件 beside ㇠ (horizontal-slant-bend-hook)
 99752	𦤌字底部件 · part of the bottom of 𦤌	𦤌字底部件 beside (冫 mirrored left to right)
 99753	𦤌字底 · bottom of 𦤌	𦤌字底部件 over ㇙ (vertical-rising)
-99754	慕字底部件 · part of the bottom of 慕	㇒ (left-falling) beside (two ㇏ (right-falling) side by side)
+99754	一撇兩捺 · a falling stroke, two right-falling	㇒ (left-falling) beside (two ㇏ (right-falling) side by side)
 99755	𡲡字旁部件 · part of the left side of 𡲡	(two ㇑ (vertical) side by side) with ㇐ (horizontal) inside
 99756	𢎱字框 · frame of 𢎱	弓 with (two ㇑ (vertical) stacked) inside
 99757	濬字邊部件 · part of the right side of 濬	人 with 八 inside
@@ -10308,10 +10308,10 @@
 99763	亙字底 · bottom of 亙	(𠂊 with ⺀ inside) over ㇐ (horizontal)
 99764	𢮮字中 · middle of 𢮮	㔿 with ㇐ (horizontal) inside
 99765	𪅵字頭 · top of 𪅵	虫 beside (二 beside 欠)
-99766	竹字頭 · top of 竹	two (𠂉 over ㇑ (vertical)) side by side
+99766	竹字頭 · bamboo top, form of 竹	two (𠂉 over ㇑ (vertical)) side by side
 99767	𪇚字頭 · top of 𪇚	示 beside 昜
 99768	𪇟字頭 · top of 𪇟	声 beside 谷
-99770	𠗱字邊部件 · part of the right side of 𠗱	儰字邊部件 beside ㇐ (horizontal)
+99770	𠗱字邊部件 · part of the right side of 𠗱	撇旁三折鉤 beside ㇐ (horizontal)
 99771	𠤞字底部件 · part of the bottom of 𠤞	𠤞字底部件 with ㇔ (dot) inside
 99772	𦥺字框部件 · part of the frame of 𦥺	𦥺字框部件 with ㇔ (dot) inside
 99773	𠎜字旁部件 · part of the left side of 𠎜	㇗ (vertical-turn) beside its mirror image
@@ -10327,17 +10327,17 @@
 99785	𦕴字頭 · top of 𦕴	龶 beside 力
 99786	𩦔字邊 · right side of 𩦔	門 around 巿
 99787	㛮字邊 · right side of 㛮	灾 over 又
-99788	島字框部件 · part of the frame of 島	(匚 mirrored left to right) over ㇐ (horizontal)
+99788	反匚下加橫 · mirrored 匚 over a horizontal	(匚 mirrored left to right) over ㇐ (horizontal)
 99789	𢧟字心部件 · part of the inside of 𢧟	姊字邊部件 mirrored left to right
 99790	𢄛字邊部件 · part of the right side of 𢄛	弓 with (匚 repeated) inside
-99791	監字頭部件 · part of the top of 監	𠂉 around ㇔ (dot)
+99791	人的變形 · squeezed form of 人, person	𠂉 around ㇔ (dot)
 99792	𪙓字頭 · top of 𪙓	圭 beside 尤
 99793	𢧟字心部件 · part of the inside of 𢧟	two 𢧟字心部件 stacked
 99794	覽字頭部件 · part of the top of 覽	(𠂉 around ㇔ (dot)) over 罒
 99795	𣊜字中 · middle of 𣊜	卯 and ㇐ (horizontal) interlocked
 99796	𪙶字頭 · top of 𪙶	易 beside 舌
-99797	⺢字心 · inside of ⺢	four ㇔ (dot) in a square
-99798	獵字邊部件 · part of the right side of 獵	three ㇟ (vertical-bend-hook) side by side
+99797	四點成方 · four dots in a square	four ㇔ (dot) in a square
+99798	三豎鉤 · three hooked verticals	three ㇟ (vertical-bend-hook) side by side
 99799	𧂾字底 · bottom of 𧂾	𠩵 around 米
 99801	𢧼字框 · frame of 𢧼	止 beside 戈
 99802	𢧹字框 · frame of 𢧹	步 beside 戈
@@ -10365,7 +10365,7 @@
 99825	𡺳字心 · inside of 𡺳	(a variant of 勿) repeated
 99826	𠫉字心部件 · part of the inside of 𠫉	㇗ (vertical-turn) around 目
 99827	𦶼字底部件 · part of the bottom of 𦶼	止 over (小 over ㇒ (left-falling))
-99828	㯿字邊部件 · part of the right side of 㯿	(three ㇟ (vertical-bend-hook) side by side) with (four ㇔ (dot) in a square) inside
+99828	三豎鉤圍四點 · three hooked verticals around dots	(three ㇟ (vertical-bend-hook) side by side) with (four ㇔ (dot) in a square) inside
 99829	斲字旁部件 · part of the left side of 斲	口 over (㇉ (vertical-turn-bend-hook) over 厂)
 99830	𠔲字底 · bottom of 𠔲	儿 with 夫 inside
 99831	蟳字邊 · right side of 蟳	⺕ over 蟳字邊部件
@@ -10373,15 +10373,15 @@
 99833	𤄪字邊部件 · part of the right side of 𤄪	凵 and 二 interlocked
 99834	𠙩字頭 · top of 𠙩	北 with 百 inside
 99835	𦶼字底 · bottom of 𦶼	氵 beside 𦶼字底部件
-99836	經字旁部件 · part of the left side of 經	two ㇛ (left-falling-dot) stacked
-99837	樂字頭 · top of 樂	𢆶 with 白 inside
+99836	幺去點 · 幺 without its dot	two ㇛ (left-falling-dot) stacked
+99837	樂去木 · 樂 without its 木	𢆶 with 白 inside
 99838	𡈒字心 · inside of 𡈒	死 over 心
 99840	䑞字頭 · top of 䑞	匚 around 炎
 99841	𠢅字框部件 · part of the frame of 𠢅	a variant of 夕
 99843	𪏜字框 · frame of 𪏜	two 主 side by side
 99844	𤰑字底部件 · part of the bottom of 𤰑	(艹 over ㇐ (horizontal)) over 用
 99845	𣟷字中部件 · part of the middle of 𣟷	⺆ around 𠈌
-99846	興字頭 · top of 興	臼 with 同 inside
+99846	興去下部 · 興 without its bottom	臼 with 同 inside
 99847	𢳌字邊部件 · part of the right side of 𢳌	㇆ (horizontal-turn-hook) with (㇇ (horizontal-left-falling) beside ㇟ (vertical-bend-hook)) inside
 99848	鬬字心部件 · part of the inside of 鬬	a variant of 斲字旁部件
 99849	斲字旁部件 · part of the left side of 斲	斲字旁部件 beside its mirror image
@@ -10391,8 +10391,8 @@
 99853	𡢛字頭部件 · part of the top of 𡢛	three 幺 side by side
 99854	⻁字框部件 · part of the frame of ⻁	厂 around 七
 99855	䈀字底部件 · part of the bottom of 䈀	⺆ and 卄 interlocked
-99856	繩字邊部件 · part of the right side of 繩	㇐ (horizontal) over ㇟ (vertical-bend-hook)
-99857	妻字頭 · top of 妻	十 over ⺺
+99856	橫下豎彎鉤 · a horizontal over a bent hook	㇐ (horizontal) over ㇟ (vertical-bend-hook)
+99857	妻去女 · 妻 without its 女	十 over ⺺
 99858	𠀀字底 · bottom of 𠀀	㇘ (vertical-bend-turn) over ㇟ (vertical-bend-hook)
 99859	𠣢字底 · bottom of 𠣢	勹 around 山
 99860	𠙿字頭 · top of 𠙿	(two ㇐ (horizontal) side by side) over 凵
@@ -10413,25 +10413,25 @@
 99875	𠧸字底 · bottom of 𠧸	口 around 必
 99876	段字旁部件 · part of the left side of 段	㇐ (horizontal) repeated
 99877	𡥇字底 · bottom of 𡥇	八 with 子 inside
-99878	舟字部件 · part of 舟	⺆ with ㇔ (dot) inside
+99878	舟去中間 · 舟 without its inside	⺆ with ㇔ (dot) inside
 99880	𡔝字底 · bottom of 𡔝	尸 beside 口
 99882	𠒅字頭部件 · part of the top of 𠒅	巳 beside its mirror image
 99884	𠝈字底 · bottom of 𠝈	𠘨 around 扌
-99885	𧢳字旁部件 · part of the left side of 𧢳	⺆ with 土 inside
+99885	冂中有土 · bracket with 土 inside	⺆ with 土 inside
 99886	𤇟字框部件 · part of the frame of 𤇟	二 with 人 inside
 99887	𢔵字邊 · right side of 𢔵	𢔵字邊部件 and 冉 interlocked
 99888	𨆗字邊部件 · part of the right side of 𨆗	(囗 with ㇔ (dot) inside) around 釆
 99889	𪗓字邊 · right side of 𪗓	直 over (八 over 夂)
-99890	島字框部件 · part of the frame of 島	島字框部件 and ㇉ (vertical-turn-bend-hook) interlocked
+99890	烏去腳去眼 · 烏 without feet and eye	反匚下加橫 and ㇉ (vertical-turn-bend-hook) interlocked
 99891	𣪗字旁 · left side of 𣪗	士 over 円
 99893	𪗑字邊 · right side of 𪗑	匕 over (㇗ (vertical-turn) around 目) over 夂
 99894	𠂿字框部件 · part of the frame of 𠂿	㇐ (horizontal) and ㇚ (vertical-hook) interlocked
 99896	𠆉字中 · middle of 𠆉	三 and 川 interlocked
-99897	𢺍字邊部件 · part of the right side of 𢺍	龱 over 㯿字邊部件
+99897	𢺍字邊部件 · part of the right side of 𢺍	龱 over 三豎鉤圍四點
 99898	㐪字底 · bottom of 㐪	屮 over 八
 99899	丳字部件 · part of 丳	口 and (two ㇑ (vertical) side by side) interlocked
 99900	𠀞字部件 · part of 𠀞	⺁ around ㇕ (horizontal-turn)
-99901	㐮字底部件 · part of the bottom of 㐮	匚 around (冫 mirrored left to right)
+99901	匚圍反冫 · 匚 around a mirrored 冫	匚 around (冫 mirrored left to right)
 99902	𡚙字頭 · top of 𡚙	two 廿 side by side
 99903	㣃字心 · inside of 㣃	𠫓 over 月
 99904	𧏌字頭 · top of 𧏌	𡔜 beside 殳
@@ -10451,14 +10451,14 @@
 99921	𠒞字底 · bottom of 𠒞	(㇑ (vertical) with 臼 inside) with ㇟ (vertical-bend-hook) inside
 99922	𨻰字邊 · right side of 𨻰	木 with 臼 inside
 99923	𡢓字邊部件 · part of the right side of 𡢓	⺆ around (乂 over 丅)
-99924	㟬字底部件 · part of the bottom of 㟬	㇑ (vertical) with 臼 inside
+99924	豎中有臼 · a vertical around 臼	㇑ (vertical) with 臼 inside
 99925	𤰑字底 · bottom of 𤰑	䏎 with 𤰑字底部件 inside
 99926	弬字邊部件 · part of the right side of 弬	㇑ (vertical) beside (㇉ (vertical-turn-bend-hook) over 厂)
 99927	𢸌字邊部件 · part of the right side of 𢸌	手 beside 阝
 99928	𥉢字邊部件 · part of the right side of 𥉢	a variant of 十
-99929	繩字邊部件 · part of the right side of 繩	a variant of (㇐ (horizontal) over ㇟ (vertical-bend-hook))
+99929	橫下豎鉤變體 · variant of a bar over a bent hook	a variant of (㇐ (horizontal) over ㇟ (vertical-bend-hook))
 99930	𧪸字邊 · right side of 𧪸	(凵 and 二 interlocked) over 冉
-99931	寸字框 · frame of 寸	𠂇 over ㇚ (vertical-hook)
+99931	寸去點 · 寸 without its dot	𠂇 over ㇚ (vertical-hook)
 99932	𠙿字頭部件 · part of the top of 𠙿	two ㇐ (horizontal) side by side
 99933	㓕字邊 · right side of 㓕	戊 around 灭
 99934	𢨜字心 · inside of 𢨜	工 over 䖵
@@ -10469,20 +10469,20 @@
 99940	𥡌字邊部件 · part of the right side of 𥡌	(口 with ㇑ (vertical) inside) over 电
 99942	𠸴字邊部件 · part of the right side of 𠸴	工 over 八
 99943	⺭字頭 · top of ⺭	㇔ (dot) over ㇇ (horizontal-left-falling)
-99944	𣒘字邊部件 · part of the right side of 𣒘	壺字底部件 over ㇟ (vertical-bend-hook)
+99944	𣒘字邊部件 · part of the right side of 𣒘	亞去二 over ㇟ (vertical-bend-hook)
 99945	𤇟字框部件 · part of the frame of 𤇟	(二 with 人 inside) and ㇉ (vertical-turn-bend-hook) interlocked
 99946	𦮉字底部件 · part of the bottom of 𦮉	(two ㇑ (vertical) side by side) with 口 inside
 99947	𡢛字頭 · top of 𡢛	㇒ (left-falling) over (three 幺 side by side)
-99948	兼字底部件 · part of the bottom of 兼	(two ㇑ (vertical) side by side) with 八 inside
+99948	兩豎夾八 · two verticals around 八	(two ㇑ (vertical) side by side) with 八 inside
 99949	𡓬字頭 · top of 𡓬	𨸏 beside 彖
 99950	𠇂字邊 · right side of 𠇂	囗 around ㇔ (dot)
 99951	㝳字心部件 · part of the inside of 㝳	two ㇔ (dot) side by side
 99952	𠂿字框 · frame of 𠂿	㇒ (left-falling) over (㇐ (horizontal) and ㇚ (vertical-hook) interlocked)
 99953	𠒽字邊 · right side of 𠒽	冖 over 東
-99954	𡫕字底部件 · part of the bottom of 𡫕	島字框部件 with ㇐ (horizontal) inside
+99954	𡫕字底部件 · part of the bottom of 𡫕	烏去腳去眼 with ㇐ (horizontal) inside
 99955	⻭字底 · bottom of ⻭	凵 around 米
 99956	𠴅字頭 · top of 𠴅	示 with 八 inside
-99957	被字旁部件 · part of the left side of 被	㇑ (vertical) beside (冫 mirrored left to right)
+99957	衣字旁 · clothing side, form of 衣	㇑ (vertical) beside (冫 mirrored left to right)
 99958	𥑯字邊部件 · part of the right side of 𥑯	two 巾 stacked
 99959	⻁字框 · frame of ⻁	卜 over (厂 around 七)
 99960	𠵪字底 · bottom of 𠵪	工 beside 乂
@@ -10490,18 +10490,18 @@
 99962	𠷒字頭 · top of 𠷒	口 beside 爪
 99963	𩇨字部件 · part of 𩇨	㇑ (vertical) beside (two ㇛ (left-falling-dot) stacked)
 99964	𩇧字部件 · part of 𩇧	㇑ (vertical) beside 𠀂
-99965	壺字底部件 · part of the bottom of 壺	㇉ (vertical-turn-bend-hook) over 厂
+99965	鉤筆加厂 · hooked stroke over 厂	㇉ (vertical-turn-bend-hook) over 厂
 99966	𪔂字框 · frame of 𪔂	(㇉ (vertical-turn-bend-hook) over 厂) beside its mirror image
 99968	𧝒字邊部件 · part of the right side of 𧝒	(㇐ (horizontal) over 田) over 八
 99969	𠹢字頭 · top of 𠹢	吉 beside 殳
-99970	難字旁部件 · part of the left side of 難	中 over 夫
+99970	中下加夫 · 中 over 夫	中 over 夫
 99971	𠂸字框 · frame of 𠂸	𠘨 with ㇔ (dot) inside
 99972	黎字頭部件 · part of the top of 黎	勹 around ㇒ (left-falling)
 99973	𢩲字邊 · right side of 𢩲	㇠ (horizontal-slant-bend-hook) over 十
 99974	𢎶字頭 · top of 𢎶	人 with 弓 inside
 99975	𢎐字框 · frame of 𢎐	厂 beside 弋
 99976	𠅂字底部件 · part of the bottom of 𠅂	⺄ around ㇑ (vertical)
-99977	更字底 · bottom of 更	申 over 乂
+99977	更去頭橫 · 更 without its top stroke	申 over 乂
 99978	𣀖字旁部件 · part of the left side of 𣀖	工 over 句
 99979	㖥字邊 · right side of 㖥	囗 around 禾
 99980	𢀓字心 · inside of 𢀓	a variant of ㇠ (horizontal-slant-bend-hook)
@@ -10522,4 +10522,4 @@
 99996	𠒅字頭 · top of 𠒅	(巳 beside its mirror image) with ㇐ (horizontal) inside
 99997	𡦹字心 · inside of 𡦹	two (a variant of ㇣ (circle)) side by side
 99998	𡍐字底 · bottom of 𡍐	囗 around 外
-99999	龜字框部件 · part of the frame of 龜	繩字邊部件 with 𢑑 inside
+99999	龜去龱去點 · 龜 without 龱 and dot	橫下豎鉤變體 with 𢑑 inside

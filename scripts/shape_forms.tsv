@@ -1,0 +1,302 @@
+# Names for cjk-decomp's most-used numbered shapes (scripts/build_data.py reads this).
+# key<TAB>Chinese<TAB>English. Say what the shape is, not where it sits.
+10001	兩豎	two vertical strokes
+37024	二橫穿一豎	two horizontals, one vertical through
+90011	反冫	冫 mirrored left to right
+99721	反匚	匚 mirrored left to right
+37145	三橫一豎	three horizontals, one vertical
+37125	雙撇	two left-falling strokes
+99836	幺去點	幺 without its dot
+37290	反𠂉	𠂉 mirrored left to right
+37036	左右兩點	two short strokes on each side
+48378	撇裡一點	falling stroke with a dot inside
+37416	竹字頭半邊	one half of 竹, bamboo
+99766	竹字頭	bamboo top, form of 竹
+37244	言去頭	言 without its top
+37546	三點	three dots
+37946	四橫一豎	four horizontals, one vertical
+38320	隹去左旁	隹 without its left side
+37409	爪去豎	爪 without its center stroke
+37230	魚去四點	魚 without its tail dots
+99788	反匚下加橫	mirrored 匚 over a horizontal
+99890	烏去腳去眼	烏 without feet and eye
+37398	烏去腳	烏 without its feet
+38288	走之去底	辶 without its bottom stroke
+37157	鳥去腳	鳥 without its feet
+99931	寸去點	寸 without its dot
+37143	撇下接豎折	falling stroke over a vertical-turn
+37348	馬去四點	馬 without its feet
+37184	方去頭	方 without its top
+90012	口穿一豎	box with a vertical through
+99957	衣字旁	clothing side, form of 衣
+64052	兩點加口豎	two dots over boxed vertical
+10014	兩點加橫	two dots with a horizontal inside
+45591	革去上部	革 without its top
+60954	豎折穿豎	vertical-turn crossed by vertical
+49706	反彐	彐 mirrored left to right
+37045	高去冋	高 without its lower part
+59756	長去下部	長 without its lower part
+38415	卜加冖	卜 over 冖
+38008	二橫穿豎鉤	two horizontals, hooked vertical
+37204	水去中豎	水 without its center stroke
+56871	非的左半	left half of 非, not
+37387	也去鉤	也 without its hook
+55163	甲加一點	甲 with a dot
+35189	橫下加八	a horizontal over 八
+37878	毛去頭撇	毛 without its top stroke
+38170	豎旁加丄	a vertical beside 丄
+47652	反匚夾豎	mirrored 匚 around a vertical
+99878	舟去中間	舟 without its inside
+37372	上下兩豎	two stacked vertical strokes
+38465	冂圍橫折鉤	bracket around a hook-turn
+63648	黑去四點	黑 without its four dots
+37104	長去上部	長 without its upper part
+65510	鹿去比	鹿 without its 比
+37859	兩豎加雙點	two verticals with two dots
+37141	斜鉤加橫	slant hook with a horizontal
+65460	韋去下部	韋 without its lower part
+37484	鬼去上部	鬼 without its top
+38453	臣去外框	臣 without its frame
+37084	𢀳圍一點	𢀳 around a dot
+38040	矛去上部	矛 without its top
+10016	瓦去點	瓦 without its dot
+60091	匚旁加豎	匚 beside a vertical
+38211	皮去又	皮 without 又
+37189	反己	己 mirrored left to right
+37430	簡體鳥去底眼	鸟 without its base and eye
+37209	反匚分開	mirrored 匚, split open
+37154	簡體鳥去底橫	鸟 without its bottom line
+55103	兩豎夾二橫	two horizontals between verticals
+37004	食的分開形	split form of 食, to eat
+41053	甫去點	甫 without its dot
+37105	飠去頭	飠 without its top
+37437	韋去上部	韋 without its top
+37294	求去水	求 without its bottom
+37650	簡體馬去底橫	马 without its bottom line
+65577	冂圍七	bracket around 七
+10019	𠂎加點	𠂎 with a dot
+65481	卜加冂七	卜 over bracket-around-七
+37421	由下加八	由 over 八
+37159	亠加雙點	lid over two dots
+37419	辰去厂	辰 without its 厂
+37495	人下加口	人 over 口
+99798	三豎鉤	three hooked verticals
+37712	豎折橫折相扣	two interlocked turning strokes
+38163	鬲去上部	鬲 without its top
+38300	兩點加丅	two dots over a T
+10013	母去中間	母 without its inside
+63569	免去頭	免 without its top
+37698	點下加豎	a dot over a vertical
+63835	气去底筆	气 without its bottom stroke
+48145	夋去厶	夋 without its top
+37476	豎旁豎鉤	vertical beside a vertical hook
+37456	亦去頭	亦 without its top
+37277	單去雙口	單 without its two mouths
+37525	鼠去臼	鼠 without its 臼 top
+37490	帝去巾	帝 without 巾
+37471	兼去頭	兼 without its top
+99948	兩豎夾八	two verticals around 八
+99797	四點成方	four dots in a square
+17079	土下加八	土 over 八
+65737	宀下加儿	宀 over 儿
+37218	昜去日	昜 without its 日
+48108	亠加厶	lid over 厶
+37526	余去人	余 without its top
+37855	豎三橫下鉤	vertical and bars over a hook
+37631	龍去左旁	龍 without its left part
+90015	分開的中	split 中 shape
+37110	儿中一豎	儿 with a vertical inside
+37737	尚去口	尚 without its mouth
+99791	人的變形	squeezed form of 人, person
+65571	囗中一點	box with a dot inside
+61050	婁去女	婁 without its 女
+37544	口中有十	box with a cross inside
+38379	牙去撇	牙 without its slash
+99965	鉤筆加厂	hooked stroke over 厂
+37062	龸下加口	龸 over 口
+37027	炏下加冖	炏 over 冖
+99929	橫下豎鉤變體	variant of a bar over a bent hook
+99856	橫下豎彎鉤	a horizontal over a bent hook
+23907	僉去頭	僉 without its top
+37420	口下加人	口 over 人
+38261	从下加十	从 over 十
+37186	日下加小	日 over 小
+37307	畢去田	畢 without its 田
+38343	夬去人	夬 without its 人
+37176	离去禸	离 without its bottom
+65522	十下加中	十 over 中
+38473	亥去人	亥 without its 人
+21377	爾去上部	爾 without its top
+38332	曾去日	曾 without its 日
+37617	畐去頭橫	畐 without its top stroke
+37542	亞去二	亞 without its 二
+37543	兩撇一捺	two falling strokes, one right-falling
+37210	敢去攴	敢 without its right part
+28722	度去又	度 without 又
+26827	八下加橫	八 over a horizontal
+99977	更去頭橫	更 without its top stroke
+37005	⺈下加冂土	⺈ over bracket-with-土
+99885	冂中有土	bracket with 土 inside
+49954	兩卩夾丫	two 卩 around 丫
+37486	齊去下部	齊 without its bottom
+47045	兩卩相對	two 卩 facing each other
+37866	亶去頭	亶 without its lid
+20137	巠去工	巠 without its 工
+37793	鹵去卜	鹵 without its top
+37749	敖去攴	敖 without its right part
+37006	骨的變形	form of 骨, bone
+37197	羊圍八	羊 around 八
+59548	曼去日	曼 without its 日
+37236	臥的變形	form of 臥, to lie down / look down
+38098	千下加士	千 over 士
+37868	喬去夭	喬 without its top
+65362	反匚下加又	mirrored 匚 over 又
+57988	兩片相對	two 片 facing each other
+10031	兩丰並排	two 丰 side by side
+37172	帚去彐	帚 without its top
+37349	八下加言	八 over 言
+65415	撇下加亻	a falling stroke over 亻
+37262	從去彳	從 without its 彳
+37508	爭去爪頭	爭 without its top
+38036	襄去衣	襄 without 衣
+38049	詹去頭	詹 without its top
+37554	冂加一點	bracket with a dot
+38458	兩冂各帶點	two brackets, each with a dot
+37750	冖下加二	冖 over 二
+21628	冂圍儿	bracket around 儿
+39752	亻中一豎	亻 with a vertical inside
+37550	十中有申	十 with 申 inside
+37445	十申下加兩撇	十-申 over two mirrored strokes
+38392	賣去貝	賣 without its 貝
+45482	彐穿一豎	彐 with a vertical through
+37337	兩去頭橫	兩 without its top stroke
+37813	冖下加子	冖 over 子
+51179	左下加月	左 over 月
+65580	龱中一點	龱 with a dot inside
+37127	士旁加殳	士 beside 殳
+37534	害去宀	害 without its top
+38259	乎去頭撇	乎 without its top stroke
+40475	日下加夂	日 over 夂
+37243	白下加方	白 over 方
+50778	艹下加曲	艹 over 曲
+37185	反己圍四點	mirrored 己 around four dots
+19452	冂儿圍口	bracket and 儿 around 口
+65071	卜下加又	卜 over 又
+65438	兩匕疊起	two 匕 stacked
+37271	人下加氺	人 over 氺
+62291	㐄下加儿	㐄 over 儿
+37397	三橫折鉤疊	three stacked hook-turns
+37260	侯去亻	侯 without its 亻
+38400	唐去广	唐 without its 广
+37009	撇圍未	falling stroke around 未
+57929	四豎	four vertical strokes
+37849	倉去頭	倉 without its top
+37153	臼中有爻	臼 with 爻 inside
+37224	無去四點	無 without its four dots
+99901	匚圍反冫	匚 around a mirrored 冫
+65732	八橫下加屮	八 and bar over 屮
+57516	𦭝下加冂	𦭝 over a bracket
+37106	亠口下加冖	亠口 over 冖
+37304	中下加王	中 over 王
+99857	妻去女	妻 without its 女
+37255	兩豎相套	two verticals, one inside the other
+38482	三橫下折鉤	three horizontals over a hook-turn
+37261	橫下加𣥂	a horizontal over 𣥂
+55512	勹圍屮	勹 around 屮
+99754	一撇兩捺	a falling stroke, two right-falling
+99743	兩捺	two right-falling strokes
+38073	撇下加止	a falling stroke over 止
+38297	撇旁三折鉤	falling stroke beside three hooks
+38086	爲去爪頭	爲 without its top
+31243	尸圍氺	尸 around 氺
+19467	六下加𪞐	六 over 𪞐
+37386	目下加橫	目 over a horizontal
+37060	廿下加中夫	廿 over 中 and 夫
+99970	中下加夫	中 over 夫
+99837	樂去木	樂 without its 木
+38276	益去皿	益 without its 皿
+38270	橫下加長底	a bar over 長's lower part
+37623	𠱠下加𠕁	𠱠 over 𠕁
+37117	厶下加大	厶 over 大
+26716	戈中有𢆶	戈 with 𢆶 inside
+90135	勹下加臼	勹 over 臼
+55526	勿旁加卩	勿 beside 卩
+37711	戈形圍人	a 戈 shape around 人
+37142	兩巳並排	two 巳 side by side
+12353	僉的變形	form of 僉, all / together
+38452	䒑下加口	䒑 over 口
+38081	口下加䒑口	口 over 䒑口
+37846	⺺下加用	⺺ over 用
+37993	睘去罒	睘 without its top
+38440	橫折鉤中有水	hook-turn around 水's center
+37660	南去十	南 without its top
+99846	興去下部	興 without its bottom
+37936	心下加皿	心 over 皿
+60985	勿卩下加示	勿卩 over 示
+12220	艹下加𨾴	艹 over 𨾴
+37951	會去日	會 without its 日
+21897	廿夾於儿	廿 between the halves of 儿
+38469	善去口	善 without its 口
+37400	索去糸	索 without its 糸
+28527	日下加月	日 over 月
+37090	山旁加攵	山 beside 攵
+37056	𠀎下加八	𠀎 over 八
+57347	工旁加口	工 beside 口
+37576	壽去士去吋	壽 without 士 and 吋
+38497	壽去吋	壽 without its 吋
+37785	橫鉤下加工	a bent bar over 工
+38231	兩豎中有口	two stacked verticals around 口
+37363	解去角	解 without its 角
+92250	將去爿	將 without its 爿
+49608	罒下加氺	罒 over 氺
+37581	幺夾四點	幺 between four short strokes
+37800	率去頭	率 without its lid
+59312	旋去方	旋 without its 方
+37366	冂圍㕣	bracket around 㕣
+37021	爫下加缶	爫 over 缶
+38202	凵圍人	凵 around 人
+62899	並排兩組㐄儿	two 㐄-over-儿 side by side
+97658	臼中有与	臼 with 与 inside
+90014	卩下加豎鉤	卩 over a hooked vertical
+37333	受去又	受 without its 又
+37313	祭去示	祭 without its 示
+37689	叟去又	叟 without its 又
+39595	龴下加疋	龴 over 疋
+38262	舍去頭	舍 without its top
+38436	尋去寸	尋 without its 寸
+99999	龜去龱去點	龜 without 龱 and dot
+38147	𠁢旁加折鉤	𠁢 beside a hook-turn with vertical
+37820	橫折鉤中一豎	hook-turn with a vertical inside
+38207	日月旁加犬	日 over 月 beside 犬
+37259	⺍下加橫	⺍ over a horizontal
+38080	發去癶	發 without its top
+37258	宀圍米	宀 around 米
+37228	𠀎下加𧘇	𠀎 over 𧘇
+39007	亻旁加豎	亻 beside a vertical
+90118	㲋下加兔	㲋 over 兔
+99828	三豎鉤圍四點	three hooked verticals around dots
+37231	武去止	武 without its 止
+38045	𠱠下加巫	𠱠 over 巫
+65106	凶下加八夂	凶 over 八 and 夂
+52205	冂下加巾	a bracket over 巾
+62307	方旁加𠂉	方 beside 𠂉
+13556	巛下加龱	巛 over 龱
+13069	巾下加儿	巾 over 儿
+37233	穴下加方	穴 over 方
+37827	勹圍灬	勹 around 灬
+38501	與去下部	與 without its bottom
+38272	反己圍一豎	mirrored 己 around a vertical
+65347	彐下加冖又	彐 over 冖 and 又
+37763	冖下加又	冖 over 又
+37069	厂圍日月犬	厂 around 日月犬
+37427	斜鉤橫撇	slant hook, horizontal, falling
+60966	並排㐄儿下日	two 㐄-over-儿 over 日
+65393	臼与下加八橫	臼 with 与 over 八 and bar
+45736	巾中四點	巾 with four dots inside
+65412	士橫折鉤工橫吋	士, hook-turn, 工, bar, 吋 stacked
+33840	士冂橫疊起	士, bracket, bar stacked
+44734	十下加申	十 over 申
+37740	兩匚旁豎相對	匚-vertical pair facing each other
+37930	口穿豎下加𧰨	boxed vertical over 𧰨
+41900	夂中一點	夂 with a dot inside
+99924	豎中有臼	a vertical around 臼
