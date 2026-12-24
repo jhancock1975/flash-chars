@@ -194,6 +194,7 @@
 		AF5119FC474BC03167ECF50F /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 812D48E5B3A3C6383D726620 /* PaywallView.swift */; };
 		B0B3B8E5435CA71E31B11AD8 /* radical-060.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 36B8B281EFD537546647A7D5 /* radical-060.jpg */; };
 		B0F058388BAFB5F57DB66F73 /* radical-151.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 0920215FC252FC286AEFCEF4 /* radical-151.jpg */; };
+		B1EAB91A2132C083DBDD776A /* GlyphCropTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C96C3A36B174C652C1BF019 /* GlyphCropTests.swift */; };
 		B24C72B40B0261C13F3BA13F /* radical-041.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CE378F82B7D49215F2323239 /* radical-041.jpg */; };
 		B251BCE123CE73CB46C27F52 /* radical-115.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 185E76218344646C14849208 /* radical-115.jpg */; };
 		B27D3E7AB635F72B5C2934DA /* radical-043.jpg in Resources */ = {isa = PBXBuildFile; fileRef = D3F0160F9B6AB2AC6FC83701 /* radical-043.jpg */; };
@@ -211,6 +212,7 @@
 		BE31AE82A9B22CECE9376D79 /* radical-116.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E2F13F7831DE9BE09441D876 /* radical-116.jpg */; };
 		BF555B8A7D03F675C6503D8A /* radical-212.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 76DD8FA1906859C90CF92485 /* radical-212.jpg */; };
 		C0AFDD68FB3E73703DD98377 /* radical-004.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 63DA1B3D59AE7E39FAC400EE /* radical-004.jpg */; };
+		C16A6B5BB8C6EA447608A682 /* GlyphCrop.swift in Sources */ = {isa = PBXBuildFile; fileRef = 603F5A7F895F06B0FA7941EB /* GlyphCrop.swift */; };
 		C23A3726AAD3FA4568786E19 /* radical-023.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F510E7F3A1D911BA110469CB /* radical-023.jpg */; };
 		C3EE4E43EA59FE446A6086A8 /* PracticeSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2651BDD04915DE26627181 /* PracticeSession.swift */; };
 		C40A4919B2A9623713F9E1C0 /* radical-081.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8D39AA5878F2377973E9AAA5 /* radical-081.jpg */; };
@@ -392,6 +394,7 @@
 		5E0B541434882A161A45DD64 /* radical-137.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-137.jpg"; sourceTree = "<group>"; };
 		5ECE5F4120E0A4A46D2407D3 /* radical-194.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-194.jpg"; sourceTree = "<group>"; };
 		5FF22152D27BA0B7DF4E01F8 /* radical-047.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-047.jpg"; sourceTree = "<group>"; };
+		603F5A7F895F06B0FA7941EB /* GlyphCrop.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlyphCrop.swift; sourceTree = "<group>"; };
 		615D9FF3169FB275014CC8CC /* radical-024.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-024.jpg"; sourceTree = "<group>"; };
 		61CF940E0101C0C2EA5BC693 /* radical-133.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-133.jpg"; sourceTree = "<group>"; };
 		61DD703DA8FD178FEC8E26A4 /* radical-066.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-066.jpg"; sourceTree = "<group>"; };
@@ -461,6 +464,7 @@
 		99D19F5EC6BE0B071C2F630D /* ZhuyinKeypad.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZhuyinKeypad.swift; sourceTree = "<group>"; };
 		9B6298DBE5B025DE4287F731 /* radical-106.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-106.jpg"; sourceTree = "<group>"; };
 		9C50401B0780E5CE520D8DDF /* FlashCharsUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlashCharsUITests.swift; sourceTree = "<group>"; };
+		9C96C3A36B174C652C1BF019 /* GlyphCropTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlyphCropTests.swift; sourceTree = "<group>"; };
 		9CE3B284D8F18A3B8B129D45 /* radical-042.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-042.jpg"; sourceTree = "<group>"; };
 		9DBDDE141398F5B369EA3998 /* PracticeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeView.swift; sourceTree = "<group>"; };
 		9E76C426ADA1B8E4532BFBFD /* radical-124.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "radical-124.jpg"; sourceTree = "<group>"; };
@@ -645,6 +649,7 @@
 				74944794FE17940E7A68677C /* CameraRotationTests.swift */,
 				FFA025225A589FB213BA77F0 /* DecomposerTests.swift */,
 				8223E40C02A1F76E0D3AA60E /* EntitlementTests.swift */,
+				9C96C3A36B174C652C1BF019 /* GlyphCropTests.swift */,
 				52C21822D34D9F2AB0343057 /* GlyphMatcherTests.swift */,
 				9084D4479A69436F20D9DDEF /* HandwritingTests.swift */,
 				4D530BEAE6CCFF4A8F6A6579 /* LabelSmootherTests.swift */,
@@ -929,6 +934,7 @@
 			isa = PBXGroup;
 			children = (
 				C68ECA5A1B48E9630CC992CC /* CharacterDatabase.swift */,
+				603F5A7F895F06B0FA7941EB /* GlyphCrop.swift */,
 				A1ABF3C9180A10BD965B0609 /* GlyphMatcher.swift */,
 				8279F434906D815FEEB2DAE5 /* HandwritingRecognizer.swift */,
 				55C7BE8C1C634EAB8ECCC548 /* PictureDrill.swift */,
@@ -1289,6 +1295,7 @@
 				8F6DED4E373AFB193FCDA1D9 /* CameraRotationTests.swift in Sources */,
 				5594A55DA3687F20FBF42F11 /* DecomposerTests.swift in Sources */,
 				D8908EC0D0D0B536C5FA6829 /* EntitlementTests.swift in Sources */,
+				B1EAB91A2132C083DBDD776A /* GlyphCropTests.swift in Sources */,
 				E1641AF7D152926EDC8CE1F8 /* GlyphMatcherTests.swift in Sources */,
 				1F8BA52C35BEBFAA7717143B /* HandwritingTests.swift in Sources */,
 				8C2BFE859E34C76F9EB3A1EE /* LabelSmootherTests.swift in Sources */,
@@ -1329,6 +1336,7 @@
 				2E28B859834F5213B2C1A02D /* DecomposeView.swift in Sources */,
 				D583307C48990E4BF3C447EA /* Entitlement.swift in Sources */,
 				2BF81D539434C2617B7C650B /* FlashCharsApp.swift in Sources */,
+				C16A6B5BB8C6EA447608A682 /* GlyphCrop.swift in Sources */,
 				EE32A6FD1A33B0E7664B1416 /* GlyphMatcher.swift in Sources */,
 				7B73EB13F1392EEA021F3751 /* HandwritingRecognizer.swift in Sources */,
 				DA119AF3458D486080B8D0BB /* InkCanvas.swift in Sources */,

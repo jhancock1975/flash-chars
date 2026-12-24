@@ -59,7 +59,10 @@ private struct CharacterSection: View {
         Section {
             header
             if let kids = root.children {
-                ForEach(kids) { NodeRow(node: $0, depth: 0) }
+                ForEach(Array(kids.enumerated()), id: \.element.id) { i, kid in
+                    NodeRow(node: kid, depth: 0,
+                            crop: GlyphCrop.child(of: root, crop: nil, index: i, count: kids.count))
+                }
             } else {
                 Text("No further breakdown: this is a single component.")
                     .foregroundStyle(.secondary)
@@ -96,11 +99,14 @@ private struct CharacterSection: View {
 private struct NodeRow: View {
     let node: ComponentNode
     let depth: Int
+    /// Where this part sits in a character that has a glyph, for a part that has none.
+    let crop: GlyphCrop?
     @State private var expanded: Bool
 
-    init(node: ComponentNode, depth: Int) {
+    init(node: ComponentNode, depth: Int, crop: GlyphCrop? = nil) {
         self.node = node
         self.depth = depth
+        self.crop = crop
         // Unencoded shapes have nothing to show on their own, so open them.
         _expanded = State(initialValue: node.glyph == nil || depth < 1)
     }
@@ -108,7 +114,10 @@ private struct NodeRow: View {
     var body: some View {
         if let kids = node.children {
             DisclosureGroup(isExpanded: $expanded) {
-                ForEach(kids) { NodeRow(node: $0, depth: depth + 1) }
+                ForEach(Array(kids.enumerated()), id: \.element.id) { i, kid in
+                    NodeRow(node: kid, depth: depth + 1,
+                            crop: GlyphCrop.child(of: node, crop: crop, index: i, count: kids.count))
+                }
             } label: {
                 label
             }
@@ -123,8 +132,7 @@ private struct NodeRow: View {
                 if let g = node.glyph {
                     Text(g).font(.system(size: 34))
                 } else {
-                    Image(systemName: "square.dashed").font(.title)
-                        .foregroundStyle(.secondary)
+                    UnencodedShape(node: node, crop: crop)
                 }
             }
             .frame(minWidth: 44)
@@ -163,5 +171,71 @@ private struct NodeRow: View {
         }
         .accessibilityElement(children: .combine)
         .accessibilityIdentifier("component-\(node.glyph ?? "unencoded")")
+    }
+}
+
+/// A part Unicode has no character for. It is cut out of the character it belongs to
+/// when the cut is a rectangle; otherwise its own encoded pieces are shown together.
+private struct UnencodedShape: View {
+    let node: ComponentNode
+    let crop: GlyphCrop?
+
+    var body: some View {
+        if let crop, let image = GlyphCropper.image(crop) {
+            Image(decorative: image, scale: 1)
+                .renderingMode(.template)
+                .resizable()
+                .interpolation(.high)
+                .scaledToFit()
+                .frame(width: 40, height: 40)
+                .foregroundStyle(.primary)
+        } else if node.children?.isEmpty == false {
+            PieceLayout(node: node, depth: 0)
+                .frame(width: 40, height: 40)
+        } else {
+            Image(systemName: "square.dashed").font(.title).foregroundStyle(.secondary)
+        }
+    }
+
+}
+
+/// Draws a part from its own pieces, arranged the way the data says: stacked, side by side,
+/// or one inside the other. Used where the part cannot be cut cleanly out of its character.
+private struct PieceLayout: View {
+    let node: ComponentNode
+    let depth: Int
+
+    var body: some View {
+        if let g = node.glyph {
+            // Trimmed to its ink and stretched to its share, as parts are squeezed in a character.
+            if let image = GlyphCropper.image(GlyphCrop(glyph: g)) {
+                Image(decorative: image, scale: 1)
+                    .renderingMode(.template)
+                    .resizable()
+                    .interpolation(.high)
+                    .padding(1)
+            } else {
+                Text(g).font(.system(size: 40)).minimumScaleFactor(0.1).lineLimit(1)
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+            }
+        } else if let kids = node.children, !kids.isEmpty, depth < 4 {
+            switch node.layout {
+            case "top to bottom":
+                VStack(spacing: 0) { ForEach(kids) { PieceLayout(node: $0, depth: depth + 1) } }
+            case "side by side":
+                HStack(spacing: 0) { ForEach(kids) { PieceLayout(node: $0, depth: depth + 1) } }
+            case "one inside the other", "one surrounding the other":
+                ZStack {
+                    PieceLayout(node: kids[0], depth: depth + 1)
+                    ForEach(kids.dropFirst()) {
+                        PieceLayout(node: $0, depth: depth + 1).scaleEffect(0.55)
+                    }
+                }
+            default:
+                HStack(spacing: 0) { ForEach(kids) { PieceLayout(node: $0, depth: depth + 1) } }
+            }
+        } else {
+            Color.clear
+        }
     }
 }
