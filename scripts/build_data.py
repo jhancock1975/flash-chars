@@ -6,6 +6,7 @@
 Sources (fetched by scripts/fetch-data):
   - Unicode Unihan database and CJKRadicals.txt (Unicode License v3)
   - cjk-decomp.txt by Gavin Grover, via github.com/amake/cjk-decomp (Apache 2.0)
+  - scripts/shape_forms.tsv, hand-written names for the most-used numbered shapes
 
 Writes, under FlashChars/Resources/:
   radicals.json   the 214 Kangxi radicals with zhuyin answers
@@ -391,6 +392,19 @@ def describe(kind, parts, label):
     return " + ".join(names)
 
 
+FORMS = ROOT / "scripts" / "shape_forms.tsv"
+
+
+def load_forms(path=FORMS):
+    """(key, Chinese name, English name) rows from the hand-written shape table."""
+    rows = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if line.strip() and not line.startswith("#"):
+            key, zh, en = line.split("\t")
+            rows.append((key, zh, en))
+    return rows
+
+
 def shape_labels(decomp, uni):
     """{key: (name, description)} for every numbered shape and every CJK stroke."""
     recs = {k: parse_record(v) for k, v in decomp.items()}
@@ -438,6 +452,11 @@ def shape_labels(decomp, uni):
             names[key] = (f"{ch}字{top[0]}部件", f"part of the {top[1]} of {ch}")
         else:
             names[key] = (f"{ch}字部件", f"part of {ch}")
+    # Hand-written names for the most-used shapes: what the shape is ("form of 臥",
+    # "two vertical strokes"), which beats where it happens to sit in some character.
+    for key, zh, en in load_forms():
+        if key in names or key in recs:
+            names[key] = (zh, en)
 
     def label(p, depth=0):
         if stroke_name(p):
