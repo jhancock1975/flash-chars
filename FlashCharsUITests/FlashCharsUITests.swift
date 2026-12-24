@@ -81,6 +81,23 @@ final class FlashCharsUITests: XCTestCase {
         shot(app, "breakdown-鬱")
     }
 
+    /// Parts with no Unicode character are drawn, not shown as empty boxes.
+    func testUnencodedPartsArePictured() {
+        let app = launch()
+        app.tabBars.buttons["Break Down"].tap()
+        let field = app.textFields["decompose-input"]
+        XCTAssertTrue(field.waitForExistence(timeout: 5))
+        for (i, ch) in ["監", "愛"].enumerated() {
+            field.tap()
+            if i > 0 { app.buttons["Clear"].tap() }
+            field.typeText(ch)
+            XCTAssertTrue(app.descendants(matching: .any)["component-unencoded"].waitForExistence(timeout: 5))
+            field.typeText("\n")  // put the keyboard away
+            XCTAssertFalse(app.images["square.dashed"].exists)
+            shot(app, "breakdown-unencoded-\(ch)")
+        }
+    }
+
     func testSettingsTurnOnTimerAndSetSeconds() {
         let app = launch()
         app.tabBars.buttons["Settings"].tap()
