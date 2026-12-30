@@ -337,6 +337,32 @@ def parse_record(value):
     return m.group(1), [p for p in m.group(2).split(",") if p]
 
 
+# -- corrections to cjk-decomp -------------------------------------------------
+# Numbered shapes that are only the squeezed form of a real character.
+SAME_AS = {
+    "37084": "皀",   # left of 即 and 既, middle of 卿 and 鄉
+    "37105": "良",   # left of 郎 and 朗, lower part of 飠
+}
+
+# Records that are wrong. cjk-decomp has 鄉 as 乡 beside 郎, but its middle is 皀,
+# the food vessel that is also the lower part of 食, and has nothing to do with 郎.
+RECORD_FIXES = {"鄉": "a(乡,皀,阝)", "郷": "a(乡,皀,阝)", "鄕": "a(乡,皀,阝)"}
+
+# Glosses Unihan marks as doubtful.
+GLOSS_FIXES = {"皀": "food vessel, grain; lower part of 食, to eat"}
+
+
+def correct_decomp(decomp):
+    """The table with RECORD_FIXES applied and SAME_AS shapes replaced by their characters."""
+    out = {}
+    for key, value in decomp.items():
+        if key in SAME_AS:
+            continue
+        kind, parts = parse_record(RECORD_FIXES.get(key, value))
+        out[key] = value if kind is None else f"{kind}({','.join(SAME_AS.get(p, p) for p in parts)})"
+    return out
+
+
 def is_shape_id(key):
     return key.isascii() and key.isdigit()
 
@@ -531,6 +557,7 @@ def main():
                 continue
             key, rest = line.split(":", 1)
             decomp[key] = rest
+    decomp = correct_decomp(decomp)
     # Keep BMP + Ext-B..D unified characters and every intermediate they reach.
     keep = set()
 
@@ -567,7 +594,7 @@ def main():
             rad = ""
             if "kRSUnicode" in e:
                 rad = e["kRSUnicode"].split()[0].replace("'", "")   # "85.0" = radical 85 + 0 strokes
-            gloss = e.get("kDefinition", "").replace("\t", " ")[:80]
+            gloss = GLOSS_FIXES.get(ch, e.get("kDefinition", "")).replace("\t", " ")[:80]
             f.write(f"{ch}\t{' '.join(z)}\t{rad}\t{gloss}\n")
             rows += 1
     print(f"radicals: {len(radicals)}  decomp records: {len(keep)}  chars: {rows}  "

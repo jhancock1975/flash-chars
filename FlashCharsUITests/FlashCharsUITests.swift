@@ -98,6 +98,22 @@ final class FlashCharsUITests: XCTestCase {
         }
     }
 
+    /// 鄉 is 乡, 皀 (the food vessel) and 阝; 艮 holds 𢀳, which Apple's fonts lack.
+    func testFoodVesselAndRareParts() {
+        let app = launch()
+        app.tabBars.buttons["Break Down"].tap()
+        let field = app.textFields["decompose-input"]
+        XCTAssertTrue(field.waitForExistence(timeout: 5))
+        for (i, (ch, part)) in [("鄉", "皀"), ("艮", "𢀳"), ("姬", "𦣞")].enumerated() {
+            if i > 0 { app.buttons["Clear"].tap() }
+            field.tap()
+            field.typeText(ch)
+            XCTAssertTrue(app.descendants(matching: .any)["component-\(part)"].firstMatch.waitForExistence(timeout: 5))
+            field.typeText("\n")
+            shot(app, "breakdown-parts-\(ch)")
+        }
+    }
+
     func testSettingsTurnOnTimerAndSetSeconds() {
         let app = launch()
         app.tabBars.buttons["Settings"].tap()

@@ -14,7 +14,7 @@ struct GlyphCropTests {
             let kids = n.children ?? []
             for (i, k) in kids.enumerated() {
                 let c = GlyphCrop.child(of: n, crop: crop, index: i, count: kids.count)
-                if k.glyph == nil { out.append((k, c)) }
+                if !GlyphCropper.canDraw(k) { out.append((k, c)) }
                 walk(k, c)
             }
         }
@@ -34,6 +34,19 @@ struct GlyphCropTests {
         #expect(r.3 < whole.1 + (whole.3 - whole.1) * 7 / 10)
     }
 
+    /// 𢀳, 𦣞 and 1,800 other parts are in Unicode but not in Apple's fonts, which draw [?].
+    @Test func charactersTheFontLacksAreNotDrawnAsText() throws {
+        #expect(GlyphCropper.canDraw("皀"))
+        #expect(GlyphCropper.canDraw("㇔"))
+        #expect(GlyphCropper.canDraw("⬚"))
+        #expect(!GlyphCropper.canDraw("𢀳"))
+        #expect(GlyphCropper.image(GlyphCrop(glyph: "𢀳")) == nil)
+        #expect(GlyphCropper.readable("𢀳 around a dot") == "⬚ around a dot")
+        // 姬 = 女 beside 𦣞, so 𦣞 is cut out of 姬.
+        let part = try #require(Self.crops("姬").first { $0.0.glyph == "𦣞" })
+        #expect(part.1 == GlyphCrop(glyph: "姬", steps: [.init(horizontal: true, index: 1, count: 2)]))
+    }
+
     @Test func interlockingPartsAreNotCut() throws {
         // 愛's top wraps around 夂, so no straight line separates them: the app draws
         // the top from its pieces instead of slicing through 心.
@@ -45,7 +58,7 @@ struct GlyphCropTests {
 
     @Test func dumpForReview() throws {
         guard let dir = ProcessInfo.processInfo.environment["GLYPH_CROP_DIR"] else { return }
-        for ch in ["監", "愛", "鬱", "麼"] {
+        for ch in ["監", "愛", "鬱", "麼", "姬", "同", "夏", "幽", "艮"] {
             for (n, (node, crop)) in Self.crops(ch).enumerated() {
                 guard let crop, let img = GlyphCropper.image(crop) else { continue }
                 let url = URL(fileURLWithPath: dir).appendingPathComponent("\(ch)-\(n)-\(node.shape?.name.split(separator: " ").first ?? "x").png")
@@ -64,7 +77,7 @@ struct GlyphCropTests {
             for (node, crop) in Self.crops(char) {
                 if let crop, GlyphCropper.region(crop) != nil { cut += 1 }
                 else if node.children?.isEmpty == false { pieces += 1 }
-                else { none += 1 }
+                else { none += 1; print("GLYPHCROP none \(char) \(node.glyph ?? "id") \(node.id)") }
             }
         }
         print("GLYPHCROP coverage cut=\(cut) pieces=\(pieces) none=\(none)")

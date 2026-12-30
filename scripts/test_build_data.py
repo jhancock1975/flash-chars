@@ -4,6 +4,7 @@
     python3 scripts/test_build_data.py
 """
 import json
+import re
 import sys
 import unittest
 from pathlib import Path
@@ -137,6 +138,24 @@ class ShapeLabelTests(unittest.TestCase):
         self.assertEqual(rows["37581"][1], "幺 with 左右兩點 inside")
         self.assertEqual(rows["10001"][1], "two ㇑ (vertical) side by side")
         self.assertEqual(rows["㇆"][0], "橫折鉤 · horizontal-turn-hook stroke")
+
+    def test_corrected_records(self):
+        decomp = dict(l.split(":", 1) for l in (OUT / "decomp.txt").read_text(encoding="utf-8").splitlines())
+        # 鄉 is 乡 + 皀 + 阝; cjk-decomp has it as 乡 + 郎.
+        for ch in "鄉郷鄕":
+            self.assertEqual(decomp[ch], "a(乡,皀,阝)", ch)
+        # Squeezed 皀 and 良 go by their characters, not by a number.
+        self.assertEqual(decomp["即"], "a(皀,卩)")
+        self.assertEqual(decomp["既"], "a(皀,旡)")
+        self.assertEqual(decomp["卿"], "w(卯,皀)")
+        self.assertEqual(decomp["郎"], "a(良,阝)")
+        self.assertEqual(decomp["朗"], "a(良,月)")
+        self.assertEqual(decomp["飠"], "d(人,良)")
+        for key, value in decomp.items():
+            self.assertFalse({"37084", "37105"} & set(re.findall(r"\d+", value)), key)
+        gloss = {l.split("\t")[0]: l.split("\t")[3]
+                 for l in (OUT / "chars.tsv").read_text(encoding="utf-8").splitlines()}
+        self.assertIn("食", gloss["皀"])
 
     def test_shape_forms_table(self):
         decomp = dict(l.split(":", 1) for l in (OUT / "decomp.txt").read_text(encoding="utf-8").splitlines())
