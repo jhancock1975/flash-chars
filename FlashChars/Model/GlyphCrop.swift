@@ -16,10 +16,11 @@ struct GlyphCrop: Hashable, Sendable {
     let glyph: String
     var steps: [Step] = []
 
-    /// The crop for child `index` of `count` under `parent`, whose own crop (if it has no
-    /// glyph) is `parentCrop`. Nil when the parent's parts are not laid out in a rectangle.
+    /// The crop for child `index` of `count` under `parent`, whose own crop (if it cannot be
+    /// drawn as text) is `parentCrop`. Nil when the parent's parts are not laid out in a rectangle.
     static func child(of parent: ComponentNode, crop parentCrop: GlyphCrop?, index: Int, count: Int) -> GlyphCrop? {
-        guard var base = parent.glyph.map({ GlyphCrop(glyph: $0) }) ?? parentCrop, count > 1 else { return nil }
+        let own = GlyphCropper.canDraw(parent) ? parent.glyph.map { GlyphCrop(glyph: $0) } : nil
+        guard var base = own ?? parentCrop, count > 1 else { return nil }
         switch parent.layout {
         case "side by side": base.steps.append(Step(horizontal: true, index: index, count: count))
         case "top to bottom": base.steps.append(Step(horizontal: false, index: index, count: count))
@@ -37,6 +38,27 @@ enum GlyphCropper {
 
     private final class Box: @unchecked Sendable { let image: CGImage?; init(_ i: CGImage?) { image = i } }
     nonisolated(unsafe) private static let cache = NSCache<NSString, Box>()
+
+    nonisolated(unsafe) private static let drawable = NSCache<NSString, NSNumber>()
+
+    /// False for a character no installed font has: Apple's fonts lack many rare
+    /// characters, and draw them as a boxed question mark.
+    static func canDraw(_ glyph: String) -> Bool {
+        if let hit = drawable.object(forKey: glyph as NSString) { return hit.boolValue }
+        let font = CTFontCreateForString(Bitmap.font(size: 40), glyph as CFString,
+                                         CFRange(location: 0, length: glyph.utf16.count))
+        let ok = CTFontCopyPostScriptName(font) as String != "LastResort"
+        drawable.setObject(NSNumber(value: ok), forKey: glyph as NSString)
+        return ok
+    }
+
+    /// False for a shape Unicode lacks as well as for a character the fonts lack.
+    static func canDraw(_ node: ComponentNode) -> Bool { node.glyph.map { canDraw($0) } ?? false }
+
+    /// `text` with a dotted square for each character the fonts lack.
+    static func readable(_ text: String) -> String {
+        String(text.map { $0.isASCII || canDraw(String($0)) ? $0 : "⬚" })
+    }
 
     static func image(_ crop: GlyphCrop) -> CGImage? {
         let key = "\(crop.glyph)|\(crop.steps.map { "\($0.horizontal ? "h" : "v")\($0.index)/\($0.count)" }.joined(separator: ","))" as NSString
@@ -56,7 +78,7 @@ enum GlyphCropper {
     struct Cut { let horizontal: Bool; let pos: Int; let after: Bool }
 
     static func regionAndCuts(_ crop: GlyphCrop) -> (bitmap: Bitmap, rect: (Int, Int, Int, Int), cuts: [Cut])? {
-        guard let bitmap = Bitmap(glyph: crop.glyph, side: side),
+        guard canDraw(crop.glyph), let bitmap = Bitmap(glyph: crop.glyph, side: side),
               var rect = bitmap.inkBounds(in: (0, 0, side, side)) else { return nil }
         var lines: [Cut] = []
         for step in crop.steps {
@@ -167,9 +189,7 @@ enum GlyphCropper {
             guard let ctx = CGContext(data: nil, width: side, height: side, bitsPerComponent: 8,
                                       bytesPerRow: side * 4, space: CGColorSpaceCreateDeviceRGB(),
                                       bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue) else { return nil }
-            let size = CGFloat(side) * 0.82
-            let font = CTFontCreateUIFontForLanguage(.system, size, "zh-Hant" as CFString)
-                ?? CTFontCreateWithName("PingFangTC-Regular" as CFString, size, nil)
+            let font = Self.font(size: CGFloat(side) * 0.82)
             let attrs: [NSAttributedString.Key: Any] = [
                 NSAttributedString.Key(kCTFontAttributeName as String): font,
                 NSAttributedString.Key(kCTForegroundColorAttributeName as String): CGColor(gray: 0, alpha: 1),
@@ -188,6 +208,11 @@ enum GlyphCropper {
             self.side = side
             self.alpha = alpha
             self.image = ctx.makeImage()
+        }
+
+        static func font(size: CGFloat) -> CTFont {
+            CTFontCreateUIFontForLanguage(.system, size, "zh-Hant" as CFString)
+                ?? CTFontCreateWithName("PingFangTC-Regular" as CFString, size, nil)
         }
 
         func ink(line p: Int, horizontal: Bool, in r: (Int, Int, Int, Int)) -> Int {

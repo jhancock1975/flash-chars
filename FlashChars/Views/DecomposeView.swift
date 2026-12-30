@@ -107,8 +107,8 @@ private struct NodeRow: View {
         self.node = node
         self.depth = depth
         self.crop = crop
-        // Unencoded shapes have nothing to show on their own, so open them.
-        _expanded = State(initialValue: node.glyph == nil || depth < 1)
+        // Shapes that cannot be written as text say little on their own, so open them.
+        _expanded = State(initialValue: !GlyphCropper.canDraw(node) || depth < 1)
     }
 
     var body: some View {
@@ -129,7 +129,7 @@ private struct NodeRow: View {
     private var label: some View {
         HStack(spacing: 12) {
             Group {
-                if let g = node.glyph {
+                if let g = node.glyph, GlyphCropper.canDraw(g) {
                     Text(g).font(.system(size: 34))
                 } else {
                     UnencodedShape(node: node, crop: crop)
@@ -151,10 +151,11 @@ private struct NodeRow: View {
                     }
                 }
                 if node.glyph == nil {
-                    Text(node.shape?.name ?? "A shape with no Unicode character of its own")
+                    Text(node.shape.map { GlyphCropper.readable($0.name) }
+                         ?? "A shape with no Unicode character of its own")
                         .font(.subheadline)
                     if let d = node.shape?.description, !d.isEmpty {
-                        Text(d).font(.caption).foregroundStyle(.secondary).lineLimit(2)
+                        Text(GlyphCropper.readable(d)).font(.caption).foregroundStyle(.secondary).lineLimit(2)
                     }
                 } else if node.info == nil, let s = node.shape {
                     Text(s.name).font(.caption).foregroundStyle(.secondary).lineLimit(1)
@@ -163,6 +164,8 @@ private struct NodeRow: View {
                         .lineLimit(1)
                 } else if let g = node.info?.gloss, !g.isEmpty {
                     Text(g).font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                } else if let g = node.glyph, !GlyphCropper.canDraw(g) {
+                    Text("Rare character the system font lacks").font(.caption).foregroundStyle(.secondary)
                 }
                 if node.isIndexRadical {
                     Text("The character's dictionary radical").font(.caption2).foregroundStyle(.tint)
@@ -174,7 +177,7 @@ private struct NodeRow: View {
     }
 }
 
-/// A part Unicode has no character for. It is cut out of the character it belongs to
+/// A part Unicode has no character for, or one the fonts cannot draw. It is cut out of the character it belongs to
 /// when the cut is a rectangle; otherwise its own encoded pieces are shown together.
 private struct UnencodedShape: View {
     let node: ComponentNode
@@ -206,7 +209,7 @@ private struct PieceLayout: View {
     let depth: Int
 
     var body: some View {
-        if let g = node.glyph {
+        if let g = node.glyph, GlyphCropper.canDraw(g) {
             // Trimmed to its ink and stretched to its share, as parts are squeezed in a character.
             if let image = GlyphCropper.image(GlyphCrop(glyph: g)) {
                 Image(decorative: image, scale: 1)

@@ -19,6 +19,20 @@ struct DecomposerTests {
         #expect(top.shape?.description == "⺤ over (冖 over 心)")
     }
 
+    @Test func 鄉HoldsTheFoodVessel() {
+        let 鄉 = Decomposer.breakdown("鄉", in: Self.db)
+        #expect(鄉.children?.map(\.glyph) == ["乡", "皀", "阝"])
+        #expect(鄉.children?[1].info?.gloss.contains("食") == true)
+        #expect(鄉.children?[2].isIndexRadical == true)
+        #expect(鄉.children?[2].radical?.char == "邑")
+        #expect(鄉.children?[2].info?.zhuyin.first == "ㄧˋ")
+        let 陽 = Decomposer.breakdown("陽", in: Self.db)
+        #expect(陽.children?.first?.radical?.char == "阜")
+        #expect(陽.children?.first?.isIndexRadical == true)
+        #expect(Decomposer.breakdown("即", in: Self.db).children?.first?.glyph == "皀")
+        #expect(Decomposer.breakdown("郎", in: Self.db).children?.first?.glyph == "良")
+    }
+
     @Test func strokesAreNamed() {
         #expect(Self.db.shapes["㇆"]?.name == "橫折鉤 · horizontal-turn-hook stroke")
     }

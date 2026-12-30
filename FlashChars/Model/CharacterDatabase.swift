@@ -162,20 +162,31 @@ enum Decomposer {
         return root
     }
 
-    private static func build(key: String, path: String, depth: Int, db: CharacterDatabase) -> ComponentNode {
+    /// The radical 阝 stands for as part `index` of a character: 阜 (mound, 170) on the
+    /// left, as in 陽, but 邑 (village, 163) on the right, as in 鄉. Nil for any other part.
+    static func earRadical(_ part: String, index: Int) -> String? {
+        part == "阝" ? (index == 0 ? "阜" : "邑") : nil
+    }
+
+    /// `standsFor` is the character whose reading and radical a squeezed form takes.
+    private static func build(key: String, path: String, depth: Int, db: CharacterDatabase,
+                              standsFor: String? = nil) -> ComponentNode {
         let unencoded = isUnencodedID(key)
         let glyph = unencoded ? nil : key
-        let info = glyph.flatMap { db.info[$0] }
-        let radical = glyph.flatMap { radicalForm($0, info: info) }
+        let info = (standsFor ?? glyph).flatMap { db.info[$0] }
+        let radical = (standsFor ?? glyph).flatMap { radicalForm($0, info: info) }
+        // A character the fonts lack is pictured from its parts, so it always needs them.
+        let drawable = glyph.map { GlyphCropper.canDraw($0) } ?? false
         let d = db.decomp[key]
         var children: [ComponentNode]?
-        let stop = !unencoded && depth > 0 && (radical != nil || isStroke(key))
+        let stop = drawable && depth > 0 && (radical != nil || isStroke(key))
         if let d, !d.parts.isEmpty, depth < maxDepth, !stop {
             // A one-part "equivalent to" record (一 = ㇐) says nothing new below the root.
-            let trivial = d.parts.count == 1 && d.kind.hasPrefix("m") && depth > 0
+            let trivial = drawable && d.parts.count == 1 && d.kind.hasPrefix("m") && depth > 0
             if !trivial {
                 children = expandRepeats(d).enumerated().map { i, part in
-                    build(key: part, path: "\(path).\(i)", depth: depth + 1, db: db)
+                    build(key: part, path: "\(path).\(i)", depth: depth + 1, db: db,
+                          standsFor: d.parts.count > 1 ? earRadical(part, index: i) : nil)
                 }
                 // An intermediate with no record of its own is a dead end; drop it.
                 .filter { $0.glyph != nil || $0.children?.isEmpty == false }
